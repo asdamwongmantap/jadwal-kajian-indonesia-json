@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-28T03:18:47+00:00",
+  "dibuat": "2026-11-28T17:37:59+00:00",
   "wilayah": {
     "kode": "32.07",
     "kabkota": "Kabupaten Ciamis",
@@ -8,7 +8,7 @@
     "slug": "kabupaten-ciamis",
     "zona_waktu": "WIB"
   },
-  "jumlah": 9,
+  "jumlah": 8,
   "kajian": [
     {
       "id": "3e3b3af4536b",
@@ -413,53 +413,6 @@
       ],
       "pertama_dilihat": "2026-10-22T14:34:00+00:00",
       "terakhir_dilihat": "2026-10-23T23:51:41+00:00"
-    },
-    {
-      "id": "e1a321848b23",
-      "judul": "Ta'lim Malam Senin",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Al-Ustadz Hisyam"
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": "Setiap Malam Senin",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Isya",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Barokah",
-        "alamat": "Bojonggaok Ciamis",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.07",
-        "kabkota": "Kabupaten Ciamis",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-ciamis",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/11718",
-          "diteruskan_dari": "Ma'had Al-Ihsan Al-Atsary",
-          "diposting": "2026-10-12T10:44:25+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-10-14T00:17:48+00:00"
     }
   ]
 }

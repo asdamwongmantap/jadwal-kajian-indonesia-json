@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-28T03:18:47+00:00",
+  "dibuat": "2026-11-28T17:37:59+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,102 +8,8 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 14,
+  "jumlah": 12,
   "kajian": [
-    {
-      "id": "be7094abf88d",
-      "judul": "Kajian Islam Jum'at & Sabtu Malam Pekan 4",
-      "tema": "Kajian Tema : Kaedah Kaedah Fiqih Dalam Menjawab Problematika Kehidupan",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Dr. Helmi Basri, Lc., MA."
-      ],
-      "tanggal": "2026-11-28",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Ittihad",
-        "alamat": "Komplek Pertamina Hulu Rokan Rumbai - Pekanbaru",
-        "peta": "https://g.co/kgs/mgueJX"
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": "https://c2.siar.us/public/robbani",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/15922",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-27T09:36:13+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-27T19:03:05+00:00",
-      "terakhir_dilihat": "2026-11-28T03:18:47+00:00"
-    },
-    {
-      "id": "daad6fbb5912",
-      "judul": null,
-      "tema": "Hikmah Dibalik Setiap Ujian",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Fattah Islami Qordova, Lc."
-      ],
-      "tanggal": "2026-11-28",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Ittihad",
-        "alamat": "Komplek PHR, Rumbai, Kota Pekanbaru",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/15968",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-27T20:18:55+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-28T03:18:47+00:00",
-      "terakhir_dilihat": "2026-11-28T03:18:47+00:00"
-    },
     {
       "id": "3dba418c8dce",
       "judul": null,
@@ -196,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-11-25T04:11:04+00:00",
-      "terakhir_dilihat": "2026-11-28T03:18:47+00:00"
+      "terakhir_dilihat": "2026-11-28T17:37:59+00:00"
     },
     {
       "id": "4a88d2db129b",
@@ -243,7 +149,7 @@
         }
       ],
       "pertama_dilihat": "2026-11-27T19:03:05+00:00",
-      "terakhir_dilihat": "2026-11-28T03:18:47+00:00"
+      "terakhir_dilihat": "2026-11-28T17:37:59+00:00"
     },
     {
       "id": "764f88c7658e",
@@ -297,7 +203,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-29T16:14:05+00:00",
-      "terakhir_dilihat": "2026-11-28T03:18:47+00:00"
+      "terakhir_dilihat": "2026-11-28T17:37:59+00:00"
     },
     {
       "id": "986e0311c1e0",
@@ -492,7 +398,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-28T16:08:21+00:00",
-      "terakhir_dilihat": "2026-11-28T03:18:47+00:00"
+      "terakhir_dilihat": "2026-11-28T17:37:59+00:00"
     },
     {
       "id": "c13e30823338",
