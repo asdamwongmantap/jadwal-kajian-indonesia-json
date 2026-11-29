@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-29T02:03:58+00:00",
+  "dibuat": "2026-11-29T17:57:15+00:00",
   "wilayah": {
     "kode": "35.25",
     "kabkota": "Kabupaten Gresik",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-gresik",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "26ebd0c970b1",
-      "judul": null,
-      "tema": "Tafsir Ibnu Katsir",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Muflih Safitra, M.Sc."
-      ],
-      "tanggal": "2026-11-29",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": "07:00",
-        "selesai": "10:30",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-11-29T07:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al Ihsan",
-        "alamat": "Jl. Proklamasi no.64, Gresik",
-        "peta": "https://maps.app.goo.gl/ti324UCDG8jUVMEdA"
-      },
-      "wilayah": {
-        "kode": "35.25",
-        "kabkota": "Kabupaten Gresik",
-        "provinsi": "Jawa Timur",
-        "slug": "kabupaten-gresik",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "anak",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16021",
-          "diteruskan_dari": "",
-          "diposting": "2026-11-28T22:38:23+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-29T02:03:58+00:00",
-      "terakhir_dilihat": "2026-11-29T02:03:58+00:00"
-    },
     {
       "id": "f8a62688c7fc",
       "judul": null,

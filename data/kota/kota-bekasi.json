@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-29T02:03:58+00:00",
+  "dibuat": "2026-11-29T17:57:15+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,55 +8,8 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 6,
+  "jumlah": 5,
   "kajian": [
-    {
-      "id": "fe08b94842dd",
-      "judul": "Kajian Rutin Ahad Pagi Pekan Kelima, 29 November 2026 • 19 Jumadil Akhir 1448 H",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Khoirul Maktum, Lc."
-      ],
-      "tanggal": "2026-11-29",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid At-Taqwa Jatibening Satu",
-        "alamat": null,
-        "peta": "https://maps.app.goo.gl/LUMHnw8ytctLRcHeA?g_st=ic"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "attaqwa-jatibening",
-          "nama": "Masjid At-Taqwa Jatibening Satu",
-          "url": "https://attaqwajatibening.com/berita/kajian-rutin-ahad-pagi-pekan-kelima-29-november-2026-19-jumadil-akhir-1448-h",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-27T19:03:05.397354+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-27T19:03:05+00:00",
-      "terakhir_dilihat": "2026-11-29T02:03:58+00:00"
-    },
     {
       "id": "fb3a795e9f7b",
       "judul": null,

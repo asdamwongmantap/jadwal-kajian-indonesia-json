@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-29T02:03:58+00:00",
+  "dibuat": "2026-11-29T17:57:15+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,55 +8,8 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "c8d6ccd92dcf",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Gigih Surya Nugraha di masjid Masjid Al Lathiif , kira-kira apa ya"
-      ],
-      "tanggal": "2026-11-29",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": "16:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-11-29T16:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al-Lathiif ( Masjid Al Lathiif ) Jl. Saninten No 02",
-        "alamat": "Kota Bandung",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.73",
-        "kabkota": "Kota Bandung",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bandung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/15854",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-25T22:58:50+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-26T03:34:01+00:00",
-      "terakhir_dilihat": "2026-11-29T02:03:58+00:00"
-    },
     {
       "id": "2a1dc7c25614",
       "judul": null,

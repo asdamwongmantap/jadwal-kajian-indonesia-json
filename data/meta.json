@@ -1,8 +1,8 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-29T02:03:58+00:00",
-  "jumlah_kajian": 90,
-  "jumlah_kota": 34,
+  "dibuat": "2026-11-29T17:57:15+00:00",
+  "jumlah_kajian": 81,
+  "jumlah_kota": 30,
   "sumber": [
     {
       "id": "jadwalkajiansunnah",
@@ -10,8 +10,8 @@
       "tipe": "telegram",
       "url": "https://t.me/s/jadwalkajiansunnah",
       "status": "ok",
-      "pengumuman": 161,
-      "jadwal": 112
+      "pengumuman": 164,
+      "jadwal": 115
     },
     {
       "id": "attaqwa-jatibening",
@@ -19,8 +19,8 @@
       "tipe": "website",
       "url": "https://attaqwajatibening.com/berita",
       "status": "ok",
-      "pengumuman": 9,
-      "jadwal": 9
+      "pengumuman": 0,
+      "jadwal": 0
     },
     {
       "id": "darussalam-cibubur",
@@ -37,8 +37,8 @@
       "tipe": "website",
       "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
       "status": "ok",
-      "pengumuman": 0,
-      "jadwal": 0
+      "pengumuman": 4,
+      "jadwal": 4
     }
   ],
   "catatan": "Data diambil otomatis dari pengumuman publik. Selalu cek sumber asli sebelum berangkat."
