@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-28T17:37:59+00:00",
+  "dibuat": "2026-11-29T02:03:58+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -47,15 +47,23 @@
       "kabkota": "Kabupaten Gresik",
       "provinsi": "Jawa Timur",
       "kode": "35.25",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kabupaten-gresik.json"
+    },
+    {
+      "slug": "kabupaten-kudus",
+      "kabkota": "Kabupaten Kudus",
+      "provinsi": "Jawa Tengah",
+      "kode": "33.19",
+      "jumlah": 1,
+      "file": "kota/kabupaten-kudus.json"
     },
     {
       "slug": "kabupaten-langkat",
       "kabkota": "Kabupaten Langkat",
       "provinsi": "Sumatera Utara",
       "kode": "12.05",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kabupaten-langkat.json"
     },
     {
@@ -75,6 +83,22 @@
       "file": "kota/kabupaten-pidie.json"
     },
     {
+      "slug": "kabupaten-purbalingga",
+      "kabkota": "Kabupaten Purbalingga",
+      "provinsi": "Jawa Tengah",
+      "kode": "33.03",
+      "jumlah": 1,
+      "file": "kota/kabupaten-purbalingga.json"
+    },
+    {
+      "slug": "kabupaten-sleman",
+      "kabkota": "Kabupaten Sleman",
+      "provinsi": "Daerah Istimewa Yogyakarta",
+      "kode": "34.04",
+      "jumlah": 1,
+      "file": "kota/kabupaten-sleman.json"
+    },
+    {
       "slug": "kabupaten-tasikmalaya",
       "kabkota": "Kabupaten Tasikmalaya",
       "provinsi": "Jawa Barat",
@@ -87,7 +111,7 @@
       "kabkota": "Kota Administrasi Jakarta Selatan",
       "provinsi": "Daerah Khusus Ibukota Jakarta",
       "kode": "31.74",
-      "jumlah": 3,
+      "jumlah": 4,
       "file": "kota/kota-administrasi-jakarta-selatan.json"
     },
     {
@@ -177,6 +201,22 @@
       "kode": "14.71",
       "jumlah": 12,
       "file": "kota/kota-pekanbaru.json"
+    },
+    {
+      "slug": "kota-semarang",
+      "kabkota": "Kota Semarang",
+      "provinsi": "Jawa Tengah",
+      "kode": "33.74",
+      "jumlah": 1,
+      "file": "kota/kota-semarang.json"
+    },
+    {
+      "slug": "kota-surabaya",
+      "kabkota": "Kota Surabaya",
+      "provinsi": "Jawa Timur",
+      "kode": "35.78",
+      "jumlah": 1,
+      "file": "kota/kota-surabaya.json"
     },
     {
       "slug": "kota-surakarta",

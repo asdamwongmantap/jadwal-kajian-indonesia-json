@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-11-29T02:03:58+00:00",
+  "wilayah": {
+    "kode": "35.78",
+    "kabkota": "Kota Surabaya",
+    "provinsi": "Jawa Timur",
+    "slug": "kota-surabaya",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "e128a0f8ee06",
+      "judul": null,
+      "tema": "Fiqih Asmaul Husna",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Muhammad Azhari Arga Sewakotama, Lc., M.A."
+      ],
+      "tanggal": "2026-11-29",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": "07:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-11-29T07:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Syafi'i - Jl. Kalimas Madya II No. 1",
+        "alamat": "Nyamplungan, Pabean Cantikan, Surabaya",
+        "peta": "https://maps.app.goo.gl/reRaSJx265KA6b6r5"
+      },
+      "wilayah": {
+        "kode": "35.78",
+        "kabkota": "Kota Surabaya",
+        "provinsi": "Jawa Timur",
+        "slug": "kota-surabaya",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16031",
+          "diteruskan_dari": "",
+          "diposting": "2026-11-28T22:47:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-11-29T02:03:58+00:00",
+      "terakhir_dilihat": "2026-11-29T02:03:58+00:00"
+    }
+  ]
+}
