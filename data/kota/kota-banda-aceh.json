@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-11-30T02:42:56+00:00",
+  "wilayah": {
+    "kode": "11.71",
+    "kabkota": "Kota Banda Aceh",
+    "provinsi": "Aceh",
+    "slug": "kota-banda-aceh",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "5171582bf200",
+      "judul": null,
+      "tema": "Kitab Suami Istri Dalam Rumah Mungil Penuh Bahagia",
+      "kitab": "At-Tamhid Li Syarah Kitab At-Tauhid",
+      "ustadz": [
+        "Ustadz Muhammad Permana, S.Pd.I."
+      ],
+      "tanggal": "2026-11-30",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "10:00",
+        "selesai": "11:30",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-11-30T10:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Baiturrahman (Jl. Karya Wisata",
+        "alamat": "Komplek Johor Indah Permai 1), Info Panitia Kajian : 0813-9667-7721 atau 0852-7055-9230, (KHUSUS AKHWAT / MUSLIMAH)",
+        "peta": "https://maps.app.goo.gl/PhopDxSrkfddNbQf7"
+      },
+      "wilayah": {
+        "kode": "11.71",
+        "kabkota": "Kota Banda Aceh",
+        "provinsi": "Aceh",
+        "slug": "kota-banda-aceh",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16125",
+          "diteruskan_dari": null,
+          "diposting": "2026-11-30T01:19:30+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-11-30T02:42:56+00:00",
+      "terakhir_dilihat": "2026-11-30T02:42:56+00:00"
+    }
+  ]
+}

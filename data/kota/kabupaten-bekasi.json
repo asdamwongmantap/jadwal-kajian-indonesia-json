@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-29T17:57:15+00:00",
+  "dibuat": "2026-11-30T02:42:56+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,8 +8,53 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "3abb397a82f9",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-11-30",
+      "tanggal_perkiraan": true,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dhuha",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Nurul Iman",
+        "alamat": "Jl. Harmoni, Graha Kalimas, Setiadarma, Kec. Tambun Sel., Kab. Bekasi, Jawa Barat",
+        "peta": "https://maps.app.goo.gl/5swNKj1uMDyfz4iq5"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16068",
+          "diteruskan_dari": null,
+          "diposting": "2026-11-30T00:39:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-11-30T02:42:56+00:00",
+      "terakhir_dilihat": "2026-11-30T02:42:56+00:00"
+    },
     {
       "id": "5fee26cfe3c2",
       "judul": null,

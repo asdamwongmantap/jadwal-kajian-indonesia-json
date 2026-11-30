@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-29T17:57:15+00:00",
+  "dibuat": "2026-11-30T02:42:56+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,8 +8,55 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 12,
+  "jumlah": 13,
   "kajian": [
+    {
+      "id": "ffa01ddf9795",
+      "judul": "Kajian Rutin Ilmiah Khusus Muslimah",
+      "tema": "Tematik",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Jefri Halim, Lc., M.A."
+      ],
+      "tanggal": "2026-11-30",
+      "tanggal_perkiraan": true,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Jami' Abu Darda",
+        "alamat": "Jl. Merak Sakti, Panam - Pekanbaru",
+        "peta": "https://maps.app.goo.gl/SKeHp8s9rPiD1JMp8?g_st=ac"
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16080",
+          "diteruskan_dari": null,
+          "diposting": "2026-11-30T00:47:37+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-11-30T02:42:56+00:00",
+      "terakhir_dilihat": "2026-11-30T02:42:56+00:00"
+    },
     {
       "id": "3dba418c8dce",
       "judul": null,
@@ -149,7 +196,7 @@
         }
       ],
       "pertama_dilihat": "2026-11-27T19:03:05+00:00",
-      "terakhir_dilihat": "2026-11-29T17:57:15+00:00"
+      "terakhir_dilihat": "2026-11-30T02:42:56+00:00"
     },
     {
       "id": "764f88c7658e",

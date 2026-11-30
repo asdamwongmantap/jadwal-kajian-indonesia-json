@@ -1,9 +1,50 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-29T17:57:15+00:00",
+  "dibuat": "2026-11-30T02:42:56+00:00",
   "wilayah": null,
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "f0e589afd301",
+      "judul": "kajian ⤵",
+      "tema": "Alumni Darul Hadits, Dammaj – Yaman",
+      "kitab": "Ushūlus Sunnah",
+      "ustadz": [
+        "Ustadz Ayub Abu Ayub"
+      ],
+      "tanggal": "2026-11-30",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "10:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-11-30T09:00:00+07:00",
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": null,
+      "mode": "online",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16086",
+          "diteruskan_dari": null,
+          "diposting": "2026-11-30T00:52:00+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-11-30T02:42:56+00:00",
+      "terakhir_dilihat": "2026-11-30T02:42:56+00:00"
+    },
     {
       "id": "8a57b556d849",
       "judul": null,

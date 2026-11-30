@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-29T17:57:15+00:00",
+  "dibuat": "2026-11-30T02:42:56+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,8 +8,55 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "f78f906b5d8f",
+      "judul": "Kajian Akhwat",
+      "tema": "SYARAH KITAB TAUHID (Kajian Kitab)",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Luthfi Abdul Jabbar, Lc."
+      ],
+      "tanggal": "2026-11-30",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "13:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-11-30T13:00:00+07:00",
+      "tempat": {
+        "nama": "Rumah Kajian",
+        "alamat": "Jl. Kelapa Kopyor 7 B1 No.9 Duren Sawait Jakarta Timur",
+        "peta": "https://maps.app.goo.gl/7iBbTV62KHLTeFWh9"
+      },
+      "wilayah": {
+        "kode": "31.75",
+        "kabkota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-timur",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16087",
+          "diteruskan_dari": null,
+          "diposting": "2026-11-30T00:54:13+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-11-30T02:42:56+00:00",
+      "terakhir_dilihat": "2026-11-30T02:42:56+00:00"
+    },
     {
       "id": "6bb4b954fe31",
       "judul": "Kajian Ilmiah",
