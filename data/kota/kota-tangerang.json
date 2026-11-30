@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-30T02:42:56+00:00",
+  "dibuat": "2026-11-30T22:41:38+00:00",
   "wilayah": {
     "kode": "36.71",
     "kabkota": "Kota Tangerang",
@@ -8,7 +8,7 @@
     "slug": "kota-tangerang",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
     {
       "id": "f20c86f83fdd",
@@ -56,53 +56,6 @@
       ],
       "pertama_dilihat": "2026-10-21T14:32:10+00:00",
       "terakhir_dilihat": "2026-10-21T14:32:10+00:00"
-    },
-    {
-      "id": "e010e40f0287",
-      "judul": null,
-      "tema": "Kitab Tauhid Bab Larangan untuk menjadikan Allah sebagai perantara kepada mahkluk",
-      "kitab": "Al Mulakhash, Bab Tauhid bagian ke-2",
-      "ustadz": [
-        "Ustadz Abu Adam Abdul Aziz"
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": "》Waktu : Ba'da Maghrib – isya (setiap rabu)",
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Hakim",
-        "alamat": "(Komplek Kehakiman), Jl. Kehakiman Raya, RT.002/RW.013, Tanah Tinggi, Kec. Tangerang, Kota Tangerang",
-        "peta": "https://goo.gl/maps/hgkqCtjaPvn"
-      },
-      "wilayah": {
-        "kode": "36.71",
-        "kabkota": "Kota Tangerang",
-        "provinsi": "Banten",
-        "slug": "kota-tangerang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/12036",
-          "diteruskan_dari": null,
-          "diposting": "2026-10-14T22:10:02+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-14T23:55:09+00:00",
-      "terakhir_dilihat": "2026-10-16T14:01:09+00:00"
     },
     {
       "id": "39dfda4fd5e7",

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-30T02:42:56+00:00",
+  "dibuat": "2026-11-30T22:41:38+00:00",
   "wilayah": {
     "kode": "34.71",
     "kabkota": "Kota Yogyakarta",
@@ -8,55 +8,8 @@
     "slug": "kota-yogyakarta",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "08b461ccc6f5",
-      "judul": "Kajian Rutin Buka Puasa Sunnah Senin",
-      "tema": "3 Konsep Tauhid dalam Surat An Naas",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Arfan Arraihan Noor, Lc., M.Pd."
-      ],
-      "tanggal": "2026-11-30",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": "17:00",
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "sebelum"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-11-30T17:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Pogung Raya",
-        "alamat": "(Maps",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "34.71",
-        "kabkota": "Kota Yogyakarta",
-        "provinsi": "Daerah Istimewa Yogyakarta",
-        "slug": "kota-yogyakarta",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16102",
-          "diteruskan_dari": "Masjid Pogung Raya - MPR",
-          "diposting": "2026-11-30T01:06:55+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-30T02:42:56+00:00",
-      "terakhir_dilihat": "2026-11-30T02:42:56+00:00"
-    },
     {
       "id": "f2fc3c85a110",
       "judul": "Kajian Kitab Al-Kabair – Dosa Besar Ke-16",

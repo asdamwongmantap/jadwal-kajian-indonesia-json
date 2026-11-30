@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-30T02:42:56+00:00",
+  "dibuat": "2026-11-30T22:41:38+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "dd43e4db2ba4",
-      "judul": "Kajian Online Untuk Umum",
-      "tema": "Membersamai Keluarga & Mengajarkan Agama Pada Mereka",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Rosyid Abu Rosyidah, M.Ag."
-      ],
-      "tanggal": "2026-11-30",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": "20:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-11-30T20:00:00+07:00",
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "12.05",
-        "kabkota": "Kabupaten Langkat",
-        "provinsi": "Sumatera Utara",
-        "slug": "kabupaten-langkat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "online",
-      "streaming": "https://youtube.com/live/gvfqbXu25wI",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16098",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-30T01:04:14+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-30T02:42:56+00:00",
-      "terakhir_dilihat": "2026-11-30T02:42:56+00:00"
-    },
     {
       "id": "4bb1993d9698",
       "judul": "Pengajian Kitab Rutin",
