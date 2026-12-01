@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-30T22:41:38+00:00",
+  "dibuat": "2026-12-01T09:56:09+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,8 +8,55 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 12,
+  "jumlah": 13,
   "kajian": [
+    {
+      "id": "33eba87f12a2",
+      "judul": "Kajian Khusus Wanita Muslimah",
+      "tema": "Rasail Tahummul Mar'ah",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ade Agustian, Lc."
+      ],
+      "tanggal": "2026-12-01",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-01T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Jami' Al Badr",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/FcTVZErVRS4ZLeoa8"
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16179",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T00:38:07+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
+      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+    },
     {
       "id": "3dba418c8dce",
       "judul": null,

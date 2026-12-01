@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-30T22:41:38+00:00",
+  "dibuat": "2026-12-01T09:56:09+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,8 +8,102 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 4,
   "kajian": [
+    {
+      "id": "d3624cb0deca",
+      "judul": "Kajian Khusus Muslimah",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Taufiq Alhaddad ,s.t., S.h., M.m."
+      ],
+      "tanggal": "2026-12-01",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-01T09:00:00+07:00",
+      "tempat": {
+        "nama": "Rumah Belajar PerTim",
+        "alamat": "Jl. Permata Timur Raya G/20. Pondok Kelapa Duren Sawit Jakarta Timur",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.75",
+        "kabkota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-timur",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16158",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T00:22:56+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
+      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+    },
+    {
+      "id": "08f2a4ba156a",
+      "judul": "Info Kajian Rutin Masjid Soleh Hawa",
+      "tema": "Syarh Manzhumah Ahsan al-Akhlaq",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ilham Taufiq Al-Makki, B.Sh."
+      ],
+      "tanggal": "2026-12-01",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Soleh Hawa",
+        "alamat": "Jl. Raya Ceger No.3, RT.005/001 Ceger, Cipayung, Jakarta Timur",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.75",
+        "kabkota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-timur",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16159",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T00:23:27+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
+      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+    },
     {
       "id": "6bb4b954fe31",
       "judul": "Kajian Ilmiah",

@@ -1,8 +1,8 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-30T22:41:38+00:00",
-  "jumlah_kajian": 77,
-  "jumlah_kota": 31,
+  "dibuat": "2026-12-01T09:56:09+00:00",
+  "jumlah_kajian": 113,
+  "jumlah_kota": 40,
   "sumber": [
     {
       "id": "jadwalkajiansunnah",
@@ -10,8 +10,8 @@
       "tipe": "telegram",
       "url": "https://t.me/s/jadwalkajiansunnah",
       "status": "ok",
-      "pengumuman": 172,
-      "jadwal": 113
+      "pengumuman": 171,
+      "jadwal": 105
     },
     {
       "id": "attaqwa-jatibening",
@@ -27,7 +27,7 @@
       "nama": "Masjid Darussalam Cibubur",
       "tipe": "website",
       "url": "https://darussalam.id/live/",
-      "status": "ok",
+      "status": "gagal: ConnectTimeout",
       "pengumuman": 0,
       "jadwal": 0
     },

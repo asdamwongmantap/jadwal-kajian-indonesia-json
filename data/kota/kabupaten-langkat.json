@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-30T22:41:38+00:00",
+  "dibuat": "2026-12-01T09:56:09+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,8 +8,102 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "6243ce676fde",
+      "judul": null,
+      "tema": "Syarah Tsalatsatil Usul",
+      "kitab": "Syarah Tsalatsatil Usul",
+      "ustadz": [
+        "Ustadz Endang Sutedi, Lc."
+      ],
+      "tanggal": "2026-12-01",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Muhammad Al Qosim",
+        "alamat": "Jl. Kyai Ngaben Boja",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16203",
+          "diteruskan_dari": "Endang Sutedi Official",
+          "diposting": "2026-12-01T00:52:48+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
+      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+    },
+    {
+      "id": "e4eb516f765a",
+      "judul": "Kajian Ilmiah Islamiah",
+      "tema": "Bulughul Maraam",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ahmad Tonarih Al Atsary Hafidzohullah"
+      ],
+      "tanggal": "2026-12-01",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Ashar",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Miftaahus Suhuduur",
+        "alamat": "Markaz 2 (Ikhwan) Ma'had Minhajul Muslim",
+        "peta": "https://maps.app.goo.gl/6HM25qU9oufRqTeX8*"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16148",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T00:11:55+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
+      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+    },
     {
       "id": "4bb1993d9698",
       "judul": "Pengajian Kitab Rutin",

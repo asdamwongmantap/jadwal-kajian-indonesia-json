@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-11-30T22:41:38+00:00",
+  "dibuat": "2026-12-01T09:56:09+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,8 +8,107 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "685b3b61b1a9",
+      "judul": "Kajian Selasa Muslimah Kota Deltamas",
+      "tema": "Nawaqidul Islam Pembatal Ketiga (hal 107)",
+      "kitab": "Nawaqidul Islam rahimahullah, menulis kitab ini untuk mengingatkan manusia agar tidak sampai terjerumus ke dalam pembata",
+      "ustadz": [
+        "Ustadz Muhammad Muchtar, Lc., M.H."
+      ],
+      "tanggal": "2026-12-01",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "11:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-01T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Raya At-Tauhid",
+        "alamat": "Kota Deltamas - Cikarang Pusat",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16140",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T00:08:36+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16131",
+          "diteruskan_dari": null,
+          "diposting": "2026-11-30T23:55:50+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
+      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+    },
+    {
+      "id": "faa611576e79",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-01",
+      "tanggal_perkiraan": true,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dhuha",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Nuur Alaa Nur (Masnan)",
+        "alamat": "Jl. Buwek Jaya, Sumberjaya, Kec. Tambun Sel., Kab. Bekasi, Jawa Barat 17510",
+        "peta": "https://maps.app.goo.gl/pYmorr5TbSWVvzJSA"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16143",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T00:09:52+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
+      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+    },
     {
       "id": "5fee26cfe3c2",
       "judul": null,
