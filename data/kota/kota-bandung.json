@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,19 +8,19 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 6,
   "kajian": [
     {
-      "id": "0c50b61a24cb",
-      "judul": "Kajian Muslimah - Terbuka Untuk Umum",
+      "id": "505e13a06042",
+      "judul": null,
       "tema": null,
-      "kitab": "300 Dosa Yang Diremehkan Wanita",
+      "kitab": "Al Muqoddimah Al Jazariyyah",
       "ustadz": [
-        "Ustadz Abdullah Amir Maretan"
+        "Ustadzah Elly Ummu Zulfa hafidzahallah"
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": "09:00",
@@ -29,7 +29,54 @@
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-01T09:00:00+07:00",
+      "mulai_iso": "2026-12-02T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Aziz (Jl. Soekarno Hatta No. 662 - Bandung)",
+        "alamat": "Peserta: Khusus Muslimah",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16247",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T19:45:23+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "50475562a54e",
+      "judul": "Kajian Islam Ilmiah - Terbuka Untuk Umum",
+      "tema": "Kajian Islam Ilmiah Tematik",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Hary Badar Bin Marwan"
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "18:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-02T18:00:00+07:00",
       "tempat": {
         "nama": "Masjid Al Aziz (Jl. Soekarno Hatta No. 662 - Bandung)",
         "alamat": "Peserta: Terbuka untuk umum",
@@ -44,77 +91,30 @@
       },
       "mode": "hybrid",
       "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16129",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-30T23:53:32+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
-    },
-    {
-      "id": "f7164bbba04f",
-      "judul": "Kajian Rutin Aqidah",
-      "tema": "Kajian Rutin Aqidah",
-      "kitab": "Kitab Al-Wajibat Al-Mutahattimatu Al-Ma'rifatu 'ala Kulli Muslimin wa Muslimatin - Syirik Khofiy (Tersembunyi)",
-      "ustadz": [
-        "Ustadz Galih Suarsa, B.A."
-      ],
-      "tanggal": "2026-12-01",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": "18:15",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-01T18:15:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al-Amanah",
-        "alamat": "Jl. Ruhana No. 6-8, RW 02, Paledang, Kecamatan Lengkong, Kota Bandung",
-        "peta": "https://maps.app.goo.gl/ZZbMTMtvmPGmaPnh9"
-      },
-      "wilayah": {
-        "kode": "32.73",
-        "kabkota": "Kota Bandung",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bandung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
       "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16163",
+          "url": "https://t.me/jadwalkajiansunnah/16218",
           "diteruskan_dari": null,
-          "diposting": "2026-12-01T00:28:50+00:00"
+          "diposting": "2026-12-01T19:21:43+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
-      "id": "892d19133f92",
+      "id": "8fcc776e6b08",
       "judul": "Kajian Islam Ilmiyah",
-      "tema": "Keutamaan Menyegerakan Berbuka (part 2)",
-      "kitab": "Syarah Riyadus Sholihin",
+      "tema": "Ahlu Sunnah Mengimani Fitnah Kubur, Azab Kubur dan Nikmat Kubur",
+      "kitab": "Aqidah Wasiithiyyah",
       "ustadz": [
-        "Ustadz Hary Badar bin Marwan"
+        "Ustadz Abu Abdillah Andi Suhandi"
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -125,8 +125,8 @@
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid ashSHIDDIQ",
-        "alamat": "Jl. Kebon Gedang Gg. Hj. Siti Aisyah Rt 02 Rw 10 Maleer, Kota Bandung., (",
+        "nama": "Masjid Ash Shiddiq",
+        "alamat": "Jl. Kebon Gedang, (Gg. Hj. Siti Aisyah) Rt.02 Rw.10, Maleer, Batununggal, Kota Bandung., (",
         "peta": "https://goo.gl/maps/MSDmWa8ehqS2"
       },
       "wilayah": {
@@ -143,13 +143,107 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16214",
-          "diteruskan_dari": "Imam Malik Bandung",
-          "diposting": "2026-12-01T00:58:21+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/16234",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T19:32:37+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "d8a9010a6e64",
+      "judul": null,
+      "tema": "SABAR - Lanjutan",
+      "kitab": "Riyadhus Sholihin)",
+      "ustadz": [
+        "Ustadz Farid Ramdhan, Lc."
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Baiturrahim",
+        "alamat": "Jln Wijaya Kusuma, Komplek Gempolsari Bandung kulon Cijerah Bandung",
+        "peta": "https://maps.app.goo.gl/ZVM6LJ3A6JqdvXwL9"
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16275",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T20:16:49+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "db4f90d31f17",
+      "judul": null,
+      "tema": "Menyakiti Kaum Muslimin dan Mencaci Mereka (Pembahasan Kitab Al-Kabair)",
+      "kitab": null,
+      "ustadz": [
+        "Al Ustadz Abdullah Amir Maretan"
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Nurul Falaah",
+        "alamat": "Jl. Rajamantri Kidul No.6, Bandung",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16292",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-01T20:38:12+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
       "id": "2a1dc7c25614",

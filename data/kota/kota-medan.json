@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-02T07:01:11+00:00",
+  "wilayah": {
+    "kode": "12.71",
+    "kabkota": "Kota Medan",
+    "provinsi": "Sumatera Utara",
+    "slug": "kota-medan",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "3b0cfc12dbd1",
+      "judul": null,
+      "tema": "Kitab 'Umdatul Mar'ah (100 Hadits Landasan Hukum Bagi Wanita)",
+      "kitab": "Minhajul Muslim",
+      "ustadz": [
+        "Ustadz Ali Nur, Lc."
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "10:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-02T10:00:00+07:00",
+      "tempat": {
+        "nama": "Rumah Pengajian Graha dr. Fatimah Gultom (Jl. Eka Warni No. 12 Medan Johor)",
+        "alamat": "Info Panitia Kajian : 0813-6118-7802 atau 0821-6476-7686, (KHUSUS AKHWAT / MUSLIMAH)",
+        "peta": "https://maps.app.goo.gl/Nm7wB3gufzc4GzEbA"
+      },
+      "wilayah": {
+        "kode": "12.71",
+        "kabkota": "Kota Medan",
+        "provinsi": "Sumatera Utara",
+        "slug": "kota-medan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16355",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T01:42:45+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    }
+  ]
+}

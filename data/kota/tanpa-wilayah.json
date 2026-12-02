@@ -1,24 +1,24 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": null,
   "jumlah": 2,
   "kajian": [
     {
-      "id": "d6352dd1cbbc",
-      "judul": "Kajian Rutin Selasa Pekan ke-1",
+      "id": "f536835fd026",
+      "judul": "Kajian Rabu ke-1 & 2 ba'da Maghrib",
       "tema": null,
       "kitab": null,
       "ustadz": [],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": true,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": null,
         "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
       "mulai_iso": null,
@@ -35,13 +35,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16132",
+          "url": "https://t.me/jadwalkajiansunnah/16228",
           "diteruskan_dari": null,
-          "diposting": "2026-11-30T23:58:03+00:00"
+          "diposting": "2026-12-01T19:28:21+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
       "id": "78cc40adb078",

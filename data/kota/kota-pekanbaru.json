@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,19 +8,19 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 13,
+  "jumlah": 16,
   "kajian": [
     {
-      "id": "33eba87f12a2",
-      "judul": "Kajian Khusus Wanita Muslimah",
-      "tema": "Rasail Tahummul Mar'ah",
+      "id": "b74914420fa2",
+      "judul": "Daurah Ilmiah Islam Khusus Muslimah",
+      "tema": "Menerima Saat Tidak Ada Pilihan (Hukum-hukum Syariat berkenaan tentang penyelenggaraan Jenazah & Prakteknya)",
       "kitab": null,
       "ustadz": [
-        "Ustadz Ade Agustian, Lc."
+        "Ustadzah Gustini Ramadhani Hafizhahallah"
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": "09:00",
@@ -29,11 +29,11 @@
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-01T09:00:00+07:00",
+      "mulai_iso": "2026-12-02T09:00:00+07:00",
       "tempat": {
-        "nama": "Masjid Jami' Al Badr",
-        "alamat": null,
-        "peta": "https://maps.app.goo.gl/FcTVZErVRS4ZLeoa8"
+        "nama": "Aula RTA",
+        "alamat": "Pekanbaru, Jl. Serasi Gg. Serasi, Panam - Pekanbaru",
+        "peta": null
       },
       "wilayah": {
         "kode": "14.71",
@@ -49,13 +49,152 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16179",
+          "url": "https://t.me/jadwalkajiansunnah/16231",
           "diteruskan_dari": null,
-          "diposting": "2026-12-01T00:38:07+00:00"
+          "diposting": "2026-12-01T19:30:14+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "4cf8864cf570",
+      "judul": null,
+      "tema": null,
+      "kitab": "Fiqh Muyassar",
+      "ustadz": [],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Amal Jariyah",
+        "alamat": "Jl. Danau Buatan RT/RW 003/013, Kel. Lembah Sari, Kec. Rumbai Timur Pekanbaru",
+        "peta": "https://maps.app.goo.gl/h1WXoqmKJKyyi6k59"
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16311",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T01:14:51+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "dc1c5a8e09cc",
+      "judul": "Kajian Kitab \"Aqidah Yang Pertama",
+      "tema": "Kajian Kitab \"Aqidah Yang Pertama",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ade Agustian, Lc."
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Jl. Kayu Putih Kel. Bina Widya Kec. Bina Widya, Pekanbaru, Riau",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16267",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T20:07:02+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "5b142ed32fa5",
+      "judul": "Info Kajian Rutin Hari Ini & Besok",
+      "tema": "Materi lanjutan",
+      "kitab": "Pernikahan",
+      "ustadz": [
+        "Ustadz Khailid Abdul Shomad, M.A."
+      ],
+      "tanggal": "2026-12-08",
+      "tanggal_perkiraan": true,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Raudhatul Jannah Pekanbaru",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16277",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T20:18:21+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
       "id": "3dba418c8dce",
@@ -294,10 +433,17 @@
           "url": "https://t.me/jadwalkajiansunnah/14109",
           "diteruskan_dari": null,
           "diposting": "2026-11-04T03:24:21+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16305",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T00:56:50+00:00"
         }
       ],
       "pertama_dilihat": "2026-11-04T17:20:26+00:00",
-      "terakhir_dilihat": "2026-11-07T15:43:50+00:00"
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
       "id": "a24c57e43327",

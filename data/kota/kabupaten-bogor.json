@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "32.01",
     "kabkota": "Kabupaten Bogor",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-bogor",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "977dabd98361",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Chakatahza Maulana"
-      ],
-      "tanggal": "2026-12-01",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Asy Syarifah",
-        "alamat": "Jl. Sirojul Munir Kp. Tarikolot, Nanggewer, Cibinong, Bogor",
-        "peta": "https://maps.app.goo.gl/gvdKqovmowXf9bix8"
-      },
-      "wilayah": {
-        "kode": "32.01",
-        "kabkota": "Kabupaten Bogor",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bogor",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "ikhwan",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16164",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-01T00:30:29+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
-    },
     {
       "id": "d8975b197eb0",
       "judul": null,

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "36.72",
     "kabkota": "Kota Cilegon",
@@ -11,29 +11,29 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "ed1a9a5ef844",
-      "judul": "Kajian Spesial Khusus Muslimah",
-      "tema": null,
+      "id": "6e2173033563",
+      "judul": "Kajian Rutin Ba'da Subuh",
+      "tema": "Kaifa 'aamalahum Rasulullah Muhammad",
       "kitab": null,
       "ustadz": [
-        "Ustadzah Yasaroh"
+        "Ustadz Hibban Muttabi Al Haq, SH"
       ],
-      "tanggal": "2026-12-01",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": true,
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
-        "mulai": "15:45",
-        "selesai": "17:30",
-        "acuan_shalat": null,
-        "relasi": null
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-01T15:45:00+07:00",
+      "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Abu Bakar Ash-Shiddiq",
-        "alamat": "Perum Bumi Rakata Asri, Cilegon",
-        "peta": null
+        "nama": "Masjid Imam An-Nawawi",
+        "alamat": "Komplek Yayasan Al-Hanif Al-Atsariyah, Perumnas Cibeber Blok F, Cibeber - Cilegon",
+        "peta": "https://s.id/PetaMIAN"
       },
       "wilayah": {
         "kode": "36.72",
@@ -42,20 +42,20 @@
         "slug": "kota-cilegon",
         "zona_waktu": "WIB"
       },
-      "mode": "hybrid",
+      "mode": "offline",
       "streaming": null,
-      "peserta": "akhwat",
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16216",
-          "diteruskan_dari": "🌹 Majelis Ilmu Muslimah Rakata 🌹",
-          "diposting": "2026-12-01T00:59:02+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/16284",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-01T20:30:49+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     }
   ]
 }

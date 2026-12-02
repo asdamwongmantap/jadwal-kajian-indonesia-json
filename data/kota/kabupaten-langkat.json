@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,19 +8,66 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 7,
   "kajian": [
     {
-      "id": "6243ce676fde",
-      "judul": null,
-      "tema": "Syarah Tsalatsatil Usul",
-      "kitab": "Syarah Tsalatsatil Usul",
+      "id": "8872cb9b54ff",
+      "judul": "Kajian Online Live Streaming",
+      "tema": "Syarah Asmaul Husna (Pertemuan-17)",
+      "kitab": null,
       "ustadz": [
-        "Ustadz Endang Sutedi, Lc."
+        "Dr. Firanda Andirja, M.A."
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
       "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "12:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-02T12:30:00+07:00",
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "online",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16230",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T19:29:34+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "3183854c2eeb",
+      "judul": "Kajian Bedah Kitab",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Zainudin Khuzairi"
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -31,56 +78,9 @@
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Muhammad Al Qosim",
-        "alamat": "Jl. Kyai Ngaben Boja",
+        "nama": "Masjid Jami Babuttaqwa",
+        "alamat": "Jl. Kebantenan RT 006 RW 04",
         "peta": null
-      },
-      "wilayah": {
-        "kode": "12.05",
-        "kabkota": "Kabupaten Langkat",
-        "provinsi": "Sumatera Utara",
-        "slug": "kabupaten-langkat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16203",
-          "diteruskan_dari": "Endang Sutedi Official",
-          "diposting": "2026-12-01T00:52:48+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
-    },
-    {
-      "id": "e4eb516f765a",
-      "judul": "Kajian Ilmiah Islamiah",
-      "tema": "Bulughul Maraam",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ahmad Tonarih Al Atsary Hafidzohullah"
-      ],
-      "tanggal": "2026-12-01",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Ashar",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Miftaahus Suhuduur",
-        "alamat": "Markaz 2 (Ikhwan) Ma'had Minhajul Muslim",
-        "peta": "https://maps.app.goo.gl/6HM25qU9oufRqTeX8*"
       },
       "wilayah": {
         "kode": "12.05",
@@ -96,13 +96,208 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16148",
+          "url": "https://t.me/jadwalkajiansunnah/16334",
           "diteruskan_dari": null,
-          "diposting": "2026-12-01T00:11:55+00:00"
+          "diposting": "2026-12-02T01:26:57+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "3d4d69b77bff",
+      "judul": "Majelis Ilmu",
+      "tema": null,
+      "kitab": "Tauhid",
+      "ustadz": [
+        "Ustadz Muhtarom"
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Smp-Sma Nabawi School",
+        "alamat": "Jl.Sunan Giri no.5 Rawamangun, JakartaTimur, , 021 4897112",
+        "peta": "https://g.co/kgs/Jgt3PVb"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": "https://m.youtube.com/channel/UCaMqIbr6jKGsRqu8Qt7f-jA",
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16360",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T01:45:49+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "6c89ba1156fa",
+      "judul": "Info Kajian Bitv",
+      "tema": null,
+      "kitab": "wa Assunnah",
+      "ustadz": [
+        "Ustadz Ahmad Ali Rozaq, Lc."
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Tempat Yang Ditekankan Padanya Alhamdu (pujian)",
+        "alamat": "Ustadz Ahmad Ali Rozaq, Lc. ( )",
+        "peta": "https://g.co/kgs/Hkexf1"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16346",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T01:37:55+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "7b25751b4308",
+      "judul": null,
+      "tema": "Perintah Sholat di Dalam Al Quran",
+      "kitab": "Tafsir As-Sa'di",
+      "ustadz": [
+        "Ustadz Pamuji Hadi Waluyo, Lc."
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Musholla Nurul Istiqomah",
+        "alamat": null,
+        "peta": "https://goo.gl/maps/MrnZEUdQw3K2"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16274",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T20:13:29+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "b59e5389004d",
+      "judul": "KAJIAN ISLAM : Dosa SIHIR | Bagian 3",
+      "tema": null,
+      "kitab": "Al Kaba'ir",
+      "ustadz": [
+        "Ustadz Nizar Jamil Sungkar, BBA"
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Jami Al-Mubarak",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16251",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T19:48:44+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16253",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T19:54:02+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
       "id": "4bb1993d9698",

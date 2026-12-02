@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -11,16 +11,16 @@
   "jumlah": 3,
   "kajian": [
     {
-      "id": "685b3b61b1a9",
-      "judul": "Kajian Selasa Muslimah Kota Deltamas",
-      "tema": "Nawaqidul Islam Pembatal Ketiga (hal 107)",
-      "kitab": "Nawaqidul Islam rahimahullah, menulis kitab ini untuk mengingatkan manusia agar tidak sampai terjerumus ke dalam pembata",
+      "id": "bb630370d1fc",
+      "judul": "Info Kajian Rabu Muslimah",
+      "tema": "Hukum Seputar THALAQ dan MASA IDDAH\" Kajian Kitab Bulughul Maram",
+      "kitab": "Bulughul Maram kali ini, insyaaAllah kita akan mempelajari hadits-hadits tentang hukum seputar thalaq dan masa iddah, ag",
       "ustadz": [
-        "Ustadz Muhammad Muchtar, Lc., M.H."
+        "Ustadz Hasan Ishak, MA."
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": "09:00",
@@ -29,10 +29,10 @@
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-01T09:00:00+07:00",
+      "mulai_iso": "2026-12-02T09:00:00+07:00",
       "tempat": {
-        "nama": "Masjid Raya At-Tauhid",
-        "alamat": "Kota Deltamas - Cikarang Pusat",
+        "nama": "Masjid Al Hidayah",
+        "alamat": "Lembah Hijau Lippo Cikarang",
         "peta": null
       },
       "wilayah": {
@@ -42,50 +42,43 @@
         "slug": "kabupaten-bekasi",
         "zona_waktu": "WIB"
       },
-      "mode": "offline",
-      "streaming": null,
+      "mode": "hybrid",
+      "streaming": "https://youtube.com/live/P8Z2EBSxMvQ?feature=share",
       "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16140",
+          "url": "https://t.me/jadwalkajiansunnah/16260",
           "diteruskan_dari": null,
-          "diposting": "2026-12-01T00:08:36+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16131",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-30T23:55:50+00:00"
+          "diposting": "2026-12-01T20:01:54+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
-      "id": "faa611576e79",
+      "id": "623b27c57b4f",
       "judul": null,
       "tema": null,
       "kitab": null,
       "ustadz": [],
-      "tanggal": "2026-12-01",
-      "tanggal_perkiraan": true,
-      "hari": "Selasa",
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": null,
         "selesai": null,
-        "acuan_shalat": "Dhuha",
-        "relasi": null
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Nuur Alaa Nur (Masnan)",
-        "alamat": "Jl. Buwek Jaya, Sumberjaya, Kec. Tambun Sel., Kab. Bekasi, Jawa Barat 17510",
-        "peta": "https://maps.app.goo.gl/pYmorr5TbSWVvzJSA"
+        "nama": "Masjid Al-Jihad Cikarang Baru (MAJ)",
+        "alamat": "Jalan Beruang X Blok G, Jayamukti. Cikarang Pusat, Kab. Bekasi",
+        "peta": "https://maps.app.goo.gl/pi36r"
       },
       "wilayah": {
         "kode": "32.16",
@@ -96,18 +89,18 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": null,
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16143",
+          "url": "https://t.me/jadwalkajiansunnah/16358",
           "diteruskan_dari": null,
-          "diposting": "2026-12-01T00:09:52+00:00"
+          "diposting": "2026-12-02T01:45:00+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
       "id": "5fee26cfe3c2",

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "32.76",
     "kabkota": "Kota Depok",
@@ -8,31 +8,31 @@
     "slug": "kota-depok",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
     {
-      "id": "61ff3cad7848",
-      "judul": "Kajian Khusus Muslimah",
-      "tema": "Alumnus Darul Hadits Yaman",
-      "kitab": "Al-Mulakhkhash Fii Syarh Kitab Tauhid",
+      "id": "edc429f2c420",
+      "judul": "Kajian Tematik",
+      "tema": null,
+      "kitab": null,
       "ustadz": [
-        "Ustadz Ayub Abu Ayub"
+        "Ustadz Dr. Firanda Andirja, M.A."
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
-        "mulai": "13:00",
-        "selesai": "14:30",
+        "mulai": "09:00",
+        "selesai": null,
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-01T13:00:00+07:00",
+      "mulai_iso": "2026-12-02T09:00:00+07:00",
       "tempat": {
-        "nama": "Masjid Ar Riyadh Depok",
-        "alamat": "Jl. Kolintang 2, Mekarjaya, Sukmajaya, Depok 2 Tengah 16411",
+        "nama": "Masjid Al-Lathiif Lantai 3 Pesona Square Mall",
+        "alamat": "Jl. Ir. H. Juanda No.22a, Kota Depok",
         "peta": null
       },
       "wilayah": {
@@ -44,30 +44,30 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": "akhwat",
+      "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16154",
+          "url": "https://t.me/jadwalkajiansunnah/16252",
           "diteruskan_dari": null,
-          "diposting": "2026-12-01T00:17:41+00:00"
+          "diposting": "2026-12-01T19:50:28+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
-      "id": "f2ecd9cbd9f5",
-      "judul": "Kajian Kitab Spesial",
-      "tema": null,
-      "kitab": "Spesial",
+      "id": "10e98aa8e35e",
+      "judul": null,
+      "tema": "Alumnus Darul Hadits Yaman; Murid Syaikh Muqbil al-Wadi'iy",
+      "kitab": "Tathhirul-I'tiqad 'an Adranil-Ilhad",
       "ustadz": [
-        "Ustadz Sofyan Chalid bin Idham Ruray, Lc."
+        "Ustadz Muhammad Barmim"
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -96,13 +96,60 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16152",
+          "url": "https://t.me/jadwalkajiansunnah/16272",
           "diteruskan_dari": null,
-          "diposting": "2026-12-01T00:16:56+00:00"
+          "diposting": "2026-12-01T20:10:36+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "21c93ce3f2fa",
+      "judul": null,
+      "tema": "Syahrus Sunnah Karya Al lmam Barbahari",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abu Adam Abdul Aziz"
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masiid As-Sunnah Meruyung",
+        "alamat": "jl. Tiga Putra, Meruyung, Limo,, kota Depok - Jawa Barat 16511",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.76",
+        "kabkota": "Kota Depok",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-depok",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16308",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T01:13:04+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     }
   ]
 }

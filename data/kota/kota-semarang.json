@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "33.74",
     "kabkota": "Kota Semarang",
@@ -8,32 +8,32 @@
     "slug": "kota-semarang",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 2,
   "kajian": [
     {
-      "id": "56bf751585c5",
-      "judul": "Kajian Rutin Ummahat",
-      "tema": "Fiqih Sunnah Lin Nisa",
-      "kitab": "Fiqih Sunnah Lin Nisa",
+      "id": "a663cef759a0",
+      "judul": "Kajian Aqidah pertemuan ke-23",
+      "tema": "Kajian Aqidah pertemuan ke-23",
+      "kitab": "Tauhid diambil dari",
       "ustadz": [
-        "Ustadz Abu Umair Kuswoyo"
+        "Ustadz Endang Sutedi, Lc Hafidzhahullah"
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
-        "mulai": "08:00",
+        "mulai": "10:00",
         "selesai": null,
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-01T08:00:00+07:00",
+      "mulai_iso": "2026-12-02T10:00:00+07:00",
       "tempat": {
-        "nama": "Masjid Nurus Sunnah (lantai 2)",
-        "alamat": "Jl. Bulusan Utara Raya, Kelurahan Bulusan, Kecamatan Tembalang",
-        "peta": null
+        "nama": "Masjid Taqwa Al Muhajirin",
+        "alamat": "Jl. Lamongan III No. 61 Sampangan Semarang",
+        "peta": "https://g.co/kgs/rxTWeU"
       },
       "wilayah": {
         "kode": "33.74",
@@ -42,80 +42,33 @@
         "slug": "kota-semarang",
         "zona_waktu": "WIB"
       },
-      "mode": "offline",
+      "mode": "hybrid",
       "streaming": null,
       "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16193",
-          "diteruskan_dari": "Abu Umair Official",
-          "diposting": "2026-12-01T00:52:10+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/16254",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T19:55:37+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
-      "id": "b6251e78705a",
+      "id": "174f37b0c020",
       "judul": null,
-      "tema": "Pembatal-Pembatal Haji",
-      "kitab": "Al Wajiz Fi Fiqh Al Sunnah Wa Al Kitab Al 'aziz",
+      "tema": "Hukuman Bagi Pemberontak",
+      "kitab": "Bulughul Maram",
       "ustadz": [
-        "Ustadz Abu Umair Kuswoyo"
+        "Ustadz Abdul Hakim Rahmatulloh, Lc.",
+        "• Alumni LIPIA Jakarta"
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": "20:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-01T20:00:00+07:00",
-      "tempat": {
-        "nama": "Rumah Tahfidz Rifdatussunnah",
-        "alamat": "Jl. Sri Rejeki Dalam Raya No. 48 Kelurahan Grisikdrono, Kecamatan Semarang Barat",
-        "peta": "https://maps.app.goo.gl/n7EwXnpkMzaMjKwP8"
-      },
-      "wilayah": {
-        "kode": "33.74",
-        "kabkota": "Kota Semarang",
-        "provinsi": "Jawa Tengah",
-        "slug": "kota-semarang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16199",
-          "diteruskan_dari": "Abu Umair Official",
-          "diposting": "2026-12-01T00:52:11+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
-    },
-    {
-      "id": "2ae02ff4eb41",
-      "judul": null,
-      "tema": "Nasihat-Nasihat Abu Hurairah Radhiyallahu Anhu (bagian Ke-2)",
-      "kitab": "Nasihat-Nasihat Para Sahabat",
-      "ustadz": [
-        "Ustadz Miftah Farid, Lc., MA., M.H.",
-        "• Alumni Universitas Islam Madinah"
-      ],
-      "tanggal": "2026-12-01",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -144,60 +97,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16207",
-          "diteruskan_dari": "Masjid Nurussunnah",
-          "diposting": "2026-12-01T00:54:20+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/16290",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-01T20:34:00+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
-    },
-    {
-      "id": "9eef66de07b9",
-      "judul": "Kajian Rutin Uau Official, Masjid Ibadurrahman Semarang Indah & Ykss",
-      "tema": "Sholat Sunnah",
-      "kitab": "Al-Mulakhasul Fiqhi",
-      "ustadz": [
-        "Ustadz Abu Umair Kuswoyo"
-      ],
-      "tanggal": "2026-12-01",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Ibadurrahman Semarang Indah",
-        "alamat": "Jl. Semarang Indah Blok C/X/1",
-        "peta": "https://maps.app.goo.gl/QXTxviVxdWGqfhyr7?g_st=aw"
-      },
-      "wilayah": {
-        "kode": "33.74",
-        "kabkota": "Kota Semarang",
-        "provinsi": "Jawa Tengah",
-        "slug": "kota-semarang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16197",
-          "diteruskan_dari": "Abu Umair Official",
-          "diposting": "2026-12-01T00:52:11+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     }
   ]
 }

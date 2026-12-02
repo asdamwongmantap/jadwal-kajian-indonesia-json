@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-02T07:01:11+00:00",
+  "wilayah": {
+    "kode": "11.02",
+    "kabkota": "Kabupaten Aceh Tenggara",
+    "provinsi": "Aceh",
+    "slug": "kabupaten-aceh-tenggara",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "8b5124c39e07",
+      "judul": "Kajian Muslimah : Bahaya Laten Ghibah",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Adam Badar Bajri, Lc."
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "13:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-02T13:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Jami Al-Mubarak",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "11.02",
+        "kabkota": "Kabupaten Aceh Tenggara",
+        "provinsi": "Aceh",
+        "slug": "kabupaten-aceh-tenggara",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16232",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T19:31:01+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    }
+  ]
+}

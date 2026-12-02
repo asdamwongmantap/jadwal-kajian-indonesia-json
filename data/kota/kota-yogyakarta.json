@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-01T09:56:09+00:00",
+  "dibuat": "2026-12-02T07:01:11+00:00",
   "wilayah": {
     "kode": "34.71",
     "kabkota": "Kota Yogyakarta",
@@ -8,19 +8,66 @@
     "slug": "kota-yogyakarta",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
     {
-      "id": "855575c85d52",
-      "judul": "Kajian Rutin Selasa Petang",
-      "tema": "Sejarah Bani Israil",
-      "kitab": "Mendulang Mutiara Faidah dari Kisah Nabi dan Rasul",
+      "id": "0ad4ead74a2e",
+      "judul": null,
+      "tema": "Cara Yang Benar Menasihati Penguasa",
+      "kitab": null,
       "ustadz": [
-        "Ustadz Hasim Ikhwanudin, S.Ars."
+        "Ustadz Yulian Purnama, S.Kom."
       ],
-      "tanggal": "2026-12-01",
+      "tanggal": "2026-12-02",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "18:00",
+        "selesai": null,
+        "acuan_shalat": "Isya",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-02T18:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Agung Syuhada Kotabaru",
+        "alamat": "Jl. I Dewa Nyoman Oka No. 13. Kotabaru, Gondokusuman, Yogyakarta, DIY 55224",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "34.71",
+        "kabkota": "Kota Yogyakarta",
+        "provinsi": "Daerah Istimewa Yogyakarta",
+        "slug": "kota-yogyakarta",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16249",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-01T19:46:31+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+    },
+    {
+      "id": "1aa309b6205b",
+      "judul": "Kajian Rutin Rabu Petang & Mulazamah",
+      "tema": null,
+      "kitab": "Ad-Daa' wa Ad-Dawaa",
+      "ustadz": [
+        "Ustadz Afifi Abdul Wadud, B.A."
+      ],
+      "tanggal": "2026-12-02",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -31,8 +78,8 @@
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Pogung Raya (MPR)",
-        "alamat": "Pogung Kampung Hijrah",
+        "nama": "Masjid Pogung Raya",
+        "alamat": null,
         "peta": null
       },
       "wilayah": {
@@ -49,13 +96,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16208",
-          "diteruskan_dari": "Masjid Pogung Raya - MPR",
-          "diposting": "2026-12-01T00:55:10+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/16303",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-02T00:54:29+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-01T09:56:09+00:00",
-      "terakhir_dilihat": "2026-12-01T09:56:09+00:00"
+      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
+      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
     },
     {
       "id": "f2fc3c85a110",
