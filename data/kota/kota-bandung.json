@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-02T07:01:11+00:00",
+  "dibuat": "2026-12-02T16:47:51+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,7 +8,7 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 6,
+  "jumlah": 8,
   "kajian": [
     {
       "id": "505e13a06042",
@@ -55,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-02T07:01:11+00:00",
-      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
     },
     {
       "id": "50475562a54e",
@@ -102,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-02T07:01:11+00:00",
-      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
     },
     {
       "id": "8fcc776e6b08",
@@ -149,7 +149,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-02T07:01:11+00:00",
-      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
     },
     {
       "id": "d8a9010a6e64",
@@ -196,7 +196,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-02T07:01:11+00:00",
-      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
     },
     {
       "id": "db4f90d31f17",
@@ -243,7 +243,101 @@
         }
       ],
       "pertama_dilihat": "2026-12-02T07:01:11+00:00",
-      "terakhir_dilihat": "2026-12-02T07:01:11+00:00"
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
+    },
+    {
+      "id": "7daa096cf55d",
+      "judul": "Kajian Muslimah - Khusus Akhwat",
+      "tema": null,
+      "kitab": "fikih kewanitaan menjadi bekal penting bagi setiap muslimah agar memahami hak, kewajiban, serta batasan syariat secara b",
+      "ustadz": [
+        "Ustadzah Mardhotillah hafidzahallah"
+      ],
+      "tanggal": "2026-12-03",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-03T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Aziz (Jl. Soekarno Hatta No. 662 - Bandung)",
+        "alamat": "Peserta: Khusus Akhwat",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16371",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T14:39:36+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T16:47:51+00:00",
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
+    },
+    {
+      "id": "fa4120d06201",
+      "judul": "Kajian Kitab Masjid Al Aziz pekan ini",
+      "tema": null,
+      "kitab": "Terbuka Untuk Umum",
+      "ustadz": [
+        "Ustadz Abdullah Amir Maretan"
+      ],
+      "tanggal": "2026-12-03",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "18:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-03T18:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Aziz (Jl. Soekarno Hatta No. 662 - Bandung)",
+        "alamat": "Peserta: Terbuka untuk umum",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16373",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T14:40:08+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T16:47:51+00:00",
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
     },
     {
       "id": "2a1dc7c25614",

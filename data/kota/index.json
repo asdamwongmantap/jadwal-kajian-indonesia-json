@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-02T07:01:11+00:00",
+  "dibuat": "2026-12-02T16:47:51+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -17,6 +17,22 @@
       "kode": "11.02",
       "jumlah": 1,
       "file": "kota/kabupaten-aceh-tenggara.json"
+    },
+    {
+      "slug": "kabupaten-aceh-timur",
+      "kabkota": "Kabupaten Aceh Timur",
+      "provinsi": "Aceh",
+      "kode": "11.03",
+      "jumlah": 1,
+      "file": "kota/kabupaten-aceh-timur.json"
+    },
+    {
+      "slug": "kabupaten-bantul",
+      "kabkota": "Kabupaten Bantul",
+      "provinsi": "Daerah Istimewa Yogyakarta",
+      "kode": "34.02",
+      "jumlah": 1,
+      "file": "kota/kabupaten-bantul.json"
     },
     {
       "slug": "kabupaten-banyumas",
@@ -39,7 +55,7 @@
       "kabkota": "Kabupaten Bekasi",
       "provinsi": "Jawa Barat",
       "kode": "32.16",
-      "jumlah": 3,
+      "jumlah": 4,
       "file": "kota/kabupaten-bekasi.json"
     },
     {
@@ -47,7 +63,7 @@
       "kabkota": "Kabupaten Bogor",
       "provinsi": "Jawa Barat",
       "kode": "32.01",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kabupaten-bogor.json"
     },
     {
@@ -95,7 +111,7 @@
       "kabkota": "Kabupaten Langkat",
       "provinsi": "Sumatera Utara",
       "kode": "12.05",
-      "jumlah": 7,
+      "jumlah": 8,
       "file": "kota/kabupaten-langkat.json"
     },
     {
@@ -199,7 +215,7 @@
       "kabkota": "Kota Bandung",
       "provinsi": "Jawa Barat",
       "kode": "32.73",
-      "jumlah": 6,
+      "jumlah": 8,
       "file": "kota/kota-bandung.json"
     },
     {
@@ -239,7 +255,7 @@
       "kabkota": "Kota Depok",
       "provinsi": "Jawa Barat",
       "kode": "32.76",
-      "jumlah": 3,
+      "jumlah": 4,
       "file": "kota/kota-depok.json"
     },
     {
@@ -319,7 +335,7 @@
       "kabkota": "Kota Tangerang",
       "provinsi": "Banten",
       "kode": "36.71",
-      "jumlah": 2,
+      "jumlah": 3,
       "file": "kota/kota-tangerang.json"
     },
     {

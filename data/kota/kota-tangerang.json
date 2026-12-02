@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-02T07:01:11+00:00",
+  "dibuat": "2026-12-02T16:47:51+00:00",
   "wilayah": {
     "kode": "36.71",
     "kabkota": "Kota Tangerang",
@@ -8,8 +8,55 @@
     "slug": "kota-tangerang",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "55a0c560c2f4",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadzah Yasaroh"
+      ],
+      "tanggal": "2026-12-03",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "13:00",
+        "selesai": "16:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-03T13:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Muhajirin",
+        "alamat": "Komplek Pondok Pucung Indah 1, Jl. Kasuari No.1, Pondok Pucung, Pondok Aren, South Tangerang City, Banten 15229",
+        "peta": "https://share.google/maAsJOswAYzZqMUBL"
+      },
+      "wilayah": {
+        "kode": "36.71",
+        "kabkota": "Kota Tangerang",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16384",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T15:01:34+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T16:47:51+00:00",
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
+    },
     {
       "id": "f20c86f83fdd",
       "judul": null,

@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-02T16:47:51+00:00",
+  "wilayah": {
+    "kode": "34.02",
+    "kabkota": "Kabupaten Bantul",
+    "provinsi": "Daerah Istimewa Yogyakarta",
+    "slug": "kabupaten-bantul",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "95bef380465a",
+      "judul": "Kajian Muslimah",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Erlan Iskandar, S.T., M.Psi."
+      ],
+      "tanggal": "2026-12-03",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:45",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-03T08:45:00+07:00",
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "34.02",
+        "kabkota": "Kabupaten Bantul",
+        "provinsi": "Daerah Istimewa Yogyakarta",
+        "slug": "kabupaten-bantul",
+        "zona_waktu": "WIB"
+      },
+      "mode": "online",
+      "streaming": "https://youtube.com/KakErlanBercerita",
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16377",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T14:56:43+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-02T16:47:51+00:00",
+      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
+    }
+  ]
+}
