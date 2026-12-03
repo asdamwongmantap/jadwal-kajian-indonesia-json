@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-03T11:43:41+00:00",
+  "dibuat": "2026-12-03T20:59:24+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,55 +8,8 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 14,
+  "jumlah": 13,
   "kajian": [
-    {
-      "id": "3830e5e1599f",
-      "judul": "Kajian Muslimah Pagi ini — Jangan Lupa Hadir, Ukhti!",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Dr. Aspri Rahmat Azai, M.A."
-      ],
-      "tanggal": "2026-12-03",
-      "tanggal_perkiraan": false,
-      "hari": "Kamis",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-03T09:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Raudhatul Jannah Pekanbaru",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16434",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-03T01:14:19+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-03T11:43:41+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
-    },
     {
       "id": "5b142ed32fa5",
       "judul": "Info Kajian Rutin Hari Ini & Besok",
@@ -102,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-02T07:01:11+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
     },
     {
       "id": "3dba418c8dce",
@@ -351,7 +304,7 @@
         }
       ],
       "pertama_dilihat": "2026-11-04T17:20:26+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
     },
     {
       "id": "a24c57e43327",

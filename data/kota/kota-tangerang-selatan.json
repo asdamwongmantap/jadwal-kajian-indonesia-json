@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-03T11:43:41+00:00",
+  "dibuat": "2026-12-03T20:59:24+00:00",
   "wilayah": {
     "kode": "36.74",
     "kabkota": "Kota Tangerang Selatan",
@@ -8,8 +8,149 @@
     "slug": "kota-tangerang-selatan",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 4,
   "kajian": [
+    {
+      "id": "61b872a5b450",
+      "judul": "Kajian Kitab Rutin Setiap Jum'at Untuk Umum Ikhwan & Akhwat",
+      "tema": null,
+      "kitab": "Rutin Setiap Jum'at Untuk Umum Ikhwan & Akhwat",
+      "ustadz": [
+        "| Ustadz Aep Saepullah ibnu Ahmad, Lc."
+      ],
+      "tanggal": "2026-12-04",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "| MASJID AGUNG AL MUJAHIDIN, JL Siliwangi Raya No.1, Pamulang TANGSEL",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/3w4eF216fryJaJDC8"
+      },
+      "wilayah": {
+        "kode": "36.74",
+        "kabkota": "Kota Tangerang Selatan",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16495",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-03T20:45:38+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
+    },
+    {
+      "id": "d80c06a88284",
+      "judul": null,
+      "tema": "Allah Maha Melimpahkan Kebaikan (Al-Barr)",
+      "kitab": "Fikih Asma'ul Husna",
+      "ustadz": [
+        "Ustadz Ahmad Ali Rozaq, Lc."
+      ],
+      "tanggal": "2026-12-04",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al-Barkah Sawah Baru",
+        "alamat": "Ciputat",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.74",
+        "kabkota": "Kota Tangerang Selatan",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16500",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-03T20:48:39+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
+    },
+    {
+      "id": "904d8feabba6",
+      "judul": "INFO KAJIAN RUTIN: Masjid Jami' Utsman bin Affan",
+      "tema": "Jejak Surat Nabi Kepada Para Raja",
+      "kitab": "Fikih Sirah Nabawiyyah",
+      "ustadz": [
+        "Ustadz Fachrurozi Ibn Mu'allim"
+      ],
+      "tanggal": "2026-12-06",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Jami' Utsman bin Affan",
+        "alamat": "Jl. Murjaya, Jurangmangu Barat, Pd. Aren, Tangerang Selatan",
+        "peta": "https://bit.ly/mapsMUBA"
+      },
+      "wilayah": {
+        "kode": "36.74",
+        "kabkota": "Kota Tangerang Selatan",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16494",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-03T20:45:09+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
+    },
     {
       "id": "497163430342",
       "judul": null,

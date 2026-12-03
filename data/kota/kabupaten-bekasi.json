@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-03T11:43:41+00:00",
+  "dibuat": "2026-12-03T20:59:24+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,32 +8,30 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 5,
+  "jumlah": 4,
   "kajian": [
     {
-      "id": "3f633de0eeaf",
-      "judul": "Kajian Khusus Akhwat",
-      "tema": "Kitab Tafsir Juz 'Amma",
+      "id": "56b2a678046f",
+      "judul": null,
+      "tema": null,
       "kitab": null,
-      "ustadz": [
-        "Ustadzah Aminah Lc., M.HI."
-      ],
-      "tanggal": "2026-12-03",
-      "tanggal_perkiraan": false,
-      "hari": "Kamis",
+      "ustadz": [],
+      "tanggal": "2026-12-04",
+      "tanggal_perkiraan": true,
+      "hari": "Jumat",
       "rutin": null,
       "waktu": {
-        "mulai": "10:00",
-        "selesai": "11:30",
-        "acuan_shalat": null,
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dhuha",
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-03T10:00:00+07:00",
+      "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Nurul Iman Graha Kalimas 1",
-        "alamat": "Jl. Harmoni Setiadharma Tambun Selatan Bekasi",
-        "peta": "https://maps.app.goo.gl/5swNKj1uMDyfz4iq5"
+        "nama": "Masjid Fatimah (Fikrul Akbar Islamic School - FAIS)",
+        "alamat": "Kp. Pulo Asem, Babelan Kota, Kec. Babelan, Kab. Bekasi, Jawa Barat 17611",
+        "peta": "https://maps.app.goo.gl/vh5EA7eDFjjGwDzN9"
       },
       "wilayah": {
         "kode": "32.16",
@@ -44,42 +42,42 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": "akhwat",
+      "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16422",
+          "url": "https://t.me/jadwalkajiansunnah/16512",
           "diteruskan_dari": null,
-          "diposting": "2026-12-03T00:29:43+00:00"
+          "diposting": "2026-12-03T20:57:14+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-03T11:43:41+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
+      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
     },
     {
-      "id": "6f4b23dd89a9",
-      "judul": "Kajian Kamis Muslimah",
-      "tema": null,
-      "kitab": "Jilid 2, hal.94 dst.)",
+      "id": "66b3675544af",
+      "judul": "Kajian Rutin Jum'at Malam",
+      "tema": "Kitab Bahjatun Nazhirin (Syarah Riyadhush Sholihin)",
+      "kitab": null,
       "ustadz": [
-        "Ustadz Muhammad Mukhtar, Lc, MH"
+        "Ustadz Muhlis Mubarok, Lc."
       ],
-      "tanggal": "2026-12-03",
+      "tanggal": "2026-12-04",
       "tanggal_perkiraan": false,
-      "hari": "Kamis",
+      "hari": "Jumat",
       "rutin": null,
       "waktu": {
-        "mulai": "13:30",
-        "selesai": "15:00",
-        "acuan_shalat": null,
-        "relasi": null
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-03T13:30:00+07:00",
+      "mulai_iso": null,
       "tempat": {
-        "nama": null,
-        "alamat": null,
+        "nama": "Masjid At-Taqwa BPN",
+        "alamat": "Lippo Cikarang",
         "peta": null
       },
       "wilayah": {
@@ -89,65 +87,20 @@
         "slug": "kabupaten-bekasi",
         "zona_waktu": "WIB"
       },
-      "mode": "online",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16388",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-02T15:03:48+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-02T16:47:51+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
-    },
-    {
-      "id": "ed50315e15ba",
-      "judul": "Kajian Muslimah",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-03",
-      "tanggal_perkiraan": true,
-      "hari": "Kamis",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Ashar",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Ma'had An-Najiyah",
-        "alamat": "Jl. Cendrawasih 1, Telagamurni, Kec. Cikarang Barat, Kab. Bekasi, Jawa Barat 17530",
-        "peta": "https://maps.app.goo.gl/Sf3TYF89M2sjjtq89"
-      },
-      "wilayah": {
-        "kode": "32.16",
-        "kabkota": "Kabupaten Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bekasi",
-        "zona_waktu": "WIB"
-      },
       "mode": "offline",
       "streaming": null,
-      "peserta": "akhwat",
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16420",
+          "url": "https://t.me/jadwalkajiansunnah/16475",
           "diteruskan_dari": null,
-          "diposting": "2026-12-03T00:28:52+00:00"
+          "diposting": "2026-12-03T20:28:56+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-03T11:43:41+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
+      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
     },
     {
       "id": "21aa39b58e79",
@@ -192,7 +145,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-03T11:43:41+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
     },
     {
       "id": "5fee26cfe3c2",

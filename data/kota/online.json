@@ -1,29 +1,29 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-03T11:43:41+00:00",
+  "dibuat": "2026-12-03T20:59:24+00:00",
   "wilayah": null,
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
     {
-      "id": "716b814f6850",
-      "judul": "Kajian Rutin Untuk Perempuan",
-      "tema": "Fiqih Sunnah Wanita",
+      "id": "60f2dfa3044f",
+      "judul": "Kajian Rutin Untuk Umum",
+      "tema": null,
       "kitab": null,
       "ustadz": [
-        "Ustadzah Hani Nurul Husna, Lc."
+        "Ustadz Abu Bakar Al-Akhdory, Lc., M.Pd."
       ],
-      "tanggal": "2026-12-03",
+      "tanggal": "2026-12-04",
       "tanggal_perkiraan": false,
-      "hari": "Kamis",
+      "hari": "Jumat",
       "rutin": null,
       "waktu": {
-        "mulai": "09:30",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-03T09:30:00+07:00",
+      "mulai_iso": null,
       "tempat": {
         "nama": null,
         "alamat": null,
@@ -32,59 +32,18 @@
       "wilayah": null,
       "mode": "online",
       "streaming": "https://youtube.com/masjidashshaff",
-      "peserta": null,
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16415",
+          "url": "https://t.me/jadwalkajiansunnah/16513",
           "diteruskan_dari": null,
-          "diposting": "2026-12-02T21:04:57+00:00"
+          "diposting": "2026-12-03T20:58:48+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-03T11:43:41+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
-    },
-    {
-      "id": "7bd49a1c8022",
-      "judul": null,
-      "tema": "Bab 18 Disunnahkan untuk Menulis Wasiat",
-      "kitab": "Menghidupkan Sunnah-sunnah yang Terlupakan",
-      "ustadz": [
-        "Ustadz Khalid Basalamah"
-      ],
-      "tanggal": "2026-12-03",
-      "tanggal_perkiraan": false,
-      "hari": "Kamis",
-      "rutin": null,
-      "waktu": {
-        "mulai": "12:30",
-        "selesai": "13:30",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-03T12:30:00+07:00",
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": null,
-      "mode": "online",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16409",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-02T20:53:43+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-03T11:43:41+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
+      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
     },
     {
       "id": "8a57b556d849",

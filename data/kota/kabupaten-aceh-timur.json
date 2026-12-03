@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-03T11:43:41+00:00",
+  "dibuat": "2026-12-03T20:59:24+00:00",
   "wilayah": {
     "kode": "11.03",
     "kabkota": "Kabupaten Aceh Timur",
@@ -11,21 +11,21 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "b7f89eda7e21",
+      "id": "b8af7f7c5256",
       "judul": null,
-      "tema": "Ikuti Agama Nabi Ibrahim yang Hanif Pembahasan Kitab Al-Ushul Ats-Tsalatsah (Tiga Landasan Utama) karya Syaikh Muhammad At-Tamimi",
+      "tema": "Jagalah Sholatmu",
       "kitab": null,
       "ustadz": [
-        "Ustadz Asep Zaenudin bin Anif Suwardani"
+        "Ustadz Cecep Abu Rozan, Lc."
       ],
-      "tanggal": "2026-12-03",
+      "tanggal": "2026-12-04",
       "tanggal_perkiraan": true,
-      "hari": "Kamis",
+      "hari": "Jumat",
       "rutin": null,
       "waktu": {
-        "mulai": "12:15",
-        "selesai": "13:00",
-        "acuan_shalat": null,
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
         "relasi": null
       },
       "zona_waktu": "WIB",
@@ -49,13 +49,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16379",
+          "url": "https://t.me/jadwalkajiansunnah/16478",
           "diteruskan_dari": null,
-          "diposting": "2026-12-02T14:57:17+00:00"
+          "diposting": "2026-12-03T20:30:28+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-02T16:47:51+00:00",
-      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
+      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
+      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
     }
   ]
 }
