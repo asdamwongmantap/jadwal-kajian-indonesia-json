@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-02T16:47:51+00:00",
+  "dibuat": "2026-12-03T11:43:41+00:00",
   "wilayah": {
     "kode": "18.71",
     "kabkota": "Kota Bandar Lampung",
@@ -8,7 +8,7 @@
     "slug": "kota-bandar-lampung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 8,
+  "jumlah": 7,
   "kajian": [
     {
       "id": "6d2042f40398",
@@ -375,53 +375,6 @@
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
       "terakhir_dilihat": "2026-11-11T17:14:53+00:00"
-    },
-    {
-      "id": "3e18f1e7433f",
-      "judul": null,
-      "tema": null,
-      "kitab": "Metode Asy-Syafi'i (Ilmu Tajwid Praktis)",
-      "ustadz": [
-        "Udo Faizul Abu Ghozi"
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": "Kegiatan Belajar, InsyaAllahu ta'ala, setiap Malam Ahad Ba'da Isya",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Isya",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid AL-Hayah (Khusus Ikhwan)",
-        "alamat": null,
-        "peta": "https://goo.gl/maps/TUp1W1Jw8by"
-      },
-      "wilayah": {
-        "kode": "18.71",
-        "kabkota": "Kota Bandar Lampung",
-        "provinsi": "Lampung",
-        "slug": "kota-bandar-lampung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "ikhwan",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/12307",
-          "diteruskan_dari": null,
-          "diposting": "2026-10-16T23:38:45+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-17T13:00:59+00:00",
-      "terakhir_dilihat": "2026-10-18T23:11:37+00:00"
     },
     {
       "id": "9a591c5f2fb7",

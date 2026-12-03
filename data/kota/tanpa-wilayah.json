@@ -1,48 +1,9 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-02T16:47:51+00:00",
+  "dibuat": "2026-12-03T11:43:41+00:00",
   "wilayah": null,
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "f536835fd026",
-      "judul": "Kajian Rabu ke-1 & 2 ba'da Maghrib",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-02",
-      "tanggal_perkiraan": true,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Nurul Iman Blok M Square Lt. 7",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": null,
-      "mode": "hybrid",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16228",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-01T19:28:21+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-02T07:01:11+00:00",
-      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
-    },
     {
       "id": "78cc40adb078",
       "judul": null,

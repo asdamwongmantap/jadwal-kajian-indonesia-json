@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-02T16:47:51+00:00",
+  "dibuat": "2026-12-03T11:43:41+00:00",
   "wilayah": {
     "kode": "32.01",
     "kabkota": "Kabupaten Bogor",
@@ -8,7 +8,7 @@
     "slug": "kabupaten-bogor",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
     {
       "id": "5a357bfab382",
@@ -55,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-02T16:47:51+00:00",
-      "terakhir_dilihat": "2026-12-02T16:47:51+00:00"
+      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
     },
     {
       "id": "d8975b197eb0",
@@ -103,6 +103,53 @@
       ],
       "pertama_dilihat": "2026-11-27T19:03:05+00:00",
       "terakhir_dilihat": "2026-11-27T19:03:05+00:00"
+    },
+    {
+      "id": "ff5956a93a0d",
+      "judul": null,
+      "tema": "Terangkan keadaanku kepada Tuhanmu",
+      "kitab": "Al Hidayah Fii Aqidah",
+      "ustadz": [
+        "Ustadz Zulfi Shaleh Askar, Lc."
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": "》Waktu : Ba'da Maghrib – selesai (setiap rabu)",
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "11:00",
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Ikhlas",
+        "alamat": "(Perumahan Puri Nirwana 2), Harapan Jaya, Kec. Cibinong, Cibinong – Bogor",
+        "peta": "https://maps.app.goo.gl/zMJvC2xXj23KwaHi6"
+      },
+      "wilayah": {
+        "kode": "32.01",
+        "kabkota": "Kabupaten Bogor",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bogor",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16324",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-02T01:19:14+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-03T11:43:41+00:00",
+      "terakhir_dilihat": "2026-12-03T11:43:41+00:00"
     }
   ]
 }
