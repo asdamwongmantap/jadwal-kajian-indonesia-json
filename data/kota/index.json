@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-03T20:59:24+00:00",
+  "dibuat": "2026-12-04T10:39:17+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -135,7 +135,7 @@
       "kabkota": "Kota Administrasi Jakarta Timur",
       "provinsi": "Daerah Khusus Ibukota Jakarta",
       "kode": "31.75",
-      "jumlah": 2,
+      "jumlah": 3,
       "file": "kota/kota-administrasi-jakarta-timur.json"
     },
     {
@@ -279,7 +279,7 @@
       "kabkota": null,
       "provinsi": null,
       "kode": null,
-      "jumlah": 2,
+      "jumlah": 3,
       "file": "kota/online.json"
     },
     {
@@ -287,7 +287,7 @@
       "kabkota": null,
       "provinsi": null,
       "kode": null,
-      "jumlah": 2,
+      "jumlah": 3,
       "file": "kota/tanpa-wilayah.json"
     }
   ]

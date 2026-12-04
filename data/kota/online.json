@@ -1,8 +1,8 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-03T20:59:24+00:00",
+  "dibuat": "2026-12-04T10:39:17+00:00",
   "wilayah": null,
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
     {
       "id": "60f2dfa3044f",
@@ -43,7 +43,48 @@
         }
       ],
       "pertama_dilihat": "2026-12-03T20:59:24+00:00",
-      "terakhir_dilihat": "2026-12-03T20:59:24+00:00"
+      "terakhir_dilihat": "2026-12-04T10:39:17+00:00"
+    },
+    {
+      "id": "bae4b795f0fd",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Mukhlis Abu Dzar"
+      ],
+      "tanggal": "2026-12-04",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": "https://bit.ly/masjidashshaff-googlemaps"
+      },
+      "wilayah": null,
+      "mode": "online",
+      "streaming": "https://youtube.com/masjidashshaff",
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16514",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-03T20:59:36+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-04T10:39:17+00:00",
+      "terakhir_dilihat": "2026-12-04T10:39:17+00:00"
     },
     {
       "id": "8a57b556d849",
