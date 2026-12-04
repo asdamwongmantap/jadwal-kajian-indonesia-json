@@ -1,89 +1,9 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-04T10:39:17+00:00",
+  "dibuat": "2026-12-04T18:06:49+00:00",
   "wilayah": null,
-  "jumlah": 3,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "2cefedcbba70",
-      "judul": null,
-      "tema": "Fikih Sunnah Wanita",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Mukhlis Abu Dzar"
-      ],
-      "tanggal": "2026-12-04",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-04T09:00:00+07:00",
-      "tempat": {
-        "nama": "mushola Baiti Jannati",
-        "alamat": "google map",
-        "peta": "https://maps.app.goo.gl/Z1FiZNPY5GPUkTwo9"
-      },
-      "wilayah": null,
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16473",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-03T20:28:19+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
-      "terakhir_dilihat": "2026-12-04T10:39:17+00:00"
-    },
-    {
-      "id": "82ed9bf9421a",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-04",
-      "tanggal_perkiraan": true,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": "11:41",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Soleh Hawa",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": null,
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16515",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-03T21:00:37+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-04T10:39:17+00:00",
-      "terakhir_dilihat": "2026-12-04T10:39:17+00:00"
-    },
     {
       "id": "78cc40adb078",
       "judul": null,

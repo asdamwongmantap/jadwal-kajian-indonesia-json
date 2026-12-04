@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-04T10:39:17+00:00",
+  "dibuat": "2026-12-04T18:06:49+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,100 +8,8 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "56b2a678046f",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-04",
-      "tanggal_perkiraan": true,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Dhuha",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Fatimah (Fikrul Akbar Islamic School - FAIS)",
-        "alamat": "Kp. Pulo Asem, Babelan Kota, Kec. Babelan, Kab. Bekasi, Jawa Barat 17611",
-        "peta": "https://maps.app.goo.gl/vh5EA7eDFjjGwDzN9"
-      },
-      "wilayah": {
-        "kode": "32.16",
-        "kabkota": "Kabupaten Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16512",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-03T20:57:14+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
-      "terakhir_dilihat": "2026-12-04T10:39:17+00:00"
-    },
-    {
-      "id": "66b3675544af",
-      "judul": "Kajian Rutin Jum'at Malam",
-      "tema": "Kitab Bahjatun Nazhirin (Syarah Riyadhush Sholihin)",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Muhlis Mubarok, Lc."
-      ],
-      "tanggal": "2026-12-04",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid At-Taqwa BPN",
-        "alamat": "Lippo Cikarang",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.16",
-        "kabkota": "Kabupaten Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16475",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-03T20:28:56+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-03T20:59:24+00:00",
-      "terakhir_dilihat": "2026-12-04T10:39:17+00:00"
-    },
     {
       "id": "21aa39b58e79",
       "judul": null,
@@ -145,7 +53,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-03T11:43:41+00:00",
-      "terakhir_dilihat": "2026-12-04T10:39:17+00:00"
+      "terakhir_dilihat": "2026-12-04T18:06:49+00:00"
     },
     {
       "id": "5fee26cfe3c2",
