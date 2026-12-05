@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-04T18:06:49+00:00",
+  "dibuat": "2026-12-05T02:54:19+00:00",
   "wilayah": {
     "kode": "36.71",
     "kabkota": "Kota Tangerang",
@@ -8,8 +8,196 @@
     "slug": "kota-tangerang",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 6,
   "kajian": [
+    {
+      "id": "1b3c7e789a53",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Jajang Ibnu Hajar"
+      ],
+      "tanggal": "2026-12-05",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-05T09:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Hakim",
+        "alamat": "Komplek Kehakiman, Tanah Tinggi, Kec. Tangerang, Kota Tangerang, Banten 15119",
+        "peta": "https://maps.app.goo.gl/9kxQV"
+      },
+      "wilayah": {
+        "kode": "36.71",
+        "kabkota": "Kota Tangerang",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16541",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-04T23:58:57+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
+    {
+      "id": "b5f020b32935",
+      "judul": "Kajian Kitab Al-Ushul Ats Tsalasah",
+      "tema": "3 Poin Utama yang Wajib Diketahui Seorang Muslim",
+      "kitab": "Al-Ushul Ats Tsalasah",
+      "ustadz": [
+        "Ustadz Muhammad Amru Balbeid, Lc., M.A."
+      ],
+      "tanggal": "2026-12-05",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "17:30",
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-05T17:30:00+07:00",
+      "tempat": {
+        "nama": "Musholla Al Mukhlisin",
+        "alamat": "Jl. Nuri V Perum 1, Tangerang",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.71",
+        "kabkota": "Kota Tangerang",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16554",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-05T00:34:55+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
+    {
+      "id": "5a58936f2c00",
+      "judul": null,
+      "tema": "Fiqih Sirah Nabawiyyah: Peristiwa Pemboikotan Menyeluruh dan Rasulullah Shallallahu Alaihi wa Sallam Mengungsi di Syi'ib Abu Thalib",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Haryanto"
+      ],
+      "tanggal": "2026-12-05",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Raya Rahmatan Lil'alamin",
+        "alamat": "Jl. Taman Golf Raya, RT.001/RW.08, Modernland, Buaran Indah, Kec. Tangerang, Kota Tangerang",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.71",
+        "kabkota": "Kota Tangerang",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16552",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-05T00:06:00+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
+    {
+      "id": "8938e6708484",
+      "judul": "Kajian Ba'da Dzuhur",
+      "tema": "Kajian Kitab Syarhus Sunnah - Pertemuan II",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Adam Badar Bajrey, Lc."
+      ],
+      "tanggal": "2026-12-05",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Raya Rahmatan Lil'alamin",
+        "alamat": "Jl. Taman Golf Raya, RT.001/RW.08, Modernland, Buaran Indah, Kec. Tangerang, Kota Tangerang",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.71",
+        "kabkota": "Kota Tangerang",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16543",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-05T00:00:09+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
     {
       "id": "f20c86f83fdd",
       "judul": null,

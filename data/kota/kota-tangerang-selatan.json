@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-04T18:06:49+00:00",
+  "dibuat": "2026-12-05T02:54:19+00:00",
   "wilayah": {
     "kode": "36.74",
     "kabkota": "Kota Tangerang Selatan",
@@ -8,8 +8,149 @@
     "slug": "kota-tangerang-selatan",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 5,
   "kajian": [
+    {
+      "id": "f93cc1546dc6",
+      "judul": null,
+      "tema": "Perjalanan Dakwah Nabi Musa – Tafsir Al-Qur'an Surat Al-Qashash",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Dr. Emha Hasan Nasrullah, M.A."
+      ],
+      "tanggal": "2026-12-05",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-05T08:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al-Barkah Sawah Baru",
+        "alamat": "Ciputat",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.74",
+        "kabkota": "Kota Tangerang Selatan",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16542",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-04T23:59:20+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
+    {
+      "id": "491beeb02613",
+      "judul": "Kajian Rutin Sabtu Duha",
+      "tema": null,
+      "kitab": "Asbabu Ziyadatil Iman wa Nuqshanih",
+      "ustadz": [
+        "Ustadz Anshory Hadi, LC."
+      ],
+      "tanggal": "2026-12-05",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "10:30",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-05T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Munawwarah",
+        "alamat": "Perumahan Sarana Indah Permai Kedaung - Pamulang, Sebab-sebab bertambahnya Iman dan Kurangnya",
+        "peta": "https://maps.app.goo.gl/56N9qvtqCx9o5FFm7?g_st=aw"
+      },
+      "wilayah": {
+        "kode": "36.74",
+        "kabkota": "Kota Tangerang Selatan",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16538",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-04T23:57:40+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
+    {
+      "id": "8f021f920b96",
+      "judul": null,
+      "tema": "Sumber Akidah adalah Hadits Rasulullah (Point ke-4 dan seterusnya)",
+      "kitab": "Ushul Sunnah",
+      "ustadz": [
+        "Ustadz Mohammad Nursamsul Qamar, Lc."
+      ],
+      "tanggal": "2026-12-05",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al-Barkah Sawah Baru",
+        "alamat": "Ciputat",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.74",
+        "kabkota": "Kota Tangerang Selatan",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16551",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-05T00:05:14+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
     {
       "id": "904d8feabba6",
       "judul": "INFO KAJIAN RUTIN: Masjid Jami' Utsman bin Affan",
@@ -55,7 +196,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-03T20:59:24+00:00",
-      "terakhir_dilihat": "2026-12-04T18:06:49+00:00"
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
     },
     {
       "id": "497163430342",

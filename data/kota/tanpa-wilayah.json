@@ -1,9 +1,50 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-04T18:06:49+00:00",
+  "dibuat": "2026-12-05T02:54:19+00:00",
   "wilayah": null,
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "2eef6728037f",
+      "judul": "Kajian Rutin Untuk Umum",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Farhan Abu Furaihan, Lc."
+      ],
+      "tanggal": "2026-12-05",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Hijrah Discovery Flamine",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/rqtdXFber8komogn9?g_st=ic"
+      },
+      "wilayah": null,
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16548",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-05T00:03:49+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
+      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
     {
       "id": "78cc40adb078",
       "judul": null,
