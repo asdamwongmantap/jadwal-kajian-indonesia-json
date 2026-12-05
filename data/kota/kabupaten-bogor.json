@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-05T02:54:19+00:00",
+  "dibuat": "2026-12-05T18:07:59+00:00",
   "wilayah": {
     "kode": "32.01",
     "kabkota": "Kabupaten Bogor",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-bogor",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "40cf1fbc5de9",
-      "judul": "Kajian Rutin Sabtu Pekan ke 1",
-      "tema": "10 KAIDAH TAZKIYATUN NAFS (Lanjutan point ke 6-10) dan TAKWA",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Muammar At Tamimi, Lc , pada"
-      ],
-      "tanggal": "2026-12-05",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-05T09:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Istiqomah",
-        "alamat": "IKEA Sentul City",
-        "peta": "https://share.google/hMt4l4R3SSWirqMij"
-      },
-      "wilayah": {
-        "kode": "32.01",
-        "kabkota": "Kabupaten Bogor",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bogor",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16537",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-04T23:55:27+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-05T02:54:19+00:00",
-      "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
-    },
     {
       "id": "d8975b197eb0",
       "judul": null,

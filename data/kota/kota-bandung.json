@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-05T02:54:19+00:00",
+  "dibuat": "2026-12-05T18:07:59+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,8 +8,55 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "391fd6aee9f1",
+      "judul": null,
+      "tema": "Bercanda Boleh Aja, Tapi Jangan Keterlaluan Yaa!",
+      "kitab": null,
+      "ustadz": [
+        "Kak Yogi Triandi, B.a."
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "13:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-12T13:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Besar Baitul Muttaqin",
+        "alamat": "Jl.Purwakarta No.171, Antapani Tengah, Bandung",
+        "peta": "https://maps.app.goo.gl/4RbKFcrsAisqEe6PA"
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "anak",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16564",
+          "diteruskan_dari": "Kajian Anak Kak Yogi",
+          "diposting": "2026-12-05T04:24:37+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-05T18:07:59+00:00",
+      "terakhir_dilihat": "2026-12-05T18:07:59+00:00"
+    },
     {
       "id": "2a1dc7c25614",
       "judul": null,
