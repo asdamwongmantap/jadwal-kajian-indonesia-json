@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-06T02:20:23+00:00",
+  "dibuat": "2026-12-06T17:58:13+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -151,7 +151,7 @@
       "kabkota": "Kota Bekasi",
       "provinsi": "Jawa Barat",
       "kode": "32.75",
-      "jumlah": 7,
+      "jumlah": 6,
       "file": "kota/kota-bekasi.json"
     },
     {
@@ -159,7 +159,7 @@
       "kabkota": "Kota Bogor",
       "provinsi": "Jawa Barat",
       "kode": "32.71",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kota-bogor.json"
     },
     {
@@ -175,7 +175,7 @@
       "kabkota": "Kota Makassar",
       "provinsi": "Sulawesi Selatan",
       "kode": "73.71",
-      "jumlah": 2,
+      "jumlah": 1,
       "file": "kota/kota-makassar.json"
     },
     {
@@ -191,7 +191,7 @@
       "kabkota": "Kota Pekanbaru",
       "provinsi": "Riau",
       "kode": "14.71",
-      "jumlah": 13,
+      "jumlah": 15,
       "file": "kota/kota-pekanbaru.json"
     },
     {
@@ -215,7 +215,7 @@
       "kabkota": "Kota Tangerang Selatan",
       "provinsi": "Banten",
       "kode": "36.74",
-      "jumlah": 2,
+      "jumlah": 1,
       "file": "kota/kota-tangerang-selatan.json"
     },
     {
