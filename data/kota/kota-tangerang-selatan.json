@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-06T17:58:13+00:00",
+  "dibuat": "2026-12-07T02:32:22+00:00",
   "wilayah": {
     "kode": "36.74",
     "kabkota": "Kota Tangerang Selatan",
@@ -8,7 +8,7 @@
     "slug": "kota-tangerang-selatan",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
     {
       "id": "497163430342",
@@ -56,6 +56,53 @@
       ],
       "pertama_dilihat": "2026-11-10T03:33:46+00:00",
       "terakhir_dilihat": "2026-11-10T03:33:46+00:00"
+    },
+    {
+      "id": "86676277f693",
+      "judul": "Kajian Rutin Bahas Kitab",
+      "tema": "Manzhumah Al Qowaid Al Fiqhiyyah (Kaedah-Kaedah Fiqih)",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Bagas Abu Harun, BA"
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": "Hari: Setiap Senin – Jum'at",
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid An-Naba",
+        "alamat": "Graha Raya Bintaro",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.74",
+        "kabkota": "Kota Tangerang Selatan",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16639",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-06T21:16:34+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-07T02:32:22+00:00",
+      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
     }
   ]
 }

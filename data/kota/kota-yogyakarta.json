@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-06T17:58:13+00:00",
+  "dibuat": "2026-12-07T02:32:22+00:00",
   "wilayah": {
     "kode": "34.71",
     "kabkota": "Kota Yogyakarta",
@@ -8,8 +8,55 @@
     "slug": "kota-yogyakarta",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "a759a5d837e6",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Dr. Muhammad Abduh Tuasikal. InsyaAllah kita belajar dari tema \"Manusia Bisa Leb"
+      ],
+      "tanggal": "2026-12-07",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:30",
+        "selesai": "10:30",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-07T08:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Kampus UGM",
+        "alamat": "Yogyakarta, Khusus muslimah",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "34.71",
+        "kabkota": "Kota Yogyakarta",
+        "provinsi": "Daerah Istimewa Yogyakarta",
+        "slug": "kota-yogyakarta",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16617",
+          "diteruskan_dari": "Info Kajian UMAT (Ustadz Muhammad Abduh Tuasikal)",
+          "diposting": "2026-12-06T20:58:17+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-07T02:32:22+00:00",
+      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
+    },
     {
       "id": "f2fc3c85a110",
       "judul": "Kajian Kitab Al-Kabair – Dosa Besar Ke-16",
