@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-07T02:32:22+00:00",
+  "dibuat": "2026-12-07T22:58:56+00:00",
   "wilayah": {
     "kode": "32.78",
     "kabkota": "Kota Tasikmalaya",
@@ -8,102 +8,8 @@
     "slug": "kota-tasikmalaya",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "9cd19eb1f979",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Abu Ilyas"
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": "Setiap Hari Rabu",
-      "waktu": {
-        "mulai": "13:30",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Bani Kholil",
-        "alamat": "JL. Seladarma Gg. H. Safe'i 02/05, Kalektoran, Kota Tasikmalaya",
-        "peta": "https://maps.app.goo.gl/aMVQVQAV2qbKwopG8?g_st=ac"
-      },
-      "wilayah": {
-        "kode": "32.78",
-        "kabkota": "Kota Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/12713",
-          "diteruskan_dari": "Ma'had Al-Ihsan Al-Atsary",
-          "diposting": "2026-10-21T08:14:45+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-21T14:32:10+00:00",
-      "terakhir_dilihat": "2026-10-23T23:51:41+00:00"
-    },
-    {
-      "id": "cea1625c62ab",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Al-Ustadz Ayip Saepudin, Lc."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Kamis",
-      "rutin": "Setiap Hari Kamis",
-      "waktu": {
-        "mulai": "16:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Bani Kholil",
-        "alamat": "JL. Seladarma Gang Haji Safe'i 02/05, Kalektoran, Kota Tasikmalaya",
-        "peta": "https://maps.app.goo.gl/aMVQVQAV2qbKwopG8?g_st=ac"
-      },
-      "wilayah": {
-        "kode": "32.78",
-        "kabkota": "Kota Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/12782",
-          "diteruskan_dari": "Ma'had Al-Ihsan Al-Atsary",
-          "diposting": "2026-10-22T07:51:28+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-22T14:34:00+00:00",
-      "terakhir_dilihat": "2026-10-23T23:51:41+00:00"
-    },
     {
       "id": "0a63152ae5be",
       "judul": "Kajian Tafsir Qur-An",

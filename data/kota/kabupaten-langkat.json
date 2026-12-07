@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-07T02:32:22+00:00",
+  "dibuat": "2026-12-07T22:58:56+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "d68d68346711",
-      "judul": null,
-      "tema": "Reminder Kajian Al-Aqidah Al-Wasithiyah",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Mahfudz Umri, Lc."
-      ],
-      "tanggal": "2026-12-07",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": "https://goo.gl/maps/pr8SW"
-      },
-      "wilayah": {
-        "kode": "12.05",
-        "kabkota": "Kabupaten Langkat",
-        "provinsi": "Sumatera Utara",
-        "slug": "kabupaten-langkat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "online",
-      "streaming": "https://youtube.com/live/SUolyIoJwR4",
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16620",
-          "diteruskan_dari": "Masjid Mu'adz bin Jabal",
-          "diposting": "2026-12-06T21:00:13+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-07T02:32:22+00:00",
-      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
-    },
     {
       "id": "4bb1993d9698",
       "judul": "Pengajian Kitab Rutin",

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-07T02:32:22+00:00",
+  "dibuat": "2026-12-07T22:58:56+00:00",
   "wilayah": {
     "kode": "31.71",
     "kabkota": "Kota Administrasi Jakarta Pusat",
@@ -8,207 +8,19 @@
     "slug": "kota-administrasi-jakarta-pusat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 6,
+  "jumlah": 4,
   "kajian": [
     {
-      "id": "4ad5055561ed",
-      "judul": "Kajian Senin Pekan ke 1 & 4",
-      "tema": "KEADAAN DI HARI KIAMAT (Kitab At-Tadzkirah #79)",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Luthfi Abdul Jabbar, Lc."
-      ],
-      "tanggal": "2026-12-07",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": "10:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-07T10:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid At-Taufiq",
-        "alamat": "Jalan Cempaka Putih Timur VI Jakarta Pusat",
-        "peta": "https://maps.app.goo.gl/eEL6kbUgcD93U62F9"
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16631",
-          "diteruskan_dari": "R",
-          "diposting": "2026-12-06T21:09:26+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-07T02:32:22+00:00",
-      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
-    },
-    {
-      "id": "464b88228e71",
-      "judul": "Kajian Dialog Zuhur",
-      "tema": "Kajian Tasawuf : Kitab Ar-Risalatul Qusyairiyyah Fit-Tashawwuf",
-      "kitab": null,
-      "ustadz": [
-        "Prof. Dr. H. Bambang Irawan, MA."
-      ],
-      "tanggal": "2026-12-07",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Dzuhur",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-06T17:58:13.609140+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-06T17:58:13+00:00",
-      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
-    },
-    {
-      "id": "7438d1db4bd6",
-      "judul": "Kajian Khawamisy",
-      "tema": "Al Lu'lu' Wal Marjan (HADITS)",
-      "kitab": null,
-      "ustadz": [
-        "Dr. KH. Zakky Mubarak, MA."
-      ],
-      "tanggal": "2026-12-07",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Ashar",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-06T17:58:13.609140+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-06T17:58:13+00:00",
-      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
-    },
-    {
-      "id": "79b446fba786",
-      "judul": null,
-      "tema": "TAFSIR SURAH AN-NABA' (Tafsir Juz 'Amma)",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Luthfi Abdul Jabbar, Lc."
-      ],
-      "tanggal": "2026-12-07",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Dzuhur",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Sy-Syams Transmart",
-        "alamat": "RT.10/RW.7, Cempaka Putih Timur, Kota Jakarta Pusat 10510",
-        "peta": "https://maps.app.goo.gl/5GVfPzVcwbfUWUkq9"
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16632",
-          "diteruskan_dari": "R",
-          "diposting": "2026-12-06T21:09:26+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-07T02:32:22+00:00",
-      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
-    },
-    {
-      "id": "8ea74efa310f",
+      "id": "1026e658dd04",
       "judul": "Kajian Renungan Fajar",
-      "tema": "Membentengi Diri Dari Maksiat",
+      "tema": "Berbuat Baik Kepada Tetangga",
       "kitab": null,
       "ustadz": [
-        "Drs. H. Hasanuddin Sinaga, M.A."
+        "Drs. H.A. Dzulfatah Yasin, M.Ag."
       ],
-      "tanggal": "2026-12-07",
+      "tanggal": "2026-12-08",
       "tanggal_perkiraan": false,
-      "hari": "Senin",
+      "hari": "Selasa",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -239,11 +51,105 @@
           "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
           "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
           "diteruskan_dari": null,
-          "diposting": "2026-12-06T17:58:13.609140+00:00"
+          "diposting": "2026-12-07T22:58:56.643444+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-06T17:58:13+00:00",
-      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
+      "pertama_dilihat": "2026-12-07T22:58:56+00:00",
+      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
+    },
+    {
+      "id": "2fa6e8551ae1",
+      "judul": "Kajian Khawamisy",
+      "tema": "Sullamut Taufiq (FIQIH)",
+      "kitab": null,
+      "ustadz": [
+        "H. Choirul Ansori, M.Pd.I."
+      ],
+      "tanggal": "2026-12-08",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Ashar",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-07T22:58:56.643444+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-07T22:58:56+00:00",
+      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
+    },
+    {
+      "id": "e82b7571aefa",
+      "judul": "Kajian Dialog Zuhur",
+      "tema": "Kajian Fiqh Kitab Muamalat",
+      "kitab": null,
+      "ustadz": [
+        "KH. Nur Hayyin Muhdlor, Lc, ME"
+      ],
+      "tanggal": "2026-12-08",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-07T22:58:56.643444+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-07T22:58:56+00:00",
+      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
     },
     {
       "id": "6e264addf7e6",
@@ -288,7 +194,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-04T18:06:49+00:00",
-      "terakhir_dilihat": "2026-12-07T02:32:22+00:00"
+      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
     }
   ]
 }
