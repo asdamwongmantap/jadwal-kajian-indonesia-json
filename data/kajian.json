@@ -1,8 +1,102 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-07T22:58:56+00:00",
-  "jumlah": 79,
+  "dibuat": "2026-12-08T07:06:55+00:00",
+  "jumlah": 81,
   "kajian": [
+    {
+      "id": "61955e872ef9",
+      "judul": "Kajian Khusus Wanita Muslimah",
+      "tema": "Syarah Masail Jahiliyyah",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ahmad Jahidin, Lc."
+      ],
+      "tanggal": "2026-12-08",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-08T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Jami' Al Badr",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/FcTVZErVRS4ZLeoa8"
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16666",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-08T01:18:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-08T07:06:55+00:00",
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
+    },
+    {
+      "id": "54b947ebfdca",
+      "judul": "Kajian Rutin Tafsir Al-Qur'an",
+      "tema": "Kajian Rutin Tafsir Al-Qur'an",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Fadhlullah Juned, Lc."
+      ],
+      "tanggal": "2026-12-08",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-08T09:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Hijrah",
+        "alamat": "Markaz Sunnah Nusantara Al Hijrah",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16667",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-08T01:19:21+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-08T07:06:55+00:00",
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
+    },
     {
       "id": "1026e658dd04",
       "judul": "Kajian Renungan Fajar",
@@ -373,7 +467,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-05T18:07:59+00:00",
-      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
     },
     {
       "id": "57b5bfa109d4",
@@ -420,7 +514,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-06T17:58:13+00:00",
-      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
     },
     {
       "id": "115eb5d602c0",
@@ -467,7 +561,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-07T02:32:22+00:00",
-      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
     },
     {
       "id": "dd3d80ca1eaf",
@@ -1095,7 +1189,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-05T18:07:59+00:00",
-      "terakhir_dilihat": "2026-12-06T17:58:13+00:00"
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
     },
     {
       "id": "497163430342",
@@ -1520,7 +1614,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-11T13:05:01+00:00",
-      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
     },
     {
       "id": "599b848cefba",
@@ -1981,7 +2075,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-07T22:58:56+00:00",
-      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
     },
     {
       "id": "5c39c3be8662",
@@ -3851,7 +3945,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-07T02:32:22+00:00",
-      "terakhir_dilihat": "2026-12-07T22:58:56+00:00"
+      "terakhir_dilihat": "2026-12-08T07:06:55+00:00"
     },
     {
       "id": "0a63152ae5be",
