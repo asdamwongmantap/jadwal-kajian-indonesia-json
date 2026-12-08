@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-08T07:06:55+00:00",
+  "dibuat": "2026-12-08T21:26:25+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -207,7 +207,7 @@
       "kabkota": "Kota Pekanbaru",
       "provinsi": "Riau",
       "kode": "14.71",
-      "jumlah": 16,
+      "jumlah": 13,
       "file": "kota/kota-pekanbaru.json"
     },
     {
@@ -249,14 +249,6 @@
       "kode": "34.71",
       "jumlah": 1,
       "file": "kota/kota-yogyakarta.json"
-    },
-    {
-      "slug": "online",
-      "kabkota": null,
-      "provinsi": null,
-      "kode": null,
-      "jumlah": 1,
-      "file": "kota/online.json"
     },
     {
       "slug": "tanpa-wilayah",
