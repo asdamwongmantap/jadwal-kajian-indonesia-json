@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-08T21:26:25+00:00",
+  "dibuat": "2026-12-09T05:43:59+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,8 +8,55 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 6,
+  "jumlah": 8,
   "kajian": [
+    {
+      "id": "5039486adf0a",
+      "judul": "Kajian Kitab Rutin",
+      "tema": "Tafsir Al-Qur'an : Kitab Syaikh Abdurrahman bin Nashr as-Sa'di (Surat An-Nashr/110)",
+      "kitab": "Rutin",
+      "ustadz": [
+        "Ustadz Abu Asma Andre, Lc."
+      ],
+      "tanggal": "2026-12-09",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "10:30",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-09T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al- Aqsha Kemang Pratama 1 (sebelah TK Mini Pak Kasur)",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/ysB1Ka5nbtmKq8z1A?g_st=ac"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16722",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-09T01:54:18+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
+      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
+    },
     {
       "id": "66b3a8d597df",
       "judul": null,
@@ -56,6 +103,53 @@
       ],
       "pertama_dilihat": "2026-12-02T07:01:11+00:00",
       "terakhir_dilihat": "2026-12-05T02:54:19+00:00"
+    },
+    {
+      "id": "8091fcf758b0",
+      "judul": "Kajian Rutin Rabu Malam, Pekan Kedua, 9 Desember 2026 • 30 Jumadil Akhir 1448 H",
+      "tema": "Kitab 40 Hadits Tentang Akhlak dan Adab",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Khoirul Maktum, Lc."
+      ],
+      "tanggal": "2026-12-09",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid At-Taqwa Jatibening Satu",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/LUMHnw8ytctLRcHeA?g_st=ic"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "attaqwa-jatibening",
+          "nama": "Masjid At-Taqwa Jatibening Satu",
+          "url": "https://attaqwajatibening.com/berita/kajian-rutin-rabu-malam-pekan-kedua-9-desember-2026-30-jumadil-akhir-1448-h",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-09T05:43:59.235642+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
+      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
     },
     {
       "id": "fb3a795e9f7b",

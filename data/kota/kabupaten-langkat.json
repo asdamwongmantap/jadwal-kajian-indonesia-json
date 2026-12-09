@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-08T21:26:25+00:00",
+  "dibuat": "2026-12-09T05:43:59+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,8 +8,102 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "03019f78da96",
+      "judul": "Kajian Ilmiah Islamiah",
+      "tema": "Silsilah Arba'inaat, Hadits Ke 24 \"Adab Berbicara",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ahmad Tonarih Al Atsary Hafidzohullah"
+      ],
+      "tanggal": "2026-12-09",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Izzuddin Al Qossam",
+        "alamat": "Markaz 1 Ma'had Minhajul Muslim",
+        "peta": "https://maps.app.goo.gl/wGnVmRddpMAhU4XA8*"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16702",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-09T00:52:05+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
+      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
+    },
+    {
+      "id": "ddf6d8fd3a15",
+      "judul": null,
+      "tema": "Sebab Manusia Merasa Paling Benar Sendiri",
+      "kitab": "Tafsir As-Sa'di",
+      "ustadz": [
+        "Ustadz Pamuji Hadi Waluyo, Lc."
+      ],
+      "tanggal": "2026-12-09",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Musholla Nurul Istiqomah",
+        "alamat": null,
+        "peta": "https://goo.gl/maps/MrnZEUdQw3K2"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16717",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-09T01:06:31+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
+      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
+    },
     {
       "id": "4bb1993d9698",
       "judul": "Pengajian Kitab Rutin",
