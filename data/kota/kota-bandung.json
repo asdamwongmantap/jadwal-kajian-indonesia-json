@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-10T00:11:09+00:00",
+  "dibuat": "2026-12-10T09:35:10+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,8 +8,149 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 5,
   "kajian": [
+    {
+      "id": "d10db935c923",
+      "judul": "Kajian Bareng Offline",
+      "tema": null,
+      "kitab": "A'malul Qulub)",
+      "ustadz": [
+        "Ustadz Abu Haidar As-Sundawy"
+      ],
+      "tanggal": "2026-12-10",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "16:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-10T16:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Agung Al-Ukhuwwah",
+        "alamat": "Jl.Wastukencana No. 27, Kota Bandung",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16737",
+          "diteruskan_dari": "Radio Tarbiyah Sunnah 1476 AM",
+          "diposting": "2026-12-10T00:49:21+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    },
+    {
+      "id": "b3ca4b148056",
+      "judul": "Kajian Bareng Offline",
+      "tema": "Hadits Ke-2",
+      "kitab": "Jami' min Bulughil Maram",
+      "ustadz": [
+        "Ustadz Hary Badar bin Marwan"
+      ],
+      "tanggal": "2026-12-10",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "20:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-10T20:00:00+07:00",
+      "tempat": {
+        "nama": "Studio MIMBA TV",
+        "alamat": "Jl. Kebon Gedang No. 99, Gatot Subroto, Kota Bandung",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16736",
+          "diteruskan_dari": "Radio Tarbiyah Sunnah 1476 AM",
+          "diposting": "2026-12-10T00:49:21+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    },
+    {
+      "id": "183ad7e24313",
+      "judul": "Kajian Kamis Malam Pekan ke Dua",
+      "tema": "Tafsir Surat Al-Baqarah Ayat 93-96",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ahmad Wijaya"
+      ],
+      "tanggal": "2026-12-10",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid ashSHIDDIQ",
+        "alamat": "Jl. Kebon Gedang (Gg. Hj. Siti Aisyah) Rt 02 Rw 10 Maleer, Batununggal, Kota Bandung",
+        "peta": "https://goo.gl/maps/MSDmWa8ehqS2"
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16757",
+          "diteruskan_dari": "Imam Malik Bandung",
+          "diposting": "2026-12-10T01:04:36+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    },
     {
       "id": "391fd6aee9f1",
       "judul": null,

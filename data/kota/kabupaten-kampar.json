@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-10T00:11:09+00:00",
+  "dibuat": "2026-12-10T09:35:10+00:00",
   "wilayah": {
     "kode": "14.01",
     "kabkota": "Kabupaten Kampar",
@@ -8,8 +8,55 @@
     "slug": "kabupaten-kampar",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "bc1c383d8346",
+      "judul": "Kajian Rutin Kamis Malam Pekan 2",
+      "tema": "Al Qaul Al Sadid",
+      "kitab": null,
+      "ustadz": [
+        "Dr. Helmi Basri, Lc., MA."
+      ],
+      "tanggal": "2026-12-10",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Raya MUHAMMADIYAH",
+        "alamat": "Bangkinang - Kampar",
+        "peta": "https://share.google/gVvMOYFeYgYMMIFXv"
+      },
+      "wilayah": {
+        "kode": "14.01",
+        "kabkota": "Kabupaten Kampar",
+        "provinsi": "Riau",
+        "slug": "kabupaten-kampar",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": "https://c2.siar.us/public/robbani",
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16794",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T01:46:06+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    },
     {
       "id": "53bea50179eb",
       "judul": null,
@@ -55,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-07T22:58:56+00:00",
-      "terakhir_dilihat": "2026-12-10T00:11:09+00:00"
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
     }
   ]
 }

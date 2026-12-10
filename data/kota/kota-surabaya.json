@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-10T09:35:10+00:00",
+  "wilayah": {
+    "kode": "35.78",
+    "kabkota": "Kota Surabaya",
+    "provinsi": "Jawa Timur",
+    "slug": "kota-surabaya",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "e8796498532b",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Syekh Tariq bin Al Ghuwayri"
+      ],
+      "tanggal": "2026-12-10",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Ashar",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Islamic Centre Surabaya",
+        "alamat": null,
+        "peta": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJV3zZmQr81y0RCxLMbfLvOOI"
+      },
+      "wilayah": {
+        "kode": "35.78",
+        "kabkota": "Kota Surabaya",
+        "provinsi": "Jawa Timur",
+        "slug": "kota-surabaya",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16766",
+          "diteruskan_dari": "I-Salam Karim",
+          "diposting": "2026-12-10T01:09:37+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    }
+  ]
+}

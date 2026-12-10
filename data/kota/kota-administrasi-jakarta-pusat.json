@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-10T00:11:09+00:00",
+  "dibuat": "2026-12-10T09:35:10+00:00",
   "wilayah": {
     "kode": "31.71",
     "kabkota": "Kota Administrasi Jakarta Pusat",
@@ -8,7 +8,7 @@
     "slug": "kota-administrasi-jakarta-pusat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 5,
   "kajian": [
     {
       "id": "8792bed252ff",
@@ -55,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-10T00:11:09+00:00",
-      "terakhir_dilihat": "2026-12-10T00:11:09+00:00"
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
     },
     {
       "id": "b10c51623dc3",
@@ -102,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-10T00:11:09+00:00",
-      "terakhir_dilihat": "2026-12-10T00:11:09+00:00"
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
     },
     {
       "id": "ccb7d92360a4",
@@ -149,7 +149,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-10T00:11:09+00:00",
-      "terakhir_dilihat": "2026-12-10T00:11:09+00:00"
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
     },
     {
       "id": "6e264addf7e6",
@@ -194,7 +194,54 @@
         }
       ],
       "pertama_dilihat": "2026-12-04T18:06:49+00:00",
-      "terakhir_dilihat": "2026-12-10T00:11:09+00:00"
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    },
+    {
+      "id": "e988cc0160e1",
+      "judul": "Kajian Dhuha",
+      "tema": "Ketika Amal Tidak Lagi Berguna",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ammi Nur Baits, S.T., B.A."
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-12T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid AT - ATTAUFIQ Cempaka Putih",
+        "alamat": "Cempaka Putih TIMUR VI, Jakarta Pusat",
+        "peta": "https://maps.app.goo.gl/59Jj43opQQMyLm9V7"
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16778",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T01:36:58+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
     }
   ]
 }

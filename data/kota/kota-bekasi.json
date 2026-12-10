@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-10T00:11:09+00:00",
+  "dibuat": "2026-12-10T09:35:10+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,8 +8,102 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 5,
+  "jumlah": 7,
   "kajian": [
+    {
+      "id": "ed60d5b58709",
+      "judul": "Kajian Muslimah At Taqwa",
+      "tema": "Tafsir Al-Qur'an",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Subakir Ahmad"
+      ],
+      "tanggal": "2026-12-10",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "10:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-10T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Raya At-Taqwa Rawalumbu Kota Bekasi",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/hrjSW9PErBsZhbzB8"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16774",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T01:32:10+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    },
+    {
+      "id": "88862e4aa802",
+      "judul": "Ta'lim Bulanan Ibu-Ibu At-Taqwa",
+      "tema": "Kaidah-Kaidah Al-Qur'an dalam Kehidupan",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Dr. Ahmad Sujai, M.A., M.Si."
+      ],
+      "tanggal": "2026-12-14",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:45",
+        "selesai": "11:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-14T08:45:00+07:00",
+      "tempat": {
+        "nama": "Masjid At-Taqwa Jatibening Satu",
+        "alamat": "08.45 - 11.00 Wib",
+        "peta": "https://maps.app.goo.gl/LUMHnw8ytctLRcHeA?g_st=ic"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "attaqwa-jatibening",
+          "nama": "Masjid At-Taqwa Jatibening Satu",
+          "url": "https://attaqwajatibening.com/berita/talim-bulanan-ibu-ibu-at-taqwa-senin-14-desember-2026-5-rajab-1448-h",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T09:35:10.336257+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
+      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    },
     {
       "id": "fb3a795e9f7b",
       "judul": null,
