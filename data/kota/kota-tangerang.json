@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-09T05:43:59+00:00",
+  "dibuat": "2026-12-10T00:11:09+00:00",
   "wilayah": {
     "kode": "36.71",
     "kabkota": "Kota Tangerang",
@@ -8,149 +8,8 @@
     "slug": "kota-tangerang",
     "zona_waktu": "WIB"
   },
-  "jumlah": 5,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "deb9be1bc081",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Sofyan Chalid Ruray, Lc."
-      ],
-      "tanggal": "2026-12-09",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-09T09:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al-Hakim",
-        "alamat": "Komplek Kehakiman, Jl. Kehakiman Raya, Tanah Tinggi, Kec. Tangerang, Kota Tangerang, Banten 15119",
-        "peta": "https://maps.app.goo.gl/9kxQV"
-      },
-      "wilayah": {
-        "kode": "36.71",
-        "kabkota": "Kota Tangerang",
-        "provinsi": "Banten",
-        "slug": "kota-tangerang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16706",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-09T00:56:40+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
-      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
-    },
-    {
-      "id": "2ac8c28182d2",
-      "judul": "Info Kajian Bitv",
-      "tema": null,
-      "kitab": "Huquq Kibar As-Sinn fi al-Islam",
-      "ustadz": [
-        "Ustadz Anshory Hadi, Lc."
-      ],
-      "tanggal": "2026-12-09",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Jami' Al-Jihad Ciledug",
-        "alamat": "Tangerang, ( Maps. g.co/kgs/Hkexf1 )",
-        "peta": "https://g.co/kgs/Hkexf1"
-      },
-      "wilayah": {
-        "kode": "36.71",
-        "kabkota": "Kota Tangerang",
-        "provinsi": "Banten",
-        "slug": "kota-tangerang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16708",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-09T00:57:51+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
-      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
-    },
-    {
-      "id": "3cc7141cb3c0",
-      "judul": null,
-      "tema": "Al Qowaid Al-Fiqhiyyah",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Bagas Abu Harun, BA"
-      ],
-      "tanggal": "2026-12-09",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid An-Naba",
-        "alamat": "Jl. Akses Graha Raya Km 01, Pinang - Tangerang",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "36.71",
-        "kabkota": "Kota Tangerang",
-        "provinsi": "Banten",
-        "slug": "kota-tangerang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16704",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-09T00:54:42+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
-      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
-    },
     {
       "id": "72d17cfced8c",
       "judul": null,

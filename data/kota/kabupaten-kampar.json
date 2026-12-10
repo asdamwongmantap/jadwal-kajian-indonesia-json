@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-09T05:43:59+00:00",
+  "dibuat": "2026-12-10T00:11:09+00:00",
   "wilayah": {
     "kode": "14.01",
     "kabkota": "Kabupaten Kampar",
@@ -8,109 +8,8 @@
     "slug": "kabupaten-kampar",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "b15b813cc792",
-      "judul": "Kajian Rutin Senin Malam Pekan 4",
-      "tema": "Kajian Tema : TAFSIR AL QUR'AN",
-      "kitab": null,
-      "ustadz": [
-        "Dr. Hidayatullah Ismail, Lc., MA."
-      ],
-      "tanggal": "2026-12-09",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Darul Hijrah",
-        "alamat": "Kumantan Bangkinang - Kampar",
-        "peta": "https://share.google/IbwM6IlgH7wJf8pqT"
-      },
-      "wilayah": {
-        "kode": "14.01",
-        "kabkota": "Kabupaten Kampar",
-        "provinsi": "Riau",
-        "slug": "kabupaten-kampar",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16678",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-09T00:37:21+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
-      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
-    },
-    {
-      "id": "f0178a6296a6",
-      "judul": "Kajian Rutin Rabu Malam Pekan 4",
-      "tema": "Liburan Penuh Makna",
-      "kitab": null,
-      "ustadz": [
-        "Dr. Dasman Yahya Ma'ali, Lc., MA."
-      ],
-      "tanggal": "2026-12-09",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Musholla Akhwat",
-        "alamat": "Ma'had Tahfiz Al Madania Koto Tibun - Kampar",
-        "peta": "https://maps.app.goo.gl/hpnfmmmCizVcQiMn6"
-      },
-      "wilayah": {
-        "kode": "14.01",
-        "kabkota": "Kabupaten Kampar",
-        "provinsi": "Riau",
-        "slug": "kabupaten-kampar",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": "https://c2.siar.us/public/robbani",
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16674",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-09T00:35:20+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16686",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-09T00:42:59+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
-      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
-    },
     {
       "id": "53bea50179eb",
       "judul": null,
@@ -156,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-07T22:58:56+00:00",
-      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
+      "terakhir_dilihat": "2026-12-10T00:11:09+00:00"
     }
   ]
 }

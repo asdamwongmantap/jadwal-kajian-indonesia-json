@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-09T05:43:59+00:00",
+  "dibuat": "2026-12-10T00:11:09+00:00",
   "wilayah": {
     "kode": "31.74",
     "kabkota": "Kota Administrasi Jakarta Selatan",
@@ -8,102 +8,8 @@
     "slug": "kota-administrasi-jakarta-selatan",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "e45b9d6877ce",
-      "judul": "Kajian Ummahat Alhaamidiyah Taklim",
-      "tema": "Kitab Sirah Nabawiyyah",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Habib Taufiq Al Haddad, ST., SH., MM."
-      ],
-      "tanggal": "2026-12-09",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:30",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-09T09:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Alhaamidiyah",
-        "alamat": "Jl. TB Simatupang No.1, (Samping Gedung AD Premier). Belakang Ex pom bensin tb simatupang. Ragunan – Jakarta Selatan",
-        "peta": "https://maps.app.goo.gl/uDHbVNQvm5dw3y8y6"
-      },
-      "wilayah": {
-        "kode": "31.74",
-        "kabkota": "Kota Administrasi Jakarta Selatan",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-selatan",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": "https://www.youtube.com/live/MKzcmuTQR_8?si=u_H7AHThe8CvPgGu",
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16680",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-09T00:38:35+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
-      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
-    },
-    {
-      "id": "cfe383d78640",
-      "judul": "Kajian Tematik)",
-      "tema": "JANGAN TAKUT TENTANG REZEKI (Kajian Tematik)",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Luthfi Abdul Jabbar, Lc."
-      ],
-      "tanggal": "2026-12-09",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Dzuhur",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Jihad Puskeshan Kemhan",
-        "alamat": "Jl. RC. Veteran No. 178 Bintaro JakSel",
-        "peta": "https://maps.app.goo.gl/oAvZKj6r4SfwPeAr8"
-      },
-      "wilayah": {
-        "kode": "31.74",
-        "kabkota": "Kota Administrasi Jakarta Selatan",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-selatan",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16713",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-09T01:01:59+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-09T05:43:59+00:00",
-      "terakhir_dilihat": "2026-12-09T05:43:59+00:00"
-    },
     {
       "id": "4b8b93127342",
       "judul": null,
