@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-11T02:43:23+00:00",
+  "wilayah": {
+    "kode": "33.11",
+    "kabkota": "Kabupaten Sukoharjo",
+    "provinsi": "Jawa Tengah",
+    "slug": "kabupaten-sukoharjo",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "6a93b3054414",
+      "judul": "Kajian Rutin Masjid Umar bin Khathab Kartasura",
+      "tema": "Tema Sirah Al Anbiya",
+      "kitab": null,
+      "ustadz": [
+        "Ustadzah Husna"
+      ],
+      "tanggal": "2026-12-11",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:30",
+        "selesai": "09:30",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-11T08:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Umar bin Khathab",
+        "alamat": "Lantai 1, Dusun 1 , Singopuran , Kartasura, ( Belakang AMIKOM )",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "33.11",
+        "kabkota": "Kabupaten Sukoharjo",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-sukoharjo",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16836",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T21:00:35+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
+      "terakhir_dilihat": "2026-12-11T02:43:23+00:00"
+    }
+  ]
+}

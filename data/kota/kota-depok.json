@@ -1,0 +1,155 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-11T02:43:23+00:00",
+  "wilayah": {
+    "kode": "32.76",
+    "kabkota": "Kota Depok",
+    "provinsi": "Jawa Barat",
+    "slug": "kota-depok",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 3,
+  "kajian": [
+    {
+      "id": "66dbc35b4191",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Gigih Surya Nugraha, Sh"
+      ],
+      "tanggal": "2026-12-11",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "11:48",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-11T11:48:00+07:00",
+      "tempat": {
+        "nama": "Masjid Imam Asy Syafi'i (mias)",
+        "alamat": "Jl. Raden Saleh, Gg. Persahabatan No.69, Sukmajaya, Depok, GMaps : s.id/miasdepok",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.76",
+        "kabkota": "Kota Depok",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-depok",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16854",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T21:15:02+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
+      "terakhir_dilihat": "2026-12-11T02:43:23+00:00"
+    },
+    {
+      "id": "0518e0874997",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ganjar Abu Muhammad & Tim Asatidz LTQ Depok"
+      ],
+      "tanggal": "2026-12-11",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Isya",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Ar-Riyadh Depok",
+        "alamat": "Jl. Kolintang II, Mekar Jaya, Kec. Sukmajaya, Kota Depok",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.76",
+        "kabkota": "Kota Depok",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-depok",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16875",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T22:12:50+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
+      "terakhir_dilihat": "2026-12-11T02:43:23+00:00"
+    },
+    {
+      "id": "1bbde06b6cde",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abdurrouf, B.Sh."
+      ],
+      "tanggal": "2026-12-11",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Babussalam",
+        "alamat": "Jl.Swadaya 3 No. 40 Cimanggis Depok",
+        "peta": "https://goo.gl/maps/faTKJSHJKiLaFCXK6"
+      },
+      "wilayah": {
+        "kode": "32.76",
+        "kabkota": "Kota Depok",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-depok",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16849",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T21:12:02+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
+      "terakhir_dilihat": "2026-12-11T02:43:23+00:00"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-10T09:35:10+00:00",
+  "dibuat": "2026-12-11T02:43:23+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,8 +8,55 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "d27b180cccd6",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ammi Nur Baits, S.T., B.A."
+      ],
+      "tanggal": "2026-12-11",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:30",
+        "selesai": "10:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-11T08:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Jami' Fathimah Asy-Sya'yibi",
+        "alamat": "Ponpes Barokah Ilmu - Pesona Barokah,, Jl. Kamp. Sungai Bambu, RT:001/021, Desa Segara Makmur, Kec. Tarumajaya, Kab. Bekasi 17211",
+        "peta": "https://maps.app.goo.gl/dVC9sSPq8JHb6g1AA"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16871",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T22:07:34+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
+      "terakhir_dilihat": "2026-12-11T02:43:23+00:00"
+    },
     {
       "id": "5fee26cfe3c2",
       "judul": null,

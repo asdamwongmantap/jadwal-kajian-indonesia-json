@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-10T09:35:10+00:00",
+  "dibuat": "2026-12-11T02:43:23+00:00",
   "wilayah": {
     "kode": "34.04",
     "kabkota": "Kabupaten Sleman",
@@ -11,29 +11,29 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "e9961295ac94",
-      "judul": "Kajian Umum",
-      "tema": null,
-      "kitab": null,
+      "id": "ecafdb553929",
+      "judul": null,
+      "tema": "Syarat Laa Ilaaha Illallah: Cinta dan Inqiyad",
+      "kitab": "hari Jum'at malam",
       "ustadz": [
-        "Ustadz Erlan Iskandar, S.T., M.Psi."
+        "Ustadz Afifi Abdul Wadud, B.A."
       ],
-      "tanggal": "2026-12-10",
+      "tanggal": "2026-12-11",
       "tanggal_perkiraan": false,
-      "hari": "Kamis",
+      "hari": "Jumat",
       "rutin": null,
       "waktu": {
-        "mulai": null,
+        "mulai": "18:00",
         "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
+        "acuan_shalat": "Isya",
+        "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": null,
+      "mulai_iso": "2026-12-11T18:00:00+07:00",
       "tempat": {
-        "nama": "Masjid Baiturrahman Klidon",
-        "alamat": "Jl. Besi Jangkang, Sukoharjo Ngaglik, Klidon, Sukoharjo, Kec. Sleman, Sleman",
-        "peta": "https://maps.app.goo.gl/xB3tjkXb1aSFvRPF6?g_st=ic"
+        "nama": "Masjid Al Hidayah",
+        "alamat": "Purwosari, Jalan Kaliurang Km. 6, Gang Bali C-16 SIA XVIII Purwosari, Sinduadi, Mlati, Purwosari, Sinduadi, Kabupaten Sleman, DIY 55284",
+        "peta": null
       },
       "wilayah": {
         "kode": "34.04",
@@ -42,20 +42,20 @@
         "slug": "kabupaten-sleman",
         "zona_waktu": "WIB"
       },
-      "mode": "hybrid",
-      "streaming": "https://youtube.com/KakErlanBercerita",
-      "peserta": "anak",
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16743",
-          "diteruskan_dari": "Kak Erlan Bercerita",
-          "diposting": "2026-12-10T00:53:19+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/16828",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T20:52:36+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
-      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
+      "terakhir_dilihat": "2026-12-11T02:43:23+00:00"
     }
   ]
 }

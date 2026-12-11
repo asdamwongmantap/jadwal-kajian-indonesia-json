@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-11T02:43:23+00:00",
+  "wilayah": {
+    "kode": "35.24",
+    "kabkota": "Kabupaten Lamongan",
+    "provinsi": "Jawa Timur",
+    "slug": "kabupaten-lamongan",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "ed7995984f67",
+      "judul": "Kajian Rutin Masjid Namira",
+      "tema": "Tafsir Al-Qur'an",
+      "kitab": null,
+      "ustadz": [
+        "KH. Farid Dhofir, Lc., M.Si."
+      ],
+      "tanggal": "2026-12-11",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "19:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-11T19:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Namira Lamongan",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "35.24",
+        "kabkota": "Kabupaten Lamongan",
+        "provinsi": "Jawa Timur",
+        "slug": "kabupaten-lamongan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16890",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-10T22:31:19+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
+      "terakhir_dilihat": "2026-12-11T02:43:23+00:00"
+    }
+  ]
+}
