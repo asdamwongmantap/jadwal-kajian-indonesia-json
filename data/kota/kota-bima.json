@@ -1,0 +1,62 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-12T02:34:18+00:00",
+  "wilayah": {
+    "kode": "52.72",
+    "kabkota": "Kota Bima",
+    "provinsi": "Nusa Tenggara Barat",
+    "slug": "kota-bima",
+    "zona_waktu": "WITA"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "dd1e47a06d33",
+      "judul": "Kajian Kitab Rutin",
+      "tema": null,
+      "kitab": "Rutin",
+      "ustadz": [
+        "Ustadz Rizal Yuliar Putrananda",
+        "Karakteristik Hamba Yang Dicintai Allah Azza wa Jalla #39"
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "04:45",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-12T04:45:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Ikhlas Dukuh Bima",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "52.72",
+        "kabkota": "Kota Bima",
+        "provinsi": "Nusa Tenggara Barat",
+        "slug": "kota-bima",
+        "zona_waktu": "WITA"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16954",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T20:20:55+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    }
+  ]
+}

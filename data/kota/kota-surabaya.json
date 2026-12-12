@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-12T02:34:18+00:00",
+  "wilayah": {
+    "kode": "35.78",
+    "kabkota": "Kota Surabaya",
+    "provinsi": "Jawa Timur",
+    "slug": "kota-surabaya",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "9aa5570f7292",
+      "judul": null,
+      "tema": "Tafsir Surah Thoha",
+      "kitab": "Tauhid",
+      "ustadz": [
+        "Ustadz Dr. Maryono Abdul Muhsin, S.Th.I., M.Pd.I."
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "05:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-12T05:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid al-Amin - Jl. Semampir Tengah III-A No. 25",
+        "alamat": "Surabaya",
+        "peta": "https://maps.app.goo.gl/6guujrVGUdXMpNSW8"
+      },
+      "wilayah": {
+        "kode": "35.78",
+        "kabkota": "Kota Surabaya",
+        "provinsi": "Jawa Timur",
+        "slug": "kota-surabaya",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17004",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-11T21:00:33+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-11T10:54:18+00:00",
+  "dibuat": "2026-12-12T02:34:18+00:00",
   "wilayah": {
     "kode": "32.04",
     "kabkota": "Kabupaten Bandung",
@@ -8,8 +8,55 @@
     "slug": "kabupaten-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "681f9a29c1d8",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Farid Ramdhan, Lc."
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:15",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-12T09:15:00+07:00",
+      "tempat": {
+        "nama": "Aula Halal Mart",
+        "alamat": "Jln. Permai 27 No.2, Komplek Margahayu Permai, Margaasih Bandung",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.04",
+        "kabkota": "Kabupaten Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16979",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T20:38:52+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    },
     {
       "id": "115eb5d602c0",
       "judul": null,

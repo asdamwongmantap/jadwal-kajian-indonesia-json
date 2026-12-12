@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-11T10:54:18+00:00",
+  "dibuat": "2026-12-12T02:34:18+00:00",
   "wilayah": {
     "kode": "32.78",
     "kabkota": "Kota Tasikmalaya",
@@ -8,83 +8,31 @@
     "slug": "kota-tasikmalaya",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
     {
-      "id": "657d057b8963",
-      "judul": "Kajian 'aqidah",
-      "tema": "Kajian 'aqidah",
-      "kitab": "Al-'aqidah Al-Wasithiyyah",
-      "ustadz": [],
-      "tanggal": "2026-12-11",
-      "tanggal_perkiraan": true,
-      "hari": "Jumat",
+      "id": "96fd257ec948",
+      "judul": "Kajian Akbar",
+      "tema": null,
+      "kitab": "Tsalatsatul Ushul",
+      "ustadz": [
+        "Ustadz Abu Haidar As-Sundawy"
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
-        "mulai": "16:00",
-        "selesai": null,
+        "mulai": "16:30",
+        "selesai": "17:30",
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Ahsan Cluster Casablanca",
-        "alamat": "Kota Tasikmalaya",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.78",
-        "kabkota": "Kota Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16874",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-10T22:10:14+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16826",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-10T20:51:23+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-11T10:54:18+00:00"
-    },
-    {
-      "id": "b35c26ffe539",
-      "judul": null,
-      "tema": null,
-      "kitab": "Mukhtashor Al Asma' Al Husna",
-      "ustadz": [
-        "Ustadz Abu Isa Abdullah bin Salam"
-      ],
-      "tanggal": "2026-12-11",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
+      "mulai_iso": "2026-12-12T16:30:00+07:00",
       "tempat": {
         "nama": "Masjid Pondok Pesantren Al-Khulafa Ar-Rosyidun",
-        "alamat": "Kota Tasikmalaya",
+        "alamat": "Jl. Letjen Mashudi Gg. Sobari (Sebrang KPR Walis) Kel. Mulyasari, Kec. Tamansari, Kota Tasikmalaya",
         "peta": null
       },
       "wilayah": {
@@ -96,18 +44,18 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": null,
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16857",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-10T21:15:55+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17002",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-11T20:59:00+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-11T10:54:18+00:00"
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
     },
     {
       "id": "0a63152ae5be",

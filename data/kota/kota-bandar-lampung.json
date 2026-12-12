@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-11T10:54:18+00:00",
+  "dibuat": "2026-12-12T02:34:18+00:00",
   "wilayah": {
     "kode": "18.71",
     "kabkota": "Kota Bandar Lampung",
@@ -8,8 +8,55 @@
     "slug": "kota-bandar-lampung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 7,
+  "jumlah": 8,
   "kajian": [
+    {
+      "id": "2a5f84f6ff5d",
+      "judul": "Kajian Kitab Lanjutan",
+      "tema": "Penjelasan Kaidah-Kaidah Manhaj Salaf",
+      "kitab": "Lanjutan",
+      "ustadz": [
+        "Ustadz Dr. Abu Islama Imanuddin, Lc., M.A."
+      ],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": true,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "10:00",
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al-Hayah",
+        "alamat": "(Pintu masuk melalui pintu gerbang SMP Islam Mumtaz), Jl. Z.A Pagar Alam, Gg. Aliun Usman, Gedung Meneng - Bandar Lampung",
+        "peta": "https://goo.gl/maps/TUp1W1Jw8by"
+      },
+      "wilayah": {
+        "kode": "18.71",
+        "kabkota": "Kota Bandar Lampung",
+        "provinsi": "Lampung",
+        "slug": "kota-bandar-lampung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16988",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T20:47:46+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    },
     {
       "id": "6d2042f40398",
       "judul": "Kajian Ahad Pagi",

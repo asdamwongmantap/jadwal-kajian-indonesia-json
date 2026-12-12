@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-11T10:54:18+00:00",
+  "dibuat": "2026-12-12T02:34:18+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,76 +8,31 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 5,
+  "jumlah": 4,
   "kajian": [
     {
-      "id": "60cd83adc315",
-      "judul": null,
+      "id": "e948e01f4d2c",
+      "judul": "Info Kajian Anak",
       "tema": null,
       "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-11",
+      "ustadz": [
+        "Ustadz Ihsan Robbani, B.Sh."
+      ],
+      "tanggal": "2026-12-12",
       "tanggal_perkiraan": false,
-      "hari": "Jumat",
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
-        "mulai": "11:48",
+        "mulai": "09:30",
         "selesai": null,
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-11T11:48:00+07:00",
+      "mulai_iso": "2026-12-12T09:30:00+07:00",
       "tempat": {
-        "nama": "Masjid Thayyibah",
-        "alamat": "Jl. Olahraga II no. 1 Condet Cililitan Jakarta Timur, Google Maps",
-        "peta": "https://goo.gl/maps/JQKGkKyRAaKpjXPe8"
-      },
-      "wilayah": {
-        "kode": "31.75",
-        "kabkota": "Kota Administrasi Jakarta Timur",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-timur",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16879",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-10T22:17:36+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-11T10:54:18+00:00"
-    },
-    {
-      "id": "479e422ff1bf",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Wahid Rahman"
-      ],
-      "tanggal": "2026-12-11",
-      "tanggal_perkiraan": true,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": "16:00",
-        "selesai": "17:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqomah",
-        "alamat": "Jl. Dermaga Kav. Pengadilan Blok D No.26. Duren Sawit Jakarta Timur",
+        "nama": "Masjid Soleh Hawa",
+        "alamat": "Jl. Raya Ceger No.3, RT.005/001 Ceger, Cipayung, Jakarta Timur",
         "peta": null
       },
       "wilayah": {
@@ -89,42 +44,42 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": "akhwat",
+      "peserta": "anak",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16829",
+          "url": "https://t.me/jadwalkajiansunnah/16937",
           "diteruskan_dari": null,
-          "diposting": "2026-12-10T20:53:19+00:00"
+          "diposting": "2026-12-11T20:08:50+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-11T10:54:18+00:00"
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
     },
     {
-      "id": "002e2dbe5222",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
+      "id": "21f9621dfc6a",
+      "judul": "Info Kajian Masjid Soleh Hawa",
+      "tema": "Pokok-Pokok Aqidah Agama",
+      "kitab": "Ushul al-'Aqa id ad-Diniyyah",
       "ustadz": [
-        "Ustadz Dr. Syafiq Riza Basalamah, M.A."
+        "Ustadz Ali Hasan Bawazier"
       ],
-      "tanggal": "2026-12-11",
+      "tanggal": "2026-12-12",
       "tanggal_perkiraan": false,
-      "hari": "Jumat",
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
         "mulai": null,
         "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": null
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Daarul 'Ilmi",
-        "alamat": null,
+        "nama": "Masjid Soleh Hawa",
+        "alamat": "Jl. Raya Ceger No.3, RT.005/001 Ceger, Cipayung, Jakarta Timur",
         "peta": null
       },
       "wilayah": {
@@ -141,13 +96,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16819",
+          "url": "https://t.me/jadwalkajiansunnah/16938",
           "diteruskan_dari": null,
-          "diposting": "2026-12-10T20:44:12+00:00"
+          "diposting": "2026-12-11T20:09:20+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-11T10:54:18+00:00"
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
     },
     {
       "id": "6bb4b954fe31",

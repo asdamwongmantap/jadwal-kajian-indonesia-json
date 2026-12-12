@@ -1,0 +1,108 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-12T02:34:18+00:00",
+  "wilayah": {
+    "kode": "36.03",
+    "kabkota": "Kabupaten Tangerang",
+    "provinsi": "Banten",
+    "slug": "kabupaten-tangerang",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 2,
+  "kajian": [
+    {
+      "id": "ac07ce6f1a5f",
+      "judul": "Kajian Umum",
+      "tema": "Tafsir Zuz Amma",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Mukhlis Abu Dzar"
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Fattaahul Khoyr",
+        "alamat": "Jl. Sinai Raya, Klp. Dua, Kecamatan Kelapa Dua, Kabupaten Tangerang, Banten 15810",
+        "peta": "https://maps.app.goo.gl/iKwuf7uuXPydEmiHA"
+      },
+      "wilayah": {
+        "kode": "36.03",
+        "kabkota": "Kabupaten Tangerang",
+        "provinsi": "Banten",
+        "slug": "kabupaten-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16920",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T14:56:56+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    },
+    {
+      "id": "cfe2cc377577",
+      "judul": "Info Kajian Umum Muslim dan Muslimah",
+      "tema": "KITAB AL USHUL ATS TSALATSAH (Tiga Landasan Pokok Akidah Islam)",
+      "kitab": "Rutin Bulanan Pekan Ke-2",
+      "ustadz": [
+        "Ustadz Anshory Hadi Lc."
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Ar Rohman SG2",
+        "alamat": "Perumahan Serpong Garden 2, Cisauk Suradita Tangerang",
+        "peta": "https://maps.app.goo.gl/LzTpnHShHTb4ah6Q6"
+      },
+      "wilayah": {
+        "kode": "36.03",
+        "kabkota": "Kabupaten Tangerang",
+        "provinsi": "Banten",
+        "slug": "kabupaten-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16957",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T20:23:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    }
+  ]
+}

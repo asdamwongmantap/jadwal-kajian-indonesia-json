@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-11T10:54:18+00:00",
+  "dibuat": "2026-12-12T02:34:18+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,32 +8,75 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 6,
   "kajian": [
     {
-      "id": "d27b180cccd6",
-      "judul": null,
+      "id": "21451a579bc4",
+      "judul": "Kajian Muslimah",
       "tema": null,
       "kitab": null,
-      "ustadz": [
-        "Ustadz Ammi Nur Baits, S.T., B.A."
-      ],
-      "tanggal": "2026-12-11",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
+      "ustadz": [],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": true,
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
-        "mulai": "08:30",
-        "selesai": "10:00",
-        "acuan_shalat": null,
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dhuha",
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-11T08:30:00+07:00",
+      "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Jami' Fathimah Asy-Sya'yibi",
-        "alamat": "Ponpes Barokah Ilmu - Pesona Barokah,, Jl. Kamp. Sungai Bambu, RT:001/021, Desa Segara Makmur, Kec. Tarumajaya, Kab. Bekasi 17211",
-        "peta": "https://maps.app.goo.gl/dVC9sSPq8JHb6g1AA"
+        "nama": "Masjid Al Ukhuwah",
+        "alamat": "Jl. H. Ma'mun, Kp. Cinyosog, Burangkeng, Kec. Setu, Kab. Bekasi, Jawa Barat 17320",
+        "peta": "https://maps.app.goo.gl/MhTriKczRhNjzLq79"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16946",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T20:13:54+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    },
+    {
+      "id": "4247f17749c9",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": true,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Riyadhul Jannah",
+        "alamat": "Sabrina Azzura 2, Cijengkol, Kec. Setu, Kab. Bekasi, Jawa Barat 17155",
+        "peta": "https://maps.app.goo.gl/BppJcHK2xdcxJ7BC9"
       },
       "wilayah": {
         "kode": "32.16",
@@ -49,13 +92,150 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16871",
+          "url": "https://t.me/jadwalkajiansunnah/16941",
           "diteruskan_dari": null,
-          "diposting": "2026-12-10T22:07:34+00:00"
+          "diposting": "2026-12-11T20:11:58+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-11T10:54:18+00:00"
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    },
+    {
+      "id": "a58dc4dcc311",
+      "judul": "Kajian Rutin Pekanan",
+      "tema": "Seri Tafsir Juz 'amma",
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Ikhlas",
+        "alamat": "Kajian Rutin Pekanan, Setiap Sabtu Pagi",
+        "peta": "https://maps.app.goo.gl/EsjVB6He5VSTLkLn9"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16905",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T14:37:53+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    },
+    {
+      "id": "b90ee6955eea",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al-Jihad Cikarang Baru (MAJ)",
+        "alamat": "Jalan Beruang X Blok G, Jayamukti. Cikarang Pusat, Kab. Bekasi",
+        "peta": "https://maps.app.goo.gl/pi36r"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16911",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T14:41:30+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
+    },
+    {
+      "id": "e2387aa6f62e",
+      "judul": "Kajian Offline",
+      "tema": "Kitab : Tafsir Surat Al-Balad",
+      "kitab": "Tafsir Surat Al-Balad",
+      "ustadz": [
+        "Ustadz Abu Salman Maryadi"
+      ],
+      "tanggal": "2026-12-12",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Musholla At-Taqwa",
+        "alamat": "Perumahan Graha Asri - Cluster Emilia, Jl. Ciherang Timur 4-6 RT/RW: 03/09, Simpangan, Cikarang Utara",
+        "peta": "https://maps.app.goo.gl/eVSY689JQxptTqJm9"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/16914",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-11T14:49:11+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
     },
     {
       "id": "5fee26cfe3c2",

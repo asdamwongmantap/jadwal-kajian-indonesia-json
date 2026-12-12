@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-11T10:54:18+00:00",
+  "dibuat": "2026-12-12T02:34:18+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -11,28 +11,29 @@
   "jumlah": 14,
   "kajian": [
     {
-      "id": "35345fa7267f",
-      "judul": "Kajian Kitab \"Hadits Tentang Akhlak",
-      "tema": "Kajian Kitab \"Hadits Tentang Akhlak",
+      "id": "b6e74e68b067",
+      "judul": "Info Kajian Rutin Sabtu Shubuh",
+      "tema": null,
       "kitab": null,
       "ustadz": [
-        "Ustadz Zamzami Juned, Lc."
+        "Dr. Dasman Yahya Ma'ali, Lc., MA hafidzahulloh",
+        "Kajian Tema : I'TIQADU AHLIS SUNNAH #30"
       ],
-      "tanggal": "2026-12-11",
+      "tanggal": "2026-12-12",
       "tanggal_perkiraan": false,
-      "hari": "Jumat",
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
         "mulai": null,
         "selesai": null,
         "acuan_shalat": "Subuh",
-        "relasi": "setelah"
+        "relasi": null
       },
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Jl. Kayu Putih Kel. Bina Widya Kec. Bina Widya, Pekanbaru, Riau",
-        "alamat": null,
+        "nama": "Musholla Hasanah",
+        "alamat": "Jln. Marina/Marsan - Pekanbaru",
         "peta": null
       },
       "wilayah": {
@@ -44,18 +45,18 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": null,
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16870",
+          "url": "https://t.me/jadwalkajiansunnah/16959",
           "diteruskan_dari": null,
-          "diposting": "2026-12-10T22:04:01+00:00"
+          "diposting": "2026-12-11T20:29:51+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-11T10:54:18+00:00"
+      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
+      "terakhir_dilihat": "2026-12-12T02:34:18+00:00"
     },
     {
       "id": "57b5bfa109d4",
