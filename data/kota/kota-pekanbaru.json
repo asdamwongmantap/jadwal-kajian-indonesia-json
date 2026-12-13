@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T01:16:06+00:00",
+  "dibuat": "2026-12-13T09:06:14+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,7 +8,7 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 13,
+  "jumlah": 15,
   "kajian": [
     {
       "id": "57b5bfa109d4",
@@ -56,6 +56,100 @@
       ],
       "pertama_dilihat": "2026-12-06T17:58:13+00:00",
       "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+    },
+    {
+      "id": "659a2eea915f",
+      "judul": null,
+      "tema": "Tanda-Tanda Hari Kiamat",
+      "kitab": "Asyratus Sa'ah",
+      "ustadz": [
+        "Ustadz dr. Agung Panji Widiyanto, M.Med.Sc., Sp.PK."
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Bilal Bin Robah",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/dmKzzQftd2S9LqK5A"
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17035",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T08:24:45+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T09:06:14+00:00",
+      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+    },
+    {
+      "id": "c9cb5acf9a8f",
+      "judul": "Info Kajian Masjid As-Salam Hari Ahad",
+      "tema": null,
+      "kitab": "Kitab Tauhid",
+      "ustadz": [
+        "Ustadz Zhafran Mufadhdal, Lc., P. Gd"
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": true,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid As - Salam : Perum Naung Mentangor",
+        "alamat": "Jl. Lintas Sumatera KM 15 Kulim, Kec. Tenayan Raya, Pekanbaru",
+        "peta": "https://maps.app.goo.gl/ttJu4VMYQ4Q6BK9h8?g_st=aw"
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17036",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T08:25:27+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T09:06:14+00:00",
+      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
     },
     {
       "id": "3dba418c8dce",
