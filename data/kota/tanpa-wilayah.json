@@ -1,50 +1,9 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-12T11:04:05+00:00",
+  "dibuat": "2026-12-13T01:16:06+00:00",
   "wilayah": null,
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "0dc608567349",
-      "judul": "Kajian Tafsir Al-Qur'an",
-      "tema": "Tafsir Surah Al-Muthaffifin Ayat 18",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Musa Mulyadi, BA"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Ihsan Dukuh Zamrud",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": null,
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16955",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:22:38+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
     {
       "id": "78cc40adb078",
       "judul": null,

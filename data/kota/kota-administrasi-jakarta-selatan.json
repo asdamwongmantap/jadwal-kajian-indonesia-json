@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-12T11:04:05+00:00",
+  "dibuat": "2026-12-13T01:16:06+00:00",
   "wilayah": {
     "kode": "31.74",
     "kabkota": "Kota Administrasi Jakarta Selatan",
@@ -8,32 +8,32 @@
     "slug": "kota-administrasi-jakarta-selatan",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
     {
-      "id": "448d2b5342d9",
-      "judul": null,
-      "tema": "Serba Serbi Tawakal",
-      "kitab": null,
+      "id": "1c607df0b566",
+      "judul": "Majelis Ba'da Maghrib",
+      "tema": null,
+      "kitab": "Ahaditsul Akhlak",
       "ustadz": [
-        "Ustadz Muammar Attamimi"
+        "Ustadz Riza Afrizal, Lc., M.Ag."
       ],
-      "tanggal": "2026-12-12",
+      "tanggal": "2026-12-13",
       "tanggal_perkiraan": false,
-      "hari": "Sabtu",
+      "hari": "Ahad",
       "rutin": null,
       "waktu": {
-        "mulai": "09:45",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:45:00+07:00",
+      "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Nurul Hidayah",
-        "alamat": "Jl. Brawijaya XII, Pulo Kebayoran, Jakarta Selatan",
-        "peta": "https://maps.app.goo.gl/BnTEUFsuVhCSF8Z47"
+        "nama": "Masjid Nurullah",
+        "alamat": "Apartemen Kalibata City, Basement Tower Cendana",
+        "peta": null
       },
       "wilayah": {
         "kode": "31.74",
@@ -43,66 +43,19 @@
         "zona_waktu": "WIB"
       },
       "mode": "hybrid",
-      "streaming": "https://youtube.com/live/DgFUYJTsp1c?feature=share",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16993",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:52:37+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "94ee9ed09a10",
-      "judul": null,
-      "tema": null,
-      "kitab": "Thaharah",
-      "ustadz": [
-        "Ustadz Abu Ya'la Kurnaedi,Lc. M.Pd."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "10:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T10:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Darsyafii Islamic School",
-        "alamat": "Lantai 5, Jl. Buncit Raya No. Kav. 100, Pejaten Barat, Pasar Minggu, Jakarta Selatan 12510",
-        "peta": "https://maps.app.goo.gl/aWD5MRzLp4gSg7hH7"
-      },
-      "wilayah": {
-        "kode": "31.74",
-        "kabkota": "Kota Administrasi Jakarta Selatan",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-selatan",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
       "streaming": null,
-      "peserta": "umum",
+      "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16989",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:48:50+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17029",
+          "diteruskan_dari": "Masjid Nurullah Kalibata City",
+          "diposting": "2026-12-12T22:21:13+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "4b8b93127342",

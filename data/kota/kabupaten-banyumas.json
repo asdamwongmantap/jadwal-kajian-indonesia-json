@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-12T11:04:05+00:00",
+  "dibuat": "2026-12-13T01:16:06+00:00",
   "wilayah": {
     "kode": "33.02",
     "kabkota": "Kabupaten Banyumas",
@@ -8,8 +8,55 @@
     "slug": "kabupaten-banyumas",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "e8d101db9dc3",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Dr. Emha Hasan Ayatulloh, M.A."
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": "https://goo.gl/maps/pr8SW"
+      },
+      "wilayah": {
+        "kode": "33.02",
+        "kabkota": "Kabupaten Banyumas",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-banyumas",
+        "zona_waktu": "WIB"
+      },
+      "mode": "online",
+      "streaming": "https://youtube.com/live/9GS43aWGe9c",
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17013",
+          "diteruskan_dari": "Masjid Mu'adz bin Jabal",
+          "diposting": "2026-12-12T21:55:41+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
     {
       "id": "599b848cefba",
       "judul": null,

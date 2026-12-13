@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-13T01:16:06+00:00",
+  "wilayah": {
+    "kode": "33.20",
+    "kabkota": "Kabupaten Jepara",
+    "provinsi": "Jawa Tengah",
+    "slug": "kabupaten-jepara",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "630fde862822",
+      "judul": null,
+      "tema": "Macam-Macam Taghut",
+      "kitab": "Tsalatsatul Ushul",
+      "ustadz": [
+        "Ustadz Abu Umair Kuswoyo"
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": "10:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-13T10:00:00+07:00",
+      "tempat": {
+        "nama": "Rumah Ta'lim Mambak",
+        "alamat": "Mambak, Pakis Aji, Jepara",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "33.20",
+        "kabkota": "Kabupaten Jepara",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-jepara",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17031",
+          "diteruskan_dari": "Abu Umair Official",
+          "diposting": "2026-12-12T22:26:16+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    }
+  ]
+}

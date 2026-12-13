@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-13T01:16:06+00:00",
+  "wilayah": {
+    "kode": "11.17",
+    "kabkota": "Kabupaten Bener Meriah",
+    "provinsi": "Aceh",
+    "slug": "kabupaten-bener-meriah",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "535147babd32",
+      "judul": null,
+      "tema": "Tafsir Surat Al-Mulk Ayat 15-16",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abu Umair Kuswoyo"
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Thoyyibah Bukit Kencana Jaya",
+        "alamat": "Jl. Bukit Kencana Jaya Kelurahan Meteseh, Kecamatan Tembalang",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "11.17",
+        "kabkota": "Kabupaten Bener Meriah",
+        "provinsi": "Aceh",
+        "slug": "kabupaten-bener-meriah",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17033",
+          "diteruskan_dari": "Abu Umair Official",
+          "diposting": "2026-12-12T22:26:46+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    }
+  ]
+}

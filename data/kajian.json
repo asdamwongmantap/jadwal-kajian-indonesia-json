@@ -1,174 +1,32 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-12T11:04:05+00:00",
-  "jumlah": 118,
+  "dibuat": "2026-12-13T01:16:06+00:00",
+  "jumlah": 83,
   "kajian": [
     {
-      "id": "dd1e47a06d33",
-      "judul": "Kajian Kitab Rutin",
-      "tema": null,
-      "kitab": "Rutin",
-      "ustadz": [
-        "Ustadz Rizal Yuliar Putrananda",
-        "Karakteristik Hamba Yang Dicintai Allah Azza wa Jalla #39"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "04:45",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T04:45:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al Ikhlas Dukuh Bima",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "52.72",
-        "kabkota": "Kota Bima",
-        "provinsi": "Nusa Tenggara Barat",
-        "slug": "kota-bima",
-        "zona_waktu": "WITA"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16954",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:20:55+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "02f74570f91c",
-      "judul": "Info Kajian Kitab Rutin",
-      "tema": null,
-      "kitab": "Riyadhush-Shalihin (Karya Al-Imam Abu Zakariyya Yahya binSyaraf An-Nawawi )",
-      "ustadz": [
-        "Al Ustadz Abu Zayan Agung Budiardic"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": true,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "04:55",
-        "selesai": "06:30",
-        "acuan_shalat": "Subuh",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid As-Sunnah Meruyung",
-        "alamat": "Depok, Jawa barat",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.76",
-        "kabkota": "Kota Depok",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-depok",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16925",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:01:52+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "9aa5570f7292",
+      "id": "bc946e31ff29",
       "judul": null,
-      "tema": "Tafsir Surah Thoha",
-      "kitab": "Tauhid",
+      "tema": "Tafsir Ibnu Katsir",
+      "kitab": null,
       "ustadz": [
-        "Ustadz Dr. Maryono Abdul Muhsin, S.Th.I., M.Pd.I."
+        "Ustadz Ahmad Ubaidillah Nasiden, Lc."
       ],
-      "tanggal": "2026-12-12",
+      "tanggal": "2026-12-13",
       "tanggal_perkiraan": false,
-      "hari": "Sabtu",
+      "hari": "Ahad",
       "rutin": null,
       "waktu": {
-        "mulai": "05:00",
-        "selesai": null,
+        "mulai": "04:30",
+        "selesai": "05:30",
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T05:00:00+07:00",
+      "mulai_iso": "2026-12-13T04:30:00+07:00",
       "tempat": {
-        "nama": "Masjid al-Amin - Jl. Semampir Tengah III-A No. 25",
-        "alamat": "Surabaya",
-        "peta": "https://maps.app.goo.gl/6guujrVGUdXMpNSW8"
-      },
-      "wilayah": {
-        "kode": "35.78",
-        "kabkota": "Kota Surabaya",
-        "provinsi": "Jawa Timur",
-        "slug": "kota-surabaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17004",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T21:00:33+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "a4c7c6d63998",
-      "judul": null,
-      "tema": "Tafsir Juz Amma",
-      "kitab": "Al Kabair",
-      "ustadz": [
-        "Ustadz Andy Fahmi"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "07:30",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T07:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al Ihsan",
-        "alamat": "Jl. Proklamasi no.64, Gresik",
-        "peta": "https://maps.app.goo.gl/s4SagLSnYHfCW4Bj8"
+        "nama": "Masjid Nurul Jannah",
+        "alamat": "Jl. Jendral Ahmad Yani, Gresik",
+        "peta": "https://maps.app.goo.gl/ti324UCDG8jUVMEdA"
       },
       "wilayah": {
         "kode": "35.25",
@@ -179,144 +37,50 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": "umum",
+      "peserta": "akhwat",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16997",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T20:54:01+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17018",
+          "diteruskan_dari": "Gresik Mengaji",
+          "diposting": "2026-12-12T21:58:00+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
-      "id": "25f73403d613",
-      "judul": "Kajian Khusus Ikhwan",
-      "tema": null,
-      "kitab": "sahih muslim",
-      "ustadz": [
-        "Ustadz Abdul Hakim Bin Amir Bin Abdat"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "08:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T08:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Jami Al-Mubarak",
-        "alamat": "Jl. Kebahagiaan No. 7A, Krukut, Taman Sari, Jakarta Barat, ( )",
-        "peta": "https://g.co/kgs/savHYzb"
-      },
-      "wilayah": {
-        "kode": "31.73",
-        "kabkota": "Kota Administrasi Jakarta Barat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-barat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "ikhwan",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16913",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T14:42:08+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "f9c87c276b39",
-      "judul": "Kajian Parenting Qur'ani",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Erlan Iskandar,S.T., M.Psi."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "08:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T08:00:00+07:00",
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "34.71",
-        "kabkota": "Kota Yogyakarta",
-        "provinsi": "Daerah Istimewa Yogyakarta",
-        "slug": "kota-yogyakarta",
-        "zona_waktu": "WIB"
-      },
-      "mode": "online",
-      "streaming": "https://youtube.com/KakErlanBercerita",
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16999",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T20:56:03+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "a468e3d1108e",
-      "judul": "Kajian | Sabtu Pagi",
+      "id": "867098c83f47",
+      "judul": "Kajian | Ahad Pagi",
       "tema": "| Alumnus Daar El-Hadits Yaman",
-      "kitab": "Al-Wabilush Shayyib",
+      "kitab": "Ahaditsu Islahil",
       "ustadz": [
         "Ustadzah Imroatul Azizah",
         "| Inspirator Muslimah"
       ],
-      "tanggal": "2026-12-12",
+      "tanggal": "2026-12-13",
       "tanggal_perkiraan": false,
-      "hari": "Sabtu",
+      "hari": "Ahad",
       "rutin": null,
       "waktu": {
-        "mulai": "08:45",
-        "selesai": "10:00",
+        "mulai": "08:30",
+        "selesai": null,
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T08:45:00+07:00",
+      "mulai_iso": "2026-12-13T08:30:00+07:00",
       "tempat": {
-        "nama": "Masjid Abdurrahman bin Auf",
-        "alamat": "| Kasongan Bantul Yogyakarta, | Maps",
-        "peta": "https://maps.app.goo.gl/JmqaJv3HBVdKKPNw8"
+        "nama": "Masjid Jamilurrahman",
+        "alamat": "| RT.04 Glondong, Wirokerten Banguntapan, Bantul, DIY, | Maps",
+        "peta": "https://maps.app.goo.gl/QKAsREzWrywKBjf68"
       },
       "wilayah": {
-        "kode": "34.71",
-        "kabkota": "Kota Yogyakarta",
+        "kode": "34.02",
+        "kabkota": "Kabupaten Bantul",
         "provinsi": "Daerah Istimewa Yogyakarta",
-        "slug": "kota-yogyakarta",
+        "slug": "kabupaten-bantul",
         "zona_waktu": "WIB"
       },
       "mode": "offline",
@@ -326,1764 +90,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16952",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:18:46+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17023",
+          "diteruskan_dari": "MUTIARA HIKMAH OFFICIAL",
+          "diposting": "2026-12-12T21:59:05+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "e988cc0160e1",
-      "judul": "Kajian Dhuha",
-      "tema": "Ketika Amal Tidak Lagi Berguna",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ammi Nur Baits, S.T., B.A."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid AT - ATTAUFIQ Cempaka Putih",
-        "alamat": "Cempaka Putih TIMUR VI, Jakarta Pusat",
-        "peta": "https://maps.app.goo.gl/59Jj43opQQMyLm9V7"
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16778",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-10T01:36:58+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-10T09:35:10+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "3a11689eb830",
-      "judul": "Kajian Rutin Sabtu Pekan Kedua",
-      "tema": "Keutamaan Shalat dan Bahaya Meremehkannya",
-      "kitab": "Kaifa Nurabbiy Aulaadanaa Karya Syaikh Muhammad bin Jamil Zainu",
-      "ustadz": [
-        "Ustadz Budi Santoso Afrizal, Lc, M.H., C.AFM.",
-        "• Alumni LIPIA Jakarta"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Baitul Muhsinin",
-        "alamat": "Jl. Taman Tlogomulyo No. 12 Pedurungan (Depan SMPN 34 Semarang)",
-        "peta": "https://maps.app.goo.gl/bbcRw25g1ReYwWvY9"
-      },
-      "wilayah": {
-        "kode": "33.74",
-        "kabkota": "Kota Semarang",
-        "provinsi": "Jawa Tengah",
-        "slug": "kota-semarang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17012",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T21:07:53+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "5a1c1b166b77",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Agus Hendra"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:00:00+07:00",
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": null,
-      "mode": "online",
-      "streaming": "https://www.youtube.com/c/rumahdakwahuk",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16994",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T20:53:16+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "681f9a29c1d8",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Farid Ramdhan, Lc."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:15",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:15:00+07:00",
-      "tempat": {
-        "nama": "Aula Halal Mart",
-        "alamat": "Jln. Permai 27 No.2, Komplek Margahayu Permai, Margaasih Bandung",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.04",
-        "kabkota": "Kabupaten Bandung",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bandung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16979",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:38:52+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "e948e01f4d2c",
-      "judul": "Info Kajian Anak",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ihsan Robbani, B.Sh."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:30",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Soleh Hawa",
-        "alamat": "Jl. Raya Ceger No.3, RT.005/001 Ceger, Cipayung, Jakarta Timur",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.75",
-        "kabkota": "Kota Administrasi Jakarta Timur",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-timur",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "anak",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16937",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:08:50+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "5d9547ba6b90",
-      "judul": "Kajian Rutin Khusus Muslimah",
-      "tema": null,
-      "kitab": "40 Sababan Litakfiiridz Dzunuub",
-      "ustadz": [
-        "Ustadzah Aminah, Lc, MHI"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:30",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al Mukmin Blok T",
-        "alamat": "Dukuh Zamrud - Bekasi",
-        "peta": "https://maps.app.goo.gl/B4kyg4d3K7osWbKE9"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16944",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:13:14+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "448d2b5342d9",
-      "judul": null,
-      "tema": "Serba Serbi Tawakal",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Muammar Attamimi"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:45",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:45:00+07:00",
-      "tempat": {
-        "nama": "Masjid Nurul Hidayah",
-        "alamat": "Jl. Brawijaya XII, Pulo Kebayoran, Jakarta Selatan",
-        "peta": "https://maps.app.goo.gl/BnTEUFsuVhCSF8Z47"
-      },
-      "wilayah": {
-        "kode": "31.74",
-        "kabkota": "Kota Administrasi Jakarta Selatan",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-selatan",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": "https://youtube.com/live/DgFUYJTsp1c?feature=share",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16993",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:52:37+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "94ee9ed09a10",
-      "judul": null,
-      "tema": null,
-      "kitab": "Thaharah",
-      "ustadz": [
-        "Ustadz Abu Ya'la Kurnaedi,Lc. M.Pd."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "10:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T10:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Darsyafii Islamic School",
-        "alamat": "Lantai 5, Jl. Buncit Raya No. Kav. 100, Pejaten Barat, Pasar Minggu, Jakarta Selatan 12510",
-        "peta": "https://maps.app.goo.gl/aWD5MRzLp4gSg7hH7"
-      },
-      "wilayah": {
-        "kode": "31.74",
-        "kabkota": "Kota Administrasi Jakarta Selatan",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-selatan",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16989",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:48:50+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "391fd6aee9f1",
-      "judul": null,
-      "tema": "Bercanda Boleh Aja, Tapi Jangan Keterlaluan Yaa!",
-      "kitab": null,
-      "ustadz": [
-        "Kak Yogi Triandi, B.a."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "13:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T13:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Besar Baitul Muttaqin",
-        "alamat": "Jl.Purwakarta No.171, Antapani Tengah, Bandung",
-        "peta": "https://maps.app.goo.gl/4RbKFcrsAisqEe6PA"
-      },
-      "wilayah": {
-        "kode": "32.73",
-        "kabkota": "Kota Bandung",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bandung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "anak",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16564",
-          "diteruskan_dari": "Kajian Anak Kak Yogi",
-          "diposting": "2026-12-05T04:24:37+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-05T18:07:59+00:00",
-      "terakhir_dilihat": "2026-12-10T00:11:09+00:00"
-    },
-    {
-      "id": "96fd257ec948",
-      "judul": "Kajian Akbar",
-      "tema": null,
-      "kitab": "Tsalatsatul Ushul",
-      "ustadz": [
-        "Ustadz Abu Haidar As-Sundawy"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "16:30",
-        "selesai": "17:30",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T16:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Pondok Pesantren Al-Khulafa Ar-Rosyidun",
-        "alamat": "Jl. Letjen Mashudi Gg. Sobari (Sebrang KPR Walis) Kel. Mulyasari, Kec. Tamansari, Kota Tasikmalaya",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.78",
-        "kabkota": "Kota Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17002",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T20:59:00+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "21451a579bc4",
-      "judul": "Kajian Muslimah",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": true,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Dhuha",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Ukhuwah",
-        "alamat": "Jl. H. Ma'mun, Kp. Cinyosog, Burangkeng, Kec. Setu, Kab. Bekasi, Jawa Barat 17320",
-        "peta": "https://maps.app.goo.gl/MhTriKczRhNjzLq79"
-      },
-      "wilayah": {
-        "kode": "32.16",
-        "kabkota": "Kabupaten Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16946",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:13:54+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "4247f17749c9",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": true,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Riyadhul Jannah",
-        "alamat": "Sabrina Azzura 2, Cijengkol, Kec. Setu, Kab. Bekasi, Jawa Barat 17155",
-        "peta": "https://maps.app.goo.gl/BppJcHK2xdcxJ7BC9"
-      },
-      "wilayah": {
-        "kode": "32.16",
-        "kabkota": "Kabupaten Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16941",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:11:58+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "a58dc4dcc311",
-      "judul": "Kajian Rutin Pekanan",
-      "tema": "Seri Tafsir Juz 'amma",
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Ikhlas",
-        "alamat": "Kajian Rutin Pekanan, Setiap Sabtu Pagi",
-        "peta": "https://maps.app.goo.gl/EsjVB6He5VSTLkLn9"
-      },
-      "wilayah": {
-        "kode": "32.16",
-        "kabkota": "Kabupaten Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16905",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T14:37:53+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "b90ee6955eea",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Jihad Cikarang Baru (MAJ)",
-        "alamat": "Jalan Beruang X Blok G, Jayamukti. Cikarang Pusat, Kab. Bekasi",
-        "peta": "https://maps.app.goo.gl/pi36r"
-      },
-      "wilayah": {
-        "kode": "32.16",
-        "kabkota": "Kabupaten Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16911",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T14:41:30+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "e2387aa6f62e",
-      "judul": "Kajian Offline",
-      "tema": "Kitab : Tafsir Surat Al-Balad",
-      "kitab": "Tafsir Surat Al-Balad",
-      "ustadz": [
-        "Ustadz Abu Salman Maryadi"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Musholla At-Taqwa",
-        "alamat": "Perumahan Graha Asri - Cluster Emilia, Jl. Ciherang Timur 4-6 RT/RW: 03/09, Simpangan, Cikarang Utara",
-        "peta": "https://maps.app.goo.gl/eVSY689JQxptTqJm9"
-      },
-      "wilayah": {
-        "kode": "32.16",
-        "kabkota": "Kabupaten Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16914",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T14:49:11+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "fb3792e9150d",
-      "judul": "Kajian Telaga Ilmu",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Abu Qotadah"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Isya",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WITA",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Baitul Ma'mur",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "75.01",
-        "kabkota": "Kabupaten Gorontalo",
-        "provinsi": "Gorontalo",
-        "slug": "kabupaten-gorontalo",
-        "zona_waktu": "WITA"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16916",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T14:52:04+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "18fee16fe98d",
-      "judul": null,
-      "tema": "Reminder Kajian Hadits-Hadits Pilihan",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Kholid Syamhudi, Lc."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": "https://goo.gl/maps/pr8SW"
-      },
-      "wilayah": {
-        "kode": "12.05",
-        "kabkota": "Kabupaten Langkat",
-        "provinsi": "Sumatera Utara",
-        "slug": "kabupaten-langkat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "online",
-      "streaming": "https://youtube.com/live/9bGE9deLWfk",
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17006",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T21:02:44+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "618bb17a03d3",
-      "judul": null,
-      "tema": null,
-      "kitab": "Al-Kaba'ir",
-      "ustadz": [
-        "Ustadz Fuad Mubarak, Lc."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": "https://goo.gl/maps/pr8SW"
-      },
-      "wilayah": {
-        "kode": "12.05",
-        "kabkota": "Kabupaten Langkat",
-        "provinsi": "Sumatera Utara",
-        "slug": "kabupaten-langkat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "online",
-      "streaming": "https://youtube.com/live/11Q0tFX8NCg",
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17007",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T21:02:45+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "ac07ce6f1a5f",
-      "judul": "Kajian Umum",
-      "tema": "Tafsir Zuz Amma",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Mukhlis Abu Dzar"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Fattaahul Khoyr",
-        "alamat": "Jl. Sinai Raya, Klp. Dua, Kecamatan Kelapa Dua, Kabupaten Tangerang, Banten 15810",
-        "peta": "https://maps.app.goo.gl/iKwuf7uuXPydEmiHA"
-      },
-      "wilayah": {
-        "kode": "36.03",
-        "kabkota": "Kabupaten Tangerang",
-        "provinsi": "Banten",
-        "slug": "kabupaten-tangerang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16920",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T14:56:56+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "cfe2cc377577",
-      "judul": "Info Kajian Umum Muslim dan Muslimah",
-      "tema": "KITAB AL USHUL ATS TSALATSAH (Tiga Landasan Pokok Akidah Islam)",
-      "kitab": "Rutin Bulanan Pekan Ke-2",
-      "ustadz": [
-        "Ustadz Anshory Hadi Lc."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Ar Rohman SG2",
-        "alamat": "Perumahan Serpong Garden 2, Cisauk Suradita Tangerang",
-        "peta": "https://maps.app.goo.gl/LzTpnHShHTb4ah6Q6"
-      },
-      "wilayah": {
-        "kode": "36.03",
-        "kabkota": "Kabupaten Tangerang",
-        "provinsi": "Banten",
-        "slug": "kabupaten-tangerang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16957",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:23:59+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "8c67974d103a",
-      "judul": "Kajian Renungan Fajar",
-      "tema": "Syarat-syarat di Ijabahnya Do'a",
-      "kitab": null,
-      "ustadz": [
-        "H. Abu Hurairah Abd. Salam, Lc, M.A."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-12T02:34:18.677456+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "e349a7f01140",
-      "judul": "Kajian Khawamisy",
-      "tema": "Irsyadul Ibad (FIQIH)",
-      "kitab": null,
-      "ustadz": [
-        "H. Budi Firmansyah, MM."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Ashar",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-12T02:34:18.677456+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "fda917d4d8e4",
-      "judul": "Kajian Dialog Zuhur",
-      "tema": "Kajian Tasawuf, Kitab : Mukasyafatul Qulub",
-      "kitab": null,
-      "ustadz": [
-        "Drs. H. Sholahuddin Hamid, MA."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Dzuhur",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-12T02:34:18.677456+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "21f9621dfc6a",
-      "judul": "Info Kajian Masjid Soleh Hawa",
-      "tema": "Pokok-Pokok Aqidah Agama",
-      "kitab": "Ushul al-'Aqa id ad-Diniyyah",
-      "ustadz": [
-        "Ustadz Ali Hasan Bawazier"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Soleh Hawa",
-        "alamat": "Jl. Raya Ceger No.3, RT.005/001 Ceger, Cipayung, Jakarta Timur",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.75",
-        "kabkota": "Kota Administrasi Jakarta Timur",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-timur",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16938",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:09:20+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "407837f01571",
-      "judul": "Kajian Tafsir Rutin",
-      "tema": "Kajian Tafsir Rutin",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Dr. Firanda Andirja, M.A."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Agung Al-Ukhuwah",
-        "alamat": "Jl. Wastukencana No, 27, Kota Bandung",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.73",
-        "kabkota": "Kota Bandung",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bandung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16902",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T14:34:50+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "9567d02fbab9",
-      "judul": null,
-      "tema": null,
-      "kitab": "Riyadhus Sholihin )",
-      "ustadz": [
-        "Ustadz Farid Ramdhan, Lc."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Kaustar",
-        "alamat": "Jln Nata Utama Nata Endah Bandung",
-        "peta": "https://maps.app.goo.gl/ipUz3HaP37BKuAHC9"
-      },
-      "wilayah": {
-        "kode": "32.73",
-        "kabkota": "Kota Bandung",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bandung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16978",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:38:32+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "fa7268fa22e4",
-      "judul": "Kajian Islam Ilmiyah",
-      "tema": "Al Wajiz Fi Manhajis Salaf (part 3)",
-      "kitab": "Alwajiz fi Manhajis Salaf",
-      "ustadz": [
-        "Ustadz Ahmad Tonarih Al Atsary"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid ashSHIDDIQ",
-        "alamat": "Jl. Kebon Gedang (Gg. Hj. Siti Aisyah) Rt.02 Rw.10 Maleer, Batununggal, Kota Bandung",
-        "peta": "https://goo.gl/maps/MSDmWa8ehqS2"
-      },
-      "wilayah": {
-        "kode": "32.73",
-        "kabkota": "Kota Bandung",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bandung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16900",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T14:33:18+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "0d70fa326f48",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": true,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Ali bin Abi Thalib",
-        "alamat": "Gg. H. Goban, Jatikramat, Kec. Jatiasih, Kota Bekasi, Jawa Barat 17421",
-        "peta": "https://maps.app.goo.gl/a31W3pyoJuV9qguc8"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16943",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:12:33+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "c0e15620c562",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": true,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Jami' Al Iman",
-        "alamat": "Jl. Narogong Permai IC, Taman Narogong Indah, Pengasinan, Kec. Rawalumbu, Kota Bekasi, Jawa Barat",
-        "peta": "https://maps.app.goo.gl/8AitFU9dzr92k48E6"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16947",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:14:12+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "ca2540a91add",
-      "judul": "Kajian Sabtu Ba'da Shubuh, 12 Desember 2026 / 03 Rajab 1448 H ( Ikhwan dan Akhwat )",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid At Taubah",
-        "alamat": "Perum De Sanctuary Jl. Srikaya No.54, RT.004/RW.025, Jatimakmur, Kec. Pd. Gede, Kota Bks, Jawa Barat 17413",
-        "peta": "https://share.google/CTLgmh1ePRgl1aPC2"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16945",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:13:32+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "8da8adef990f",
-      "judul": "Kajian Rutin Ba'da Subuh",
-      "tema": "Ad-Daa Wa Ad-Dawaa",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Faiz Abdullah, S.Ag., M.Ag."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": true,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Imam An-Nawawi",
-        "alamat": "Komplek Yayasan Al-Hanif Al-Atsariyah, Perumnas Cibeber Blok F, Cibeber - Cilegon",
-        "peta": "https://s.id/PetaMIAN"
-      },
-      "wilayah": {
-        "kode": "36.72",
-        "kabkota": "Kota Cilegon",
-        "provinsi": "Banten",
-        "slug": "kota-cilegon",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17008",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T21:04:05+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "1230fcefc71e",
-      "judul": null,
-      "tema": "Pembahasan Hadits Ahkam dari Kitab",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Yudi Kurnia, Lc., M.pd."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Ar Riyadh Depok",
-        "alamat": "Jl. Kolintang 2, Mekarjaya, Sukmajaya, Depok 2 Tengah 16411",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.76",
-        "kabkota": "Kota Depok",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-depok",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": "https://youtube.com/@MasjidAr-RiyadhDepok",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16950",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:17:38+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "b6e74e68b067",
-      "judul": "Info Kajian Rutin Sabtu Shubuh",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Dr. Dasman Yahya Ma'ali, Lc., MA hafidzahulloh",
-        "Kajian Tema : I'TIQADU AHLIS SUNNAH #30"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Musholla Hasanah",
-        "alamat": "Jln. Marina/Marsan - Pekanbaru",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16959",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:29:51+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "5839c690bf3e",
-      "judul": null,
-      "tema": "Tafsir Surat Al-'asr",
-      "kitab": "Faidhur Rahman Fi Tafsir Qur'an (juz Amma)",
-      "ustadz": [
-        "Ustadz Achmad Nuruddin, Lc.",
-        "• Alumni LIPIA Jakarta"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Nurus Sunnah",
-        "alamat": "Jl. Bulusan Utara Raya, Kelurahan Bulusan, Kecamatan Tembalang",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "33.74",
-        "kabkota": "Kota Semarang",
-        "provinsi": "Jawa Tengah",
-        "slug": "kota-semarang",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17010",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T21:06:47+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "c0eda90f6e73",
-      "judul": "INFO KAJIAN RUTIN: Masjid Jami' Utsman bin Affan",
-      "tema": "Tafsir Surat Ath-Thariq",
-      "kitab": "Tafsir As-Sa'diy (Juz 30)",
-      "ustadz": [
-        "Ustadz Agil Pradana, Lc."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Jami' Utsman bin Affan",
-        "alamat": "Jl. Murjaya, Jurangmangu Barat, Pd. Aren, Tangerang Selatan",
-        "peta": "https://bit.ly/mapsMUBA"
-      },
-      "wilayah": {
-        "kode": "36.74",
-        "kabkota": "Kota Tangerang Selatan",
-        "provinsi": "Banten",
-        "slug": "kota-tangerang-selatan",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16991",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:51:24+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "0dc608567349",
-      "judul": "Kajian Tafsir Al-Qur'an",
-      "tema": "Tafsir Surah Al-Muthaffifin Ayat 18",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Musa Mulyadi, BA"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Ihsan Dukuh Zamrud",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": null,
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16955",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:22:38+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "11fe0071e800",
-      "judul": "KAJIAN TEMATIK UNTUK UMUM In syaaAllah",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Syuban Bashthotah, B.A."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": "https://bit.ly/masjidashshaff-googlemaps"
-      },
-      "wilayah": null,
-      "mode": "online",
-      "streaming": "https://youtube.com/masjidashshaff",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16924",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T19:29:44+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "dd1dddadc484",
-      "judul": "Kajian Rutin Untuk Umum",
-      "tema": "Syarah Aqidah Wasithiyah",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Taufiq Al-Haddad, S.T., S.H., M.M."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": "https://bit.ly/masjidashshaff-googlemaps"
-      },
-      "wilayah": null,
-      "mode": "online",
-      "streaming": "https://youtube.com/masjidashshaff",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16940",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:11:12+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "57b5bfa109d4",
@@ -2133,6 +146,100 @@
       "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
     },
     {
+      "id": "bf079b62a2bd",
+      "judul": "Kajian Kitab)",
+      "tema": "SYARAH KITAB TAUHID (Kajian Kitab)",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Luthfi Abdul Jabbar, Lc."
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-13T09:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Nurussalam",
+        "alamat": "Sungai Bambu Kec. Tanjung Priok, Jakarta Utara",
+        "peta": "https://maps.app.goo.gl/aS8kNnro9gXVeSg18"
+      },
+      "wilayah": {
+        "kode": "31.72",
+        "kabkota": "Kota Administrasi Jakarta Utara",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-utara",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17025",
+          "diteruskan_dari": "R",
+          "diposting": "2026-12-12T22:09:30+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
+      "id": "630fde862822",
+      "judul": null,
+      "tema": "Macam-Macam Taghut",
+      "kitab": "Tsalatsatul Ushul",
+      "ustadz": [
+        "Ustadz Abu Umair Kuswoyo"
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": "10:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-13T10:00:00+07:00",
+      "tempat": {
+        "nama": "Rumah Ta'lim Mambak",
+        "alamat": "Mambak, Pakis Aji, Jepara",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "33.20",
+        "kabkota": "Kabupaten Jepara",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-jepara",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17031",
+          "diteruskan_dari": "Abu Umair Official",
+          "diposting": "2026-12-12T22:26:16+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
       "id": "115eb5d602c0",
       "judul": null,
       "tema": null,
@@ -2180,6 +287,335 @@
       "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
     },
     {
+      "id": "e8d101db9dc3",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Dr. Emha Hasan Ayatulloh, M.A."
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": "https://goo.gl/maps/pr8SW"
+      },
+      "wilayah": {
+        "kode": "33.02",
+        "kabkota": "Kabupaten Banyumas",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-banyumas",
+        "zona_waktu": "WIB"
+      },
+      "mode": "online",
+      "streaming": "https://youtube.com/live/9GS43aWGe9c",
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17013",
+          "diteruskan_dari": "Masjid Mu'adz bin Jabal",
+          "diposting": "2026-12-12T21:55:41+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
+      "id": "535147babd32",
+      "judul": null,
+      "tema": "Tafsir Surat Al-Mulk Ayat 15-16",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abu Umair Kuswoyo"
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Thoyyibah Bukit Kencana Jaya",
+        "alamat": "Jl. Bukit Kencana Jaya Kelurahan Meteseh, Kecamatan Tembalang",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "11.17",
+        "kabkota": "Kabupaten Bener Meriah",
+        "provinsi": "Aceh",
+        "slug": "kabupaten-bener-meriah",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17033",
+          "diteruskan_dari": "Abu Umair Official",
+          "diposting": "2026-12-12T22:26:46+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
+      "id": "a1d37174bb37",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abu Ya'la Hizbul Majid"
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": "https://goo.gl/maps/pr8SW"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "online",
+      "streaming": "https://youtube.com/live/rj_OfSsLA4o",
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17014",
+          "diteruskan_dari": "Masjid Mu'adz bin Jabal",
+          "diposting": "2026-12-12T21:55:41+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
+      "id": "3392e3f5580e",
+      "judul": "Kajian Dialog Zuhur",
+      "tema": "Maraqi al-Ubudiyah Syarah Bidayatul Hidayah",
+      "kitab": null,
+      "ustadz": [
+        "Dr. KH. Bukhori Sail Attahiry, Lc, MA."
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T01:16:06.237093+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
+      "id": "a977638e843b",
+      "judul": "Kajian Khawamisy",
+      "tema": "Syarah Tajul Arus (TASAWUF)",
+      "kitab": null,
+      "ustadz": [
+        "Dr. KH. Bukhori Sail Attahiry, Lc., MA."
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Ashar",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T01:16:06.237093+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
+      "id": "daffe3ef52af",
+      "judul": "Kajian Renungan Fajar",
+      "tema": "Keutamaan Bulan Rajab",
+      "kitab": null,
+      "ustadz": [
+        "KH. Jamaluddin F Hasyim Adnan, M.H."
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T01:16:06.237093+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
+      "id": "1c607df0b566",
+      "judul": "Majelis Ba'da Maghrib",
+      "tema": null,
+      "kitab": "Ahaditsul Akhlak",
+      "ustadz": [
+        "Ustadz Riza Afrizal, Lc., M.Ag."
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Nurullah",
+        "alamat": "Apartemen Kalibata City, Basement Tower Cendana",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.74",
+        "kabkota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17029",
+          "diteruskan_dari": "Masjid Nurullah Kalibata City",
+          "diposting": "2026-12-12T22:21:13+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
       "id": "80aa48f2a41e",
       "judul": "Kajian Rutin Ahad Pagi Pekan Kedua, 13 Desember 2026 • 4 Rajab 1448 H",
       "tema": "Kitab Tauhid karya Syeikh Shalih Al-Fauzan Jilid 2, Bab 1, Pasal 5 Hukum Pelaku Dosa Besar",
@@ -2224,7 +660,54 @@
         }
       ],
       "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
+    },
+    {
+      "id": "623e0de60323",
+      "judul": "Kajian Rutin Ba'da Subuh",
+      "tema": "Tematik",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Fathulloh Burhan"
+      ],
+      "tanggal": "2026-12-13",
+      "tanggal_perkiraan": true,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Imam An-Nawawi",
+        "alamat": "Komplek Yayasan Al-Hanif Al-Atsariyah, Perumnas Cibeber Blok F, Cibeber - Cilegon",
+        "peta": "https://s.id/PetaMIAN"
+      },
+      "wilayah": {
+        "kode": "36.72",
+        "kabkota": "Kota Cilegon",
+        "provinsi": "Banten",
+        "slug": "kota-cilegon",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17024",
+          "diteruskan_dari": "Yayasan Alhanif Cilegon",
+          "diposting": "2026-12-12T22:00:32+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "88862e4aa802",
@@ -2271,7 +754,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-10T09:35:10+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "2a5f84f6ff5d",
@@ -2318,7 +801,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "9aca16acafb9",
@@ -2363,7 +846,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "dd3d80ca1eaf",
@@ -3093,53 +1576,6 @@
       "terakhir_dilihat": "2026-11-17T18:38:44+00:00"
     },
     {
-      "id": "79b49e7fde1d",
-      "judul": "Kajian Bulanan",
-      "tema": null,
-      "kitab": "Adabul Mufrad",
-      "ustadz": [
-        "Ustadz Gilang Malcom Habiebie, S.Ag., M.Ag."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": "Setiap Ahad, pekan ke-4 , Pukul 10.20 Wib s/d Selesai",
-      "waktu": {
-        "mulai": "10:20",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Hayah",
-        "alamat": "Jl. Z.A Pagar Alam, Gedung Meneng - Bandar Lampung, (Masuk melalui pintu gerbang SMP Islam Mumtaz)",
-        "peta": "https://goo.gl/maps/TUp1W1Jw8by"
-      },
-      "wilayah": {
-        "kode": "18.71",
-        "kabkota": "Kota Bandar Lampung",
-        "provinsi": "Lampung",
-        "slug": "kota-bandar-lampung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13122",
-          "diteruskan_dari": null,
-          "diposting": "2026-10-25T01:55:12+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-25T13:45:20+00:00",
-      "terakhir_dilihat": "2026-10-28T16:08:21+00:00"
-    },
-    {
       "id": "7e31ddb4d078",
       "judul": "Kajian Ilmiah",
       "tema": "Mengenal Pribadi Agung Nabi Muhammad (KITAB Asy-Syamail Al-Muhammadiyyah",
@@ -3181,10 +1617,17 @@
           "url": "https://t.me/jadwalkajiansunnah/14293",
           "diteruskan_dari": null,
           "diposting": "2026-11-07T14:05:42+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17027",
+          "diteruskan_dari": "Masjid Al-Hayah",
+          "diposting": "2026-12-12T22:20:29+00:00"
         }
       ],
       "pertama_dilihat": "2026-11-07T15:43:50+00:00",
-      "terakhir_dilihat": "2026-11-10T03:33:46+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "e4ddbeef9abd",
@@ -3521,10 +1964,17 @@
           "url": "https://t.me/jadwalkajiansunnah/14403",
           "diteruskan_dari": "Ma'had Al-Ihsan Al-Atsary",
           "diposting": "2026-11-07T22:03:09+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17015",
+          "diteruskan_dari": "Ma'had Al-Ihsan Al-Atsary",
+          "diposting": "2026-12-12T21:56:33+00:00"
         }
       ],
       "pertama_dilihat": "2026-10-24T23:13:34+00:00",
-      "terakhir_dilihat": "2026-11-10T17:07:28+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "3bc152577bba",
@@ -4056,53 +2506,6 @@
       ],
       "pertama_dilihat": "2026-10-13T16:59:41+00:00",
       "terakhir_dilihat": "2026-11-19T18:22:39+00:00"
-    },
-    {
-      "id": "3f1f435dda9e",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Muhammad Haziem., [Pendidik Ma'had Ihya As Sunnah Kota Tasikmalaya & Pemateri Kajian Islam Ilmiah]"
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": "Setiap Malam Ahad",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Mutaqin",
-        "alamat": "Jl Raya Timur Cikiray Singaparna Kab Tasikmalaya Belakang Rabani",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.06",
-        "kabkota": "Kabupaten Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "ikhwan",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13051",
-          "diteruskan_dari": null,
-          "diposting": "2026-10-24T09:28:28+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-24T13:23:14+00:00",
-      "terakhir_dilihat": "2026-10-28T00:31:34+00:00"
     },
     {
       "id": "6bb4b954fe31",

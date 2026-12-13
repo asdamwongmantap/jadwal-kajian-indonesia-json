@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-12T11:04:05+00:00",
+  "dibuat": "2026-12-13T01:16:06+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,190 +8,8 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 11,
+  "jumlah": 7,
   "kajian": [
-    {
-      "id": "5d9547ba6b90",
-      "judul": "Kajian Rutin Khusus Muslimah",
-      "tema": null,
-      "kitab": "40 Sababan Litakfiiridz Dzunuub",
-      "ustadz": [
-        "Ustadzah Aminah, Lc, MHI"
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:30",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-12T09:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al Mukmin Blok T",
-        "alamat": "Dukuh Zamrud - Bekasi",
-        "peta": "https://maps.app.goo.gl/B4kyg4d3K7osWbKE9"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16944",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:13:14+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "0d70fa326f48",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": true,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Ali bin Abi Thalib",
-        "alamat": "Gg. H. Goban, Jatikramat, Kec. Jatiasih, Kota Bekasi, Jawa Barat 17421",
-        "peta": "https://maps.app.goo.gl/a31W3pyoJuV9qguc8"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16943",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:12:33+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "c0e15620c562",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": true,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Jami' Al Iman",
-        "alamat": "Jl. Narogong Permai IC, Taman Narogong Indah, Pengasinan, Kec. Rawalumbu, Kota Bekasi, Jawa Barat",
-        "peta": "https://maps.app.goo.gl/8AitFU9dzr92k48E6"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16947",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:14:12+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "ca2540a91add",
-      "judul": "Kajian Sabtu Ba'da Shubuh, 12 Desember 2026 / 03 Rajab 1448 H ( Ikhwan dan Akhwat )",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid At Taubah",
-        "alamat": "Perum De Sanctuary Jl. Srikaya No.54, RT.004/RW.025, Jatimakmur, Kec. Pd. Gede, Kota Bks, Jawa Barat 17413",
-        "peta": "https://share.google/CTLgmh1ePRgl1aPC2"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16945",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-11T20:13:32+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
     {
       "id": "80aa48f2a41e",
       "judul": "Kajian Rutin Ahad Pagi Pekan Kedua, 13 Desember 2026 • 4 Rajab 1448 H",
@@ -237,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-11T02:43:23+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "88862e4aa802",
@@ -284,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-10T09:35:10+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "fb3a795e9f7b",

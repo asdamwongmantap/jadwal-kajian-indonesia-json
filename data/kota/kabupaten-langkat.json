@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-12T11:04:05+00:00",
+  "dibuat": "2026-12-13T01:16:06+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,66 +8,19 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
     {
-      "id": "18fee16fe98d",
-      "judul": null,
-      "tema": "Reminder Kajian Hadits-Hadits Pilihan",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Kholid Syamhudi, Lc."
-      ],
-      "tanggal": "2026-12-12",
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": null,
-        "alamat": null,
-        "peta": "https://goo.gl/maps/pr8SW"
-      },
-      "wilayah": {
-        "kode": "12.05",
-        "kabkota": "Kabupaten Langkat",
-        "provinsi": "Sumatera Utara",
-        "slug": "kabupaten-langkat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "online",
-      "streaming": "https://youtube.com/live/9bGE9deLWfk",
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17006",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T21:02:44+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
-    },
-    {
-      "id": "618bb17a03d3",
+      "id": "a1d37174bb37",
       "judul": null,
       "tema": null,
-      "kitab": "Al-Kaba'ir",
+      "kitab": null,
       "ustadz": [
-        "Ustadz Fuad Mubarak, Lc."
+        "Ustadz Abu Ya'la Hizbul Majid"
       ],
-      "tanggal": "2026-12-12",
+      "tanggal": "2026-12-13",
       "tanggal_perkiraan": false,
-      "hari": "Sabtu",
+      "hari": "Ahad",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -90,19 +43,19 @@
         "zona_waktu": "WIB"
       },
       "mode": "online",
-      "streaming": "https://youtube.com/live/11Q0tFX8NCg",
+      "streaming": "https://youtube.com/live/rj_OfSsLA4o",
       "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17007",
-          "diteruskan_dari": "",
-          "diposting": "2026-12-11T21:02:45+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17014",
+          "diteruskan_dari": "Masjid Mu'adz bin Jabal",
+          "diposting": "2026-12-12T21:55:41+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "4bb1993d9698",

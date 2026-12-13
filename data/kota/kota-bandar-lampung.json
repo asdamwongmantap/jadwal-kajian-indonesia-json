@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-12T11:04:05+00:00",
+  "dibuat": "2026-12-13T01:16:06+00:00",
   "wilayah": {
     "kode": "18.71",
     "kabkota": "Kota Bandar Lampung",
@@ -8,7 +8,7 @@
     "slug": "kota-bandar-lampung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 8,
+  "jumlah": 7,
   "kajian": [
     {
       "id": "2a5f84f6ff5d",
@@ -55,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-12T11:04:05+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "6d2042f40398",
@@ -112,53 +112,6 @@
       "terakhir_dilihat": "2026-11-17T18:38:44+00:00"
     },
     {
-      "id": "79b49e7fde1d",
-      "judul": "Kajian Bulanan",
-      "tema": null,
-      "kitab": "Adabul Mufrad",
-      "ustadz": [
-        "Ustadz Gilang Malcom Habiebie, S.Ag., M.Ag."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": "Setiap Ahad, pekan ke-4 , Pukul 10.20 Wib s/d Selesai",
-      "waktu": {
-        "mulai": "10:20",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Hayah",
-        "alamat": "Jl. Z.A Pagar Alam, Gedung Meneng - Bandar Lampung, (Masuk melalui pintu gerbang SMP Islam Mumtaz)",
-        "peta": "https://goo.gl/maps/TUp1W1Jw8by"
-      },
-      "wilayah": {
-        "kode": "18.71",
-        "kabkota": "Kota Bandar Lampung",
-        "provinsi": "Lampung",
-        "slug": "kota-bandar-lampung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13122",
-          "diteruskan_dari": null,
-          "diposting": "2026-10-25T01:55:12+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-25T13:45:20+00:00",
-      "terakhir_dilihat": "2026-10-28T16:08:21+00:00"
-    },
-    {
       "id": "7e31ddb4d078",
       "judul": "Kajian Ilmiah",
       "tema": "Mengenal Pribadi Agung Nabi Muhammad (KITAB Asy-Syamail Al-Muhammadiyyah",
@@ -200,10 +153,17 @@
           "url": "https://t.me/jadwalkajiansunnah/14293",
           "diteruskan_dari": null,
           "diposting": "2026-11-07T14:05:42+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17027",
+          "diteruskan_dari": "Masjid Al-Hayah",
+          "diposting": "2026-12-12T22:20:29+00:00"
         }
       ],
       "pertama_dilihat": "2026-11-07T15:43:50+00:00",
-      "terakhir_dilihat": "2026-11-10T03:33:46+00:00"
+      "terakhir_dilihat": "2026-12-13T01:16:06+00:00"
     },
     {
       "id": "f6c43e928c65",
