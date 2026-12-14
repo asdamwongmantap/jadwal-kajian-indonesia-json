@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-14T01:04:18+00:00",
+  "wilayah": {
+    "kode": "72.08",
+    "kabkota": "Kabupaten Parigi Moutong",
+    "provinsi": "Sulawesi Tengah",
+    "slug": "kabupaten-parigi-moutong",
+    "zona_waktu": "WITA"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "80b9c6533852",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Syaikh Abdurrahman Al-Musyaiqih"
+      ],
+      "tanggal": "2026-12-14",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": null
+      },
+      "zona_waktu": "WITA",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al-Iqtida' Kelurahan Masigi",
+        "alamat": "Kecamatan Parigi Kab. Parigi Moutong",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "72.08",
+        "kabkota": "Kabupaten Parigi Moutong",
+        "provinsi": "Sulawesi Tengah",
+        "slug": "kabupaten-parigi-moutong",
+        "zona_waktu": "WITA"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17100",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T22:45:30+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
+    }
+  ]
+}

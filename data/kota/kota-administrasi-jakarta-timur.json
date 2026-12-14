@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T09:06:14+00:00",
+  "dibuat": "2026-12-14T01:04:18+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,32 +8,79 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
     {
-      "id": "6bb4b954fe31",
-      "judul": "Kajian Ilmiah",
+      "id": "85126531ac96",
+      "judul": "Kajian Tematik Ilmiah",
       "tema": null,
-      "kitab": "Riyadhus Shalihin",
+      "kitab": null,
       "ustadz": [
-        "Ustadz Awad Noval Munabari, BA"
+        "Ustadz Muammar Attamimi, Lc."
       ],
-      "tanggal": null,
+      "tanggal": "2026-12-14",
       "tanggal_perkiraan": false,
-      "hari": "Kamis",
-      "rutin": "Rutin setiap Hari Kamis pekan 2&4",
+      "hari": "Senin",
+      "rutin": null,
       "waktu": {
-        "mulai": null,
+        "mulai": "13:30",
         "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
+        "acuan_shalat": null,
+        "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": null,
+      "mulai_iso": "2026-12-14T13:30:00+07:00",
       "tempat": {
         "nama": "Masjid Imam Nawawi",
         "alamat": null,
         "peta": null
+      },
+      "wilayah": {
+        "kode": "31.75",
+        "kabkota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-timur",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17098",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T22:44:14+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
+    },
+    {
+      "id": "cde0f69f5577",
+      "judul": null,
+      "tema": "Apa Bukti Bahwa Allah Itu Ada",
+      "kitab": "Syarah Ushul Tsalatsah",
+      "ustadz": [
+        "Ustadz Pamuji Hadi Waluyo, Lc."
+      ],
+      "tanggal": "2027-01-04",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": "11:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2027-01-04T09:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Nuruttaqwa",
+        "alamat": "Jl. Inpres Raya No. 51 Rt. 05/02 Kel. Tengah, Kramat Jati - Jakarta Timur., CP IKHWAN : 0857-7241-2209",
+        "peta": "https://maps.app.goo.gl/iSwzoFSo9p1ihR357"
       },
       "wilayah": {
         "kode": "31.75",
@@ -49,19 +96,19 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13325",
+          "url": "https://t.me/jadwalkajiansunnah/17081",
           "diteruskan_dari": null,
-          "diposting": "2026-10-28T19:25:31+00:00"
+          "diposting": "2026-12-13T22:29:25+00:00"
         }
       ],
-      "pertama_dilihat": "2026-10-29T00:55:50+00:00",
-      "terakhir_dilihat": "2026-10-29T00:55:50+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     },
     {
       "id": "bbb31634806b",
       "judul": "Kajian Ilmiah",
       "tema": null,
-      "kitab": "Hilyah Tholibil Ilmi Pertemuan Ke-21",
+      "kitab": "Hilyah Tholibil Ilmi Pertemuan Ke-24",
       "ustadz": [
         "Ustadz Ahmad Rasyid Bazher"
       ],
@@ -113,10 +160,17 @@
           "url": "https://t.me/jadwalkajiansunnah/15646",
           "diteruskan_dari": null,
           "diposting": "2026-11-22T22:18:43+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17095",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T22:41:47+00:00"
         }
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-11-27T03:38:18+00:00"
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     }
   ]
 }

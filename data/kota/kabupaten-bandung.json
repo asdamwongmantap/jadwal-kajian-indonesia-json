@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T09:06:14+00:00",
+  "dibuat": "2026-12-14T01:04:18+00:00",
   "wilayah": {
     "kode": "32.04",
     "kabkota": "Kabupaten Bandung",
@@ -11,14 +11,14 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "115eb5d602c0",
+      "id": "0eb5cc300e24",
       "judul": null,
       "tema": null,
       "kitab": null,
       "ustadz": [
         "Ustadz Rendi Rustandi"
       ],
-      "tanggal": "2026-12-13",
+      "tanggal": "2026-12-14",
       "tanggal_perkiraan": false,
       "hari": "Senin",
       "rutin": null,
@@ -29,7 +29,7 @@
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-13T16:41:00+07:00",
+      "mulai_iso": "2026-12-14T16:41:00+07:00",
       "tempat": {
         "nama": "Masjid Al Birr",
         "alamat": "Komp. Pradha Ciganitri, Bojongsoang, Kab. Bandung",
@@ -49,13 +49,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/16641",
+          "url": "https://t.me/jadwalkajiansunnah/17060",
           "diteruskan_dari": null,
-          "diposting": "2026-12-06T21:17:37+00:00"
+          "diposting": "2026-12-13T21:13:07+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-07T02:32:22+00:00",
-      "terakhir_dilihat": "2026-12-10T09:35:10+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     }
   ]
 }

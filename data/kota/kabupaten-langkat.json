@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T09:06:14+00:00",
+  "dibuat": "2026-12-14T01:04:18+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -11,16 +11,16 @@
   "jumlah": 2,
   "kajian": [
     {
-      "id": "a1d37174bb37",
-      "judul": null,
-      "tema": null,
+      "id": "8fa93a86ad20",
+      "judul": "Info Kajian Senin Ba'da Maghrib",
+      "tema": "Syarah Masa'il Jahiliyah",
       "kitab": null,
       "ustadz": [
-        "Ustadz Abu Ya'la Hizbul Majid"
+        "Ustadz Dika Wahyudi, Lc."
       ],
-      "tanggal": "2026-12-13",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "tanggal": "2026-12-14",
+      "tanggal_perkiraan": true,
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -31,9 +31,9 @@
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": null,
+        "nama": "Masjid As-Sunnah VCM",
         "alamat": null,
-        "peta": "https://goo.gl/maps/pr8SW"
+        "peta": null
       },
       "wilayah": {
         "kode": "12.05",
@@ -42,20 +42,20 @@
         "slug": "kabupaten-langkat",
         "zona_waktu": "WIB"
       },
-      "mode": "online",
-      "streaming": "https://youtube.com/live/rj_OfSsLA4o",
+      "mode": "offline",
+      "streaming": null,
       "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17014",
-          "diteruskan_dari": "Masjid Mu'adz bin Jabal",
-          "diposting": "2026-12-12T21:55:41+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17108",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T22:50:34+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
-      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     },
     {
       "id": "4bb1993d9698",

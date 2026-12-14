@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-14T01:04:18+00:00",
+  "wilayah": {
+    "kode": "33.11",
+    "kabkota": "Kabupaten Sukoharjo",
+    "provinsi": "Jawa Tengah",
+    "slug": "kabupaten-sukoharjo",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "0058083e92d3",
+      "judul": null,
+      "tema": "Ketergelinciran Lisan",
+      "kitab": null,
+      "ustadz": [
+        "Ustadzah Hayah Hurul Aini"
+      ],
+      "tanggal": "2026-12-14",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "15:45",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-14T15:45:00+07:00",
+      "tempat": {
+        "nama": "Kramat Jl.Tohiti 03/7 Trangsan, Gatak, Sukoharjo (Stasiun Gawok ke Barat)",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/XtyH8YFcH8wwywWG6?g_st=ac"
+      },
+      "wilayah": {
+        "kode": "33.11",
+        "kabkota": "Kabupaten Sukoharjo",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-sukoharjo",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17099",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T22:44:44+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
+    }
+  ]
+}

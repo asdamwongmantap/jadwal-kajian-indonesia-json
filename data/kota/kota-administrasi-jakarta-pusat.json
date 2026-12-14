@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T09:06:14+00:00",
+  "dibuat": "2026-12-14T01:04:18+00:00",
   "wilayah": {
     "kode": "31.71",
     "kabkota": "Kota Administrasi Jakarta Pusat",
@@ -8,31 +8,31 @@
     "slug": "kota-administrasi-jakarta-pusat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 5,
   "kajian": [
     {
-      "id": "3392e3f5580e",
-      "judul": "Kajian Dialog Zuhur",
-      "tema": "Maraqi al-Ubudiyah Syarah Bidayatul Hidayah",
+      "id": "500c2ad45bee",
+      "judul": null,
+      "tema": null,
       "kitab": null,
       "ustadz": [
-        "Dr. KH. Bukhori Sail Attahiry, Lc, MA."
+        "Ustadz Taufiq Al Haddad, S.T., S.H., M.M."
       ],
-      "tanggal": "2026-12-13",
+      "tanggal": "2026-12-14",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
-        "mulai": null,
+        "mulai": "12:50",
         "selesai": null,
-        "acuan_shalat": "Dzuhur",
-        "relasi": "setelah"
+        "acuan_shalat": null,
+        "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": null,
+      "mulai_iso": "2026-12-14T12:50:00+07:00",
       "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
+        "nama": "Masjid Amir Hamzah Komplek Taman Ismail Marzuki Jl. Cikini Raya No. 73",
+        "alamat": "Menteng, Jakarta Pusat",
         "peta": null
       },
       "wilayah": {
@@ -44,30 +44,30 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": null,
+      "peserta": "umum",
       "sumber": [
         {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17064",
           "diteruskan_dari": null,
-          "diposting": "2026-12-13T01:16:06.237093+00:00"
+          "diposting": "2026-12-13T21:17:47+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
-      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     },
     {
-      "id": "a977638e843b",
+      "id": "02b34ce8058c",
       "judul": "Kajian Khawamisy",
-      "tema": "Syarah Tajul Arus (TASAWUF)",
+      "tema": "Al Wadhih fi Ulumil Qur'an (ULUM AL QUR'AN)",
       "kitab": null,
       "ustadz": [
-        "Dr. KH. Bukhori Sail Attahiry, Lc., MA."
+        "H. A. Muzakkir Abdurrahman, Lc., MA."
       ],
-      "tanggal": "2026-12-13",
+      "tanggal": "2026-12-14",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -98,23 +98,70 @@
           "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
           "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
           "diteruskan_dari": null,
-          "diposting": "2026-12-13T01:16:06.237093+00:00"
+          "diposting": "2026-12-14T01:04:18.125778+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
-      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     },
     {
-      "id": "daffe3ef52af",
-      "judul": "Kajian Renungan Fajar",
-      "tema": "Keutamaan Bulan Rajab",
+      "id": "921d58926353",
+      "judul": "Kajian Dialog Zuhur",
+      "tema": "Kajian Tasawuf, Kitab : Kimia As Sa'adah",
       "kitab": null,
       "ustadz": [
-        "KH. Jamaluddin F Hasyim Adnan, M.H."
+        "Dr. Kopri Nurzen, Lc, M.A."
       ],
-      "tanggal": "2026-12-13",
+      "tanggal": "2026-12-14",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-14T01:04:18.125778+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
+    },
+    {
+      "id": "d9f46f2dfd26",
+      "judul": "Kajian Renungan Fajar",
+      "tema": "Amalan-amalan di Bulan Rajab",
+      "kitab": null,
+      "ustadz": [
+        "H. Ahmad Mulyadi, SE.I."
+      ],
+      "tanggal": "2026-12-14",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -145,11 +192,11 @@
           "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
           "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
           "diteruskan_dari": null,
-          "diposting": "2026-12-13T01:16:06.237093+00:00"
+          "diposting": "2026-12-14T01:04:18.125778+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
-      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     },
     {
       "id": "9aca16acafb9",
@@ -194,7 +241,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T09:06:14+00:00",
+  "dibuat": "2026-12-14T01:04:18+00:00",
   "wilayah": {
     "kode": "73.72",
     "kabkota": "Kota Parepare",
@@ -107,8 +107,8 @@
     },
     {
       "id": "f3bacc5ce98c",
-      "judul": "Kajian Kitab Rutin",
-      "tema": "SEMUA TENTANG FITNAH\" Kitab Al Jãmi' As Shohih karya Syaikh Muqbil Al Wadi'iy bit.ly/KitabAlFitanAlJamiAsShohihpdf",
+      "judul": "Kajian Rutin Kitab",
+      "tema": "SEMUA TENTANG FITNAH Kitab Al Jãmi' As Shohih karya Syaikh Muqbil Al Wadi'iy bit.ly/KitabAlFitanAlJamiAsShohihpdf",
       "kitab": "Rutin",
       "ustadz": [
         "Al-Ustadz Abu Yahya Ahmad Amirul",
@@ -117,7 +117,7 @@
       "tanggal": null,
       "tanggal_perkiraan": false,
       "hari": "Senin",
-      "rutin": "Setiap hari Senin (Pekan 2)",
+      "rutin": "Setiap Hari Senin (pekan 2)",
       "waktu": {
         "mulai": null,
         "selesai": null,
@@ -162,10 +162,17 @@
           "url": "https://t.me/jadwalkajiansunnah/14470",
           "diteruskan_dari": null,
           "diposting": "2026-11-09T08:11:54+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17091",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T22:40:01+00:00"
         }
       ],
       "pertama_dilihat": "2026-11-09T19:53:38+00:00",
-      "terakhir_dilihat": "2026-11-11T17:14:53+00:00"
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     }
   ]
 }

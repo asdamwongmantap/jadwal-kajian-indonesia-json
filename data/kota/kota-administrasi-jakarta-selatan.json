@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T09:06:14+00:00",
+  "dibuat": "2026-12-14T01:04:18+00:00",
   "wilayah": {
     "kode": "31.74",
     "kabkota": "Kota Administrasi Jakarta Selatan",
@@ -8,32 +8,32 @@
     "slug": "kota-administrasi-jakarta-selatan",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
     {
-      "id": "1c607df0b566",
-      "judul": "Majelis Ba'da Maghrib",
+      "id": "5562bceb4b7f",
+      "judul": "Kajian Kitab Rutin - Ikhwan Akhwat",
       "tema": null,
-      "kitab": "Ahaditsul Akhlak",
+      "kitab": "Rutin - Ikhwan Akhwat",
       "ustadz": [
-        "Ustadz Riza Afrizal, Lc., M.Ag."
+        "Ustadz Nizar Saad Jabal, Lc., M.pd."
       ],
-      "tanggal": "2026-12-13",
+      "tanggal": "2026-12-14",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
-        "mulai": null,
+        "mulai": "12:45",
         "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
+        "acuan_shalat": null,
+        "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": null,
+      "mulai_iso": "2026-12-14T12:45:00+07:00",
       "tempat": {
-        "nama": "Masjid Nurullah",
-        "alamat": "Apartemen Kalibata City, Basement Tower Cendana",
-        "peta": null
+        "nama": "Masjid Al Hidayah",
+        "alamat": "Jalan. Rs. Fatmawati Raya., Jakarta Selatan",
+        "peta": "https://maps.app.goo.gl/tCuFimP5brcwfM2F7?g_st=iw"
       },
       "wilayah": {
         "kode": "31.74",
@@ -42,20 +42,67 @@
         "slug": "kota-administrasi-jakarta-selatan",
         "zona_waktu": "WIB"
       },
-      "mode": "hybrid",
+      "mode": "offline",
       "streaming": null,
       "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17029",
-          "diteruskan_dari": "Masjid Nurullah Kalibata City",
-          "diposting": "2026-12-12T22:21:13+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17063",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T21:16:58+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
-      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
+    },
+    {
+      "id": "ea6da9d98c99",
+      "judul": "Kajian Ba'da Dzuhur",
+      "tema": "Riyadhus Shaalihiin\" (sesi 37)",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Dr. Djazuli Ruhan Basyir, Lc.,MA."
+      ],
+      "tanggal": "2026-12-14",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "13:00",
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-14T13:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Nur Salma",
+        "alamat": "Centennial Tower lantai 22, Jl. Gatot Subroto Kav 24-25 Jaksel",
+        "peta": "https://maps.app.goo.gl/VhN76MxGZjyRKowH6"
+      },
+      "wilayah": {
+        "kode": "31.74",
+        "kabkota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17093",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T22:41:17+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     },
     {
       "id": "4b8b93127342",

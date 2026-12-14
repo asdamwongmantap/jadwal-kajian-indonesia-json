@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T09:06:14+00:00",
+  "dibuat": "2026-12-14T01:04:18+00:00",
   "wilayah": {
     "kode": "34.02",
     "kabkota": "Kabupaten Bantul",
@@ -11,30 +11,29 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "867098c83f47",
-      "judul": "Kajian | Ahad Pagi",
-      "tema": "| Alumnus Daar El-Hadits Yaman",
-      "kitab": "Ahaditsu Islahil",
+      "id": "4cff7c6abc59",
+      "judul": null,
+      "tema": null,
+      "kitab": "bit.ly/tajdiduliman",
       "ustadz": [
-        "Ustadzah Imroatul Azizah",
-        "| Inspirator Muslimah"
+        "Ustadz Afifi Abdul Wadud, B.A."
       ],
-      "tanggal": "2026-12-13",
+      "tanggal": "2026-12-14",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
-        "mulai": "08:30",
+        "mulai": "13:00",
         "selesai": null,
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-13T08:30:00+07:00",
+      "mulai_iso": "2026-12-14T13:00:00+07:00",
       "tempat": {
-        "nama": "Masjid Jamilurrahman",
-        "alamat": "| RT.04 Glondong, Wirokerten Banguntapan, Bantul, DIY, | Maps",
-        "peta": "https://maps.app.goo.gl/QKAsREzWrywKBjf68"
+        "nama": "Masjid Syaikh Jamilurrahman",
+        "alamat": "Banguntapan, Bantul",
+        "peta": null
       },
       "wilayah": {
         "kode": "34.02",
@@ -43,20 +42,20 @@
         "slug": "kabupaten-bantul",
         "zona_waktu": "WIB"
       },
-      "mode": "offline",
+      "mode": "hybrid",
       "streaming": null,
-      "peserta": null,
+      "peserta": "ikhwan",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17023",
-          "diteruskan_dari": "MUTIARA HIKMAH OFFICIAL",
-          "diposting": "2026-12-12T21:59:05+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17089",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T22:38:26+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
-      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     }
   ]
 }

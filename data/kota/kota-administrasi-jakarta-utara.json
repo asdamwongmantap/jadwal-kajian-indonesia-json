@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-13T09:06:14+00:00",
+  "dibuat": "2026-12-14T01:04:18+00:00",
   "wilayah": {
     "kode": "31.72",
     "kabkota": "Kota Administrasi Jakarta Utara",
@@ -11,29 +11,29 @@
   "jumlah": 2,
   "kajian": [
     {
-      "id": "bf079b62a2bd",
-      "judul": "Kajian Kitab)",
-      "tema": "SYARAH KITAB TAUHID (Kajian Kitab)",
-      "kitab": null,
+      "id": "28f4bdbd9b84",
+      "judul": "Kajian Rutin Ilmiyah",
+      "tema": null,
+      "kitab": "Mukhtasar Minhajul Qashidin",
       "ustadz": [
-        "Ustadz Luthfi Abdul Jabbar, Lc."
+        "Ustadz Dr Zaenal Abiddin Lc,.M.M."
       ],
-      "tanggal": "2026-12-13",
+      "tanggal": "2026-12-14",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
-        "mulai": "09:30",
+        "mulai": null,
         "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-13T09:30:00+07:00",
+      "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Nurussalam",
-        "alamat": "Sungai Bambu Kec. Tanjung Priok, Jakarta Utara",
-        "peta": "https://maps.app.goo.gl/aS8kNnro9gXVeSg18"
+        "nama": "Masjid AL-KHODAMUTTAQWA",
+        "alamat": "Jl. Padamarang No.10 Tg Priok, (Pelabuhan Tanjung Priok) JAKUT 14310, Follow Us Our Channel :, Facebook : Masjid Khodamuttaqwa",
+        "peta": null
       },
       "wilayah": {
         "kode": "31.72",
@@ -44,18 +44,18 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": null,
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17025",
-          "diteruskan_dari": "R",
-          "diposting": "2026-12-12T22:09:30+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17124",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-13T23:38:25+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-13T01:16:06+00:00",
-      "terakhir_dilihat": "2026-12-13T09:06:14+00:00"
+      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
+      "terakhir_dilihat": "2026-12-14T01:04:18+00:00"
     },
     {
       "id": "126273386c56",
