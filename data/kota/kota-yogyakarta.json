@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-14T09:30:43+00:00",
+  "dibuat": "2026-12-15T06:47:19+00:00",
   "wilayah": {
     "kode": "34.71",
     "kabkota": "Kota Yogyakarta",
@@ -8,56 +8,8 @@
     "slug": "kota-yogyakarta",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "97e9bfeea282",
-      "judul": "Kajian | Senin Pagi",
-      "tema": "| Alumnus Daar El-Hadits Yaman",
-      "kitab": null,
-      "ustadz": [
-        "Ustadzah Imroatul Azizah",
-        "| Inspirator Muslimah"
-      ],
-      "tanggal": "2026-12-14",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": "08:00",
-        "selesai": "09:45",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-14T08:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Benteng Binangun",
-        "alamat": "| Jl. Kadipaten Lor, Kadipaten, Kecamatan Kraton, Kota Yogyakarta, | Maps",
-        "peta": "https://maps.app.goo.gl/87Q3PSeH3vKvyoji8"
-      },
-      "wilayah": {
-        "kode": "34.71",
-        "kabkota": "Kota Yogyakarta",
-        "provinsi": "Daerah Istimewa Yogyakarta",
-        "slug": "kota-yogyakarta",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17062",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-13T21:14:29+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
-      "terakhir_dilihat": "2026-12-14T09:30:43+00:00"
-    },
     {
       "id": "f2fc3c85a110",
       "judul": "Kajian Kitab Al-Kabair – Dosa Besar Ke-16",
@@ -124,7 +76,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-12-14T09:30:43+00:00"
+      "terakhir_dilihat": "2026-12-15T06:47:19+00:00"
     }
   ]
 }

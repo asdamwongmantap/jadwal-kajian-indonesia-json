@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-14T09:30:43+00:00",
+  "dibuat": "2026-12-15T06:47:19+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,55 +8,8 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "85126531ac96",
-      "judul": "Kajian Tematik Ilmiah",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Muammar Attamimi, Lc."
-      ],
-      "tanggal": "2026-12-14",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": "13:30",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-14T13:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Imam Nawawi",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.75",
-        "kabkota": "Kota Administrasi Jakarta Timur",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-timur",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17098",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-13T22:44:14+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
-      "terakhir_dilihat": "2026-12-14T09:30:43+00:00"
-    },
     {
       "id": "cde0f69f5577",
       "judul": null,
@@ -102,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-14T01:04:18+00:00",
-      "terakhir_dilihat": "2026-12-14T09:30:43+00:00"
+      "terakhir_dilihat": "2026-12-15T06:47:19+00:00"
     },
     {
       "id": "bbb31634806b",
@@ -170,7 +123,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-12-14T09:30:43+00:00"
+      "terakhir_dilihat": "2026-12-15T06:47:19+00:00"
     }
   ]
 }

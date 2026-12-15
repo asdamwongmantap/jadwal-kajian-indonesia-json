@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-15T06:47:19+00:00",
+  "wilayah": {
+    "kode": "32.05",
+    "kabkota": "Kabupaten Garut",
+    "provinsi": "Jawa Barat",
+    "slug": "kabupaten-garut",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "38c3d8eddb13",
+      "judul": null,
+      "tema": "Memilih Pasangan yang Tepat",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Iwan Darmawan"
+      ],
+      "tanggal": "2026-12-15",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "11:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-15T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al-Barru (Stasiun Garut)",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.05",
+        "kabkota": "Kabupaten Garut",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-garut",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17128",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-14T20:53:58+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-15T06:47:19+00:00",
+      "terakhir_dilihat": "2026-12-15T06:47:19+00:00"
+    }
+  ]
+}

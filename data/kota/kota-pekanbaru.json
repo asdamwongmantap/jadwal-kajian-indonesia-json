@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-14T09:30:43+00:00",
+  "dibuat": "2026-12-15T06:47:19+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,55 +8,8 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 12,
+  "jumlah": 10,
   "kajian": [
-    {
-      "id": "dd7abbeded76",
-      "judul": "Kajian Rutin Ilmiah Khusus Muslimah",
-      "tema": "Fikih Asmaul Husna \"Al Khaliq Maha Pencipta",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ahmad Doni, Lc."
-      ],
-      "tanggal": "2026-12-14",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:30",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-14T09:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Jami' Abu Darda",
-        "alamat": "Jl. Merak Sakti, Panam - Pekanbaru",
-        "peta": "https://maps.app.goo.gl/SKeHp8s9rPiD1JMp8?g_st=ac"
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17096",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-13T22:43:04+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
-      "terakhir_dilihat": "2026-12-14T09:30:43+00:00"
-    },
     {
       "id": "3dba418c8dce",
       "judul": null,
@@ -507,51 +460,6 @@
       ],
       "pertama_dilihat": "2026-10-31T15:23:03+00:00",
       "terakhir_dilihat": "2026-11-25T19:23:33+00:00"
-    },
-    {
-      "id": "c943e9d84c27",
-      "judul": "Kajian Ilmiah Islam",
-      "tema": "Fiqih Muyassar",
-      "kitab": "Fiqih Muyassar",
-      "ustadz": [],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": "Setiap Hari Rabu",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Mesjid Baitul Alim",
-        "alamat": "Jl. Melati, Simpang Baru, Panam - Pekanbaru",
-        "peta": "https://maps.app.goo.gl/gQ7NyYjBGCRVmgLK8"
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13266",
-          "diteruskan_dari": null,
-          "diposting": "2026-10-28T08:37:41+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-28T16:08:21+00:00",
-      "terakhir_dilihat": "2026-10-30T00:58:38+00:00"
     },
     {
       "id": "e960957ad33b",

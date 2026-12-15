@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-15T06:47:19+00:00",
+  "wilayah": {
+    "kode": "33.14",
+    "kabkota": "Kabupaten Sragen",
+    "provinsi": "Jawa Tengah",
+    "slug": "kabupaten-sragen",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "fe9008d720a8",
+      "judul": "MAJELIS TA'LIM An-NISA' Kalijambe",
+      "tema": "Siroh Nabawiyah",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Rahmat Rahadi"
+      ],
+      "tanggal": "2026-12-15",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "10:15",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-15T09:00:00+07:00",
+      "tempat": {
+        "nama": "Gedung Serbaguna halaman Masjid Jami' Al Ikhlas",
+        "alamat": "Kalijambe, Sragen",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "33.14",
+        "kabkota": "Kabupaten Sragen",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-sragen",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17139",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-14T21:20:13+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-15T06:47:19+00:00",
+      "terakhir_dilihat": "2026-12-15T06:47:19+00:00"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-14T09:30:43+00:00",
+  "dibuat": "2026-12-15T06:47:19+00:00",
   "wilayah": {
     "kode": "32.78",
     "kabkota": "Kota Tasikmalaya",
@@ -8,55 +8,8 @@
     "slug": "kota-tasikmalaya",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "9b10bf373104",
-      "judul": null,
-      "tema": "Fiqih Muamalah : Menghadapi Fenomena In This Economy dalam Tinjauan Muamalah Islam",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Atep Firmansyah,M.M."
-      ],
-      "tanggal": "2026-12-14",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": "10:45",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-14T09:00:00+07:00",
-      "tempat": {
-        "nama": "Mesjid Agung Tasikmalaya",
-        "alamat": "Fiqih Muamalah : Menghadapi Fenomena In This Economy dalam Tinjauan Muamalah Islam, Ustadz Atep Firmansyah,M.M",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.78",
-        "kabkota": "Kota Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17122",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-13T23:34:45+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
-      "terakhir_dilihat": "2026-12-14T09:30:43+00:00"
-    },
     {
       "id": "0a63152ae5be",
       "judul": "Kajian Tafsir Qur-An",

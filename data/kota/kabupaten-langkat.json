@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-14T09:30:43+00:00",
+  "dibuat": "2026-12-15T06:47:19+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -11,16 +11,16 @@
   "jumlah": 2,
   "kajian": [
     {
-      "id": "8fa93a86ad20",
-      "judul": "Info Kajian Senin Ba'da Maghrib",
-      "tema": "Syarah Masa'il Jahiliyah",
+      "id": "ad2453cb35ee",
+      "judul": "Kajian Islam : Kajian Tematik",
+      "tema": null,
       "kitab": null,
       "ustadz": [
-        "Ustadz Dika Wahyudi, Lc."
+        "Ustadz Samir Alkatiry, B.A."
       ],
-      "tanggal": "2026-12-14",
-      "tanggal_perkiraan": true,
-      "hari": "Senin",
+      "tanggal": "2026-12-15",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -31,7 +31,7 @@
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid As-Sunnah VCM",
+        "nama": "Masjid Jami Al-Mubarak",
         "alamat": null,
         "peta": null
       },
@@ -49,13 +49,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17108",
+          "url": "https://t.me/jadwalkajiansunnah/17135",
           "diteruskan_dari": null,
-          "diposting": "2026-12-13T22:50:34+00:00"
+          "diposting": "2026-12-14T21:17:00+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-14T01:04:18+00:00",
-      "terakhir_dilihat": "2026-12-14T09:30:43+00:00"
+      "pertama_dilihat": "2026-12-15T06:47:19+00:00",
+      "terakhir_dilihat": "2026-12-15T06:47:19+00:00"
     },
     {
       "id": "4bb1993d9698",
