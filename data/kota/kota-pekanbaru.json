@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-15T06:47:19+00:00",
+  "dibuat": "2026-12-15T15:24:44+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,8 +8,55 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 10,
+  "jumlah": 11,
   "kajian": [
+    {
+      "id": "a35de2a92d9e",
+      "judul": "Kajian Ilmiah Islam",
+      "tema": null,
+      "kitab": "Kitab Al Wajiz",
+      "ustadz": [
+        "Ustadz Delisman Ibrahim Lc."
+      ],
+      "tanggal": "2026-12-15",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Mushola Al Ijabah Jln. Kawan Sari Tangkerang Selatan",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/sdd2KAGc8ZfiBZxH7"
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17154",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T11:03:16+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-15T15:24:44+00:00",
+      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
+    },
     {
       "id": "3dba418c8dce",
       "judul": null,

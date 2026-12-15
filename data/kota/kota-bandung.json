@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-15T06:47:19+00:00",
+  "dibuat": "2026-12-15T15:24:44+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,8 +8,55 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "db3dd59e9e4a",
+      "judul": "Kajian Rutin Aqidah",
+      "tema": "Kajian Rutin Aqidah",
+      "kitab": "Kitab Al-Wajibat Al-Mutahattimatu Al-Ma'rifatu 'ala Kulli Muslimin wa Muslimatin - Pembagian Kufur dan Macam-Macamnya",
+      "ustadz": [
+        "Ustadz Galih Suarsa, B.A."
+      ],
+      "tanggal": "2026-12-15",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": "18:15",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-15T18:15:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al-Amanah",
+        "alamat": "Jl. Ruhana No. 6-8, RW 02, Paledang, Kecamatan Lengkong, Kota Bandung",
+        "peta": "https://maps.app.goo.gl/ZZbMTMtvmPGmaPnh9"
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17168",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T11:18:48+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-15T15:24:44+00:00",
+      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
+    },
     {
       "id": "2a1dc7c25614",
       "judul": null,
