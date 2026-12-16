@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-16T09:29:56+00:00",
+  "dibuat": "2026-12-16T19:30:25+00:00",
   "wilayah": {
     "kode": "14.01",
     "kabkota": "Kabupaten Kampar",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-kampar",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "888817f43a7a",
-      "judul": "Kajian Rabu Malam Pekan 3",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Dr. Hidayatullah Ismail, Lc., MA."
-      ],
-      "tanggal": "2026-12-16",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Madinah",
-        "alamat": "Bangkinang Kabupaten Kampar",
-        "peta": "https://maps.app.goo.gl/mPqTXxztrX6cYPqN6"
-      },
-      "wilayah": {
-        "kode": "14.01",
-        "kabkota": "Kabupaten Kampar",
-        "provinsi": "Riau",
-        "slug": "kabupaten-kampar",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17207",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-15T22:44:02+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-16T04:23:44+00:00",
-      "terakhir_dilihat": "2026-12-16T09:29:56+00:00"
-    },
     {
       "id": "53bea50179eb",
       "judul": null,

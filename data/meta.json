@@ -1,8 +1,8 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-16T09:29:56+00:00",
-  "jumlah_kajian": 85,
-  "jumlah_kota": 36,
+  "dibuat": "2026-12-16T19:30:25+00:00",
+  "jumlah_kajian": 61,
+  "jumlah_kota": 28,
   "sumber": [
     {
       "id": "jadwalkajiansunnah",
@@ -18,9 +18,9 @@
       "nama": "Masjid At-Taqwa Jatibening Satu",
       "tipe": "website",
       "url": "https://attaqwajatibening.com/berita",
-      "status": "ok",
-      "pengumuman": 9,
-      "jadwal": 9
+      "status": "gagal: HTTPError",
+      "pengumuman": 0,
+      "jadwal": 0
     },
     {
       "id": "darussalam-cibubur",
@@ -37,8 +37,8 @@
       "tipe": "website",
       "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
       "status": "ok",
-      "pengumuman": 4,
-      "jadwal": 4
+      "pengumuman": 0,
+      "jadwal": 0
     }
   ],
   "catatan": "Data diambil otomatis dari pengumuman publik. Selalu cek sumber asli sebelum berangkat."
