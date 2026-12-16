@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-15T15:24:44+00:00",
+  "dibuat": "2026-12-16T04:23:44+00:00",
   "wilayah": {
     "kode": "32.04",
     "kabkota": "Kabupaten Bandung",
@@ -11,16 +11,16 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "bd61d5fdb14f",
-      "judul": "Kajian Tafsir Juz Amma)",
-      "tema": "Berlindung dari Semua Kejahatan Bag.2",
+      "id": "e7168a6842f3",
+      "judul": "Kajian Ilmu Al-Qur'an",
+      "tema": null,
       "kitab": null,
       "ustadz": [
-        "Ustadz Farid Ramdhan, Lc."
+        "Ustadz Rendi Rustandi"
       ],
-      "tanggal": "2026-12-15",
+      "tanggal": "2026-12-16",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -31,9 +31,9 @@
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Al Badr",
-        "alamat": "Warung Kopi Pabinihan, Dangdeur, Kiangroke, Kec. Banjaran, Kabupaten Bandung, Jawa Barat 40377",
-        "peta": "https://maps.app.goo.gl/Emf72so7amgCJp5YA"
+        "nama": "Masjid Al Birr",
+        "alamat": "Komp. Pradha Ciganitri, Bojongsoang, Kab. Bandung",
+        "peta": null
       },
       "wilayah": {
         "kode": "32.04",
@@ -42,20 +42,20 @@
         "slug": "kabupaten-bandung",
         "zona_waktu": "WIB"
       },
-      "mode": "offline",
+      "mode": "hybrid",
       "streaming": null,
-      "peserta": null,
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17150",
+          "url": "https://t.me/jadwalkajiansunnah/17192",
           "diteruskan_dari": null,
-          "diposting": "2026-12-15T10:59:37+00:00"
+          "diposting": "2026-12-15T22:32:50+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-15T15:24:44+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
+      "pertama_dilihat": "2026-12-16T04:23:44+00:00",
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
     }
   ]
 }

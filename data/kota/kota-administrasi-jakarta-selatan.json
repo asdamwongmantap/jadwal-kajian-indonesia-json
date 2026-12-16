@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-15T15:24:44+00:00",
+  "dibuat": "2026-12-16T04:23:44+00:00",
   "wilayah": {
     "kode": "31.74",
     "kabkota": "Kota Administrasi Jakarta Selatan",
@@ -11,29 +11,29 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "4b8b93127342",
-      "judul": null,
-      "tema": null,
-      "kitab": null,
+      "id": "be3666358767",
+      "judul": "Kajian Ba'da Dzuhur",
+      "tema": "Peringatan Allah Kepada HambaNya",
+      "kitab": "Fawaidul Fawaid",
       "ustadz": [
-        "Ustadz Muhammad Nuzul Dzikri"
+        "Ustadz Luthfi Abdul Jabbar , Lc."
       ],
-      "tanggal": null,
+      "tanggal": "2026-12-16",
       "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": "setiap hari Sabtu, Pukul 07.00 WIB",
+      "hari": "Rabu",
+      "rutin": null,
       "waktu": {
-        "mulai": "07:00",
+        "mulai": "13:00",
         "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": null,
+      "mulai_iso": "2026-12-16T13:00:00+07:00",
       "tempat": {
-        "nama": "Masjid Nurul Iman",
-        "alamat": "lt.7 Blok-M Square, Kebayoran Baru, Jakarta Selatan",
-        "peta": "https://goo.gl/maps/p26d1YXFeeT2"
+        "nama": "Masjid Nur Salma",
+        "alamat": "Centennial Tower lantai 22, Jl. Gatot Subroto Kav 24-25 Jaksel",
+        "peta": "https://maps.app.goo.gl/VhN76MxGZjyRKowH6"
       },
       "wilayah": {
         "kode": "31.74",
@@ -49,20 +49,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/12915",
-          "diteruskan_dari": "Muhammad Nuzul Dzikri",
-          "diposting": "2026-10-23T23:09:17+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13580",
-          "diteruskan_dari": "Muhammad Nuzul Dzikri",
-          "diposting": "2026-10-30T15:32:57+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17225",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T22:52:18+00:00"
         }
       ],
-      "pertama_dilihat": "2026-10-23T23:51:41+00:00",
-      "terakhir_dilihat": "2026-10-31T15:23:03+00:00"
+      "pertama_dilihat": "2026-12-16T04:23:44+00:00",
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
     }
   ]
 }

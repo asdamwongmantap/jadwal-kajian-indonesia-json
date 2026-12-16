@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-15T15:24:44+00:00",
+  "dibuat": "2026-12-16T04:23:44+00:00",
   "wilayah": {
     "kode": "32.76",
     "kabkota": "Kota Depok",
@@ -8,75 +8,28 @@
     "slug": "kota-depok",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
     {
-      "id": "7ad84c645c35",
-      "judul": "Kajian Kitab Spesial",
-      "tema": null,
-      "kitab": "Spesial",
-      "ustadz": [
-        "Ustadz Sofyan Chalid bin Idham Ruray, Lc."
-      ],
-      "tanggal": "2026-12-15",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Ar Riyadh Depok",
-        "alamat": "Jl. Kolintang 2, Mekarjaya, Sukmajaya, Depok 2 Tengah 16411",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.76",
-        "kabkota": "Kota Depok",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-depok",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": "https://youtube.com/@MasjidAr-RiyadhDepok",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17152",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-15T11:00:49+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-15T15:24:44+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
-    },
-    {
-      "id": "b4989515720e",
+      "id": "e9c60b4938e8",
       "judul": null,
-      "tema": "Syarah: Kitab Bahjatun Nazhirin",
-      "kitab": "Riyadhus Shalihin",
+      "tema": "Mengenal Harta Haram (14) & Tanya Jawab Muamalah",
+      "kitab": "Harta Haram Muamalat Kontemporer",
       "ustadz": [
-        "Ustadz Sulam Mustareja"
+        "Ustadz Dr. Erwandi Tarmizi, Lc., MA."
       ],
-      "tanggal": "2026-12-15",
+      "tanggal": "2026-12-16",
       "tanggal_perkiraan": false,
-      "hari": "Selasa",
+      "hari": "Rabu",
       "rutin": null,
       "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
+        "mulai": "08:30",
+        "selesai": "11:00",
+        "acuan_shalat": null,
+        "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": null,
+      "mulai_iso": "2026-12-16T08:30:00+07:00",
       "tempat": {
         "nama": "Masjid Imam Asy Syafi'i (mias)",
         "alamat": "Jl. Raden Saleh, Gg. Persahabatan No.69, Sukmajaya, Depok, GMaps: s.id/miasdepok",
@@ -96,13 +49,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17166",
+          "url": "https://t.me/jadwalkajiansunnah/17240",
           "diteruskan_dari": null,
-          "diposting": "2026-12-15T11:09:53+00:00"
+          "diposting": "2026-12-15T23:00:07+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-15T15:24:44+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
+      "pertama_dilihat": "2026-12-16T04:23:44+00:00",
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
     }
   ]
 }

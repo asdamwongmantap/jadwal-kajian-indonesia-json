@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-15T15:24:44+00:00",
+  "dibuat": "2026-12-16T04:23:44+00:00",
   "wilayah": {
     "kode": "31.71",
     "kabkota": "Kota Administrasi Jakarta Pusat",
@@ -8,149 +8,8 @@
     "slug": "kota-administrasi-jakarta-pusat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "2b2f522ab4fa",
-      "judul": "Kajian Dialog Zuhur",
-      "tema": "Al-Fiqh 'Alal-Madzahibil Arba'ah",
-      "kitab": null,
-      "ustadz": [
-        "Dr. H.M. Yusuf Sidiq, MA."
-      ],
-      "tanggal": "2026-12-15",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Dzuhur",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-15T06:47:19.617468+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-15T06:47:19+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
-    },
-    {
-      "id": "49a60be18f7c",
-      "judul": "Kajian Renungan Fajar",
-      "tema": "Ilmu Dan Amal",
-      "kitab": null,
-      "ustadz": [
-        "Dr. Aceng Abdul Azis, M.A."
-      ],
-      "tanggal": "2026-12-15",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-15T06:47:19.617468+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-15T06:47:19+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
-    },
-    {
-      "id": "a1e0397bca80",
-      "judul": "Kajian Khawamisy",
-      "tema": "Al Ahadits Al Qudsiyah (HADITS)",
-      "kitab": null,
-      "ustadz": [
-        "Dr. H. M. Ulinnuha, Lc., MA."
-      ],
-      "tanggal": "2026-12-15",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Ashar",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-15T06:47:19.617468+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-15T06:47:19+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
-    },
     {
       "id": "9aca16acafb9",
       "judul": "Kajian Qobla Jumat",

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-15T15:24:44+00:00",
+  "dibuat": "2026-12-16T04:23:44+00:00",
   "wilayah": {
     "kode": "33.72",
     "kabkota": "Kota Surakarta",
@@ -8,8 +8,56 @@
     "slug": "kota-surakarta",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 4,
   "kajian": [
+    {
+      "id": "393f6b38a7ff",
+      "judul": "Kajian Umum : \"TAJWID",
+      "tema": "Syarah Qashidah Khaqaniy",
+      "kitab": "Syarah Qashidah Khaqaniy",
+      "ustadz": [
+        "Ustadzah Lina",
+        "Ummu Qoylah"
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": "Setiap Hari Rabu",
+      "waktu": {
+        "mulai": "08:00",
+        "selesai": "09:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid As Siraaj (lantai 2)",
+        "alamat": "Jl. Pringgading II, RT.01/RW.IX, Setabelan, Banjarsari, Surakarta",
+        "peta": "https://share.google/WfDJrqEhgFVmbqVFX"
+      },
+      "wilayah": {
+        "kode": "33.72",
+        "kabkota": "Kota Surakarta",
+        "provinsi": "Jawa Tengah",
+        "slug": "kota-surakarta",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17244",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T23:01:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-16T04:23:44+00:00",
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
+    },
     {
       "id": "3b932627163d",
       "judul": "Kajian Islam",

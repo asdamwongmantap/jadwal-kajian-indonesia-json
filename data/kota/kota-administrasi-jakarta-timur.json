@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-15T15:24:44+00:00",
+  "dibuat": "2026-12-16T04:23:44+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,8 +8,102 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 5,
   "kajian": [
+    {
+      "id": "831ee286ff02",
+      "judul": null,
+      "tema": "Anjuran Shalat Dua Rakaat di Rumah Setelah Shalat Eid",
+      "kitab": "Bulughul Maram",
+      "ustadz": [
+        "Ustadz Dr. Zaenal Abidin, Lc., M.M."
+      ],
+      "tanggal": "2026-12-16",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "16:00",
+        "selesai": "17:30",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-16T16:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Islamic Center Imam Ibnu Hajar",
+        "alamat": "Cipayung, Jakarta Timur",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.75",
+        "kabkota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-timur",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17251",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T23:07:08+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-16T04:23:44+00:00",
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
+    },
+    {
+      "id": "eb728877a998",
+      "judul": "Info Kajian Rutin Masjid Soleh Hawa",
+      "tema": null,
+      "kitab": "Bulughul Maram",
+      "ustadz": [
+        "Ustadz Nizar Saad Jabal, Lc., M.Pd."
+      ],
+      "tanggal": "2026-12-16",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Soleh Hawa",
+        "alamat": "Jl. Raya Ceger No.3, RT.005/001 Ceger, Cipayung, Jakarta Timur",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.75",
+        "kabkota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-timur",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17188",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T22:30:25+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-16T04:23:44+00:00",
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
+    },
     {
       "id": "54b520c058d4",
       "judul": "Info Kajian Rutin Masjid Soleh Hawa",
@@ -55,7 +149,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-15T15:24:44+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
     },
     {
       "id": "cde0f69f5577",
@@ -102,7 +196,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-14T01:04:18+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
     },
     {
       "id": "bbb31634806b",
@@ -170,7 +264,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-12-15T15:24:44+00:00"
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
     }
   ]
 }

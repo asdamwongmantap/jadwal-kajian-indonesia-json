@@ -1,0 +1,49 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-16T04:23:44+00:00",
+  "wilayah": null,
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "6adbda19c3e4",
+      "judul": "Kajian Rutin Untuk Perempuan",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadzah Ummu Ihsan Choiriyah"
+      ],
+      "tanggal": "2026-12-16",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "11:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-16T09:00:00+07:00",
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": "https://bit.ly/masjidashshaff-googlemaps"
+      },
+      "wilayah": null,
+      "mode": "online",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17198",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T22:37:49+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-16T04:23:44+00:00",
+      "terakhir_dilihat": "2026-12-16T04:23:44+00:00"
+    }
+  ]
+}
