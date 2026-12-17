@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-16T19:30:25+00:00",
+  "dibuat": "2026-12-17T01:47:14+00:00",
   "jumlah_kajian": 61,
   "jumlah_kota": 28,
   "sumber": [
@@ -18,16 +18,16 @@
       "nama": "Masjid At-Taqwa Jatibening Satu",
       "tipe": "website",
       "url": "https://attaqwajatibening.com/berita",
-      "status": "gagal: HTTPError",
-      "pengumuman": 0,
-      "jadwal": 0
+      "status": "ok",
+      "pengumuman": 9,
+      "jadwal": 9
     },
     {
       "id": "darussalam-cibubur",
       "nama": "Masjid Darussalam Cibubur",
       "tipe": "website",
       "url": "https://darussalam.id/live/",
-      "status": "ok",
+      "status": "gagal: ConnectTimeout",
       "pengumuman": 0,
       "jadwal": 0
     },
