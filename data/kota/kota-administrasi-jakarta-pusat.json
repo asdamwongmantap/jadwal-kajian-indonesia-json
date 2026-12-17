@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-17T01:47:14+00:00",
+  "dibuat": "2026-12-17T15:52:14+00:00",
   "wilayah": {
     "kode": "31.71",
     "kabkota": "Kota Administrasi Jakarta Pusat",
@@ -8,7 +8,7 @@
     "slug": "kota-administrasi-jakarta-pusat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
     {
       "id": "9aca16acafb9",
@@ -54,6 +54,53 @@
       ],
       "pertama_dilihat": "2026-12-12T02:34:18+00:00",
       "terakhir_dilihat": "2026-12-16T09:29:56+00:00"
+    },
+    {
+      "id": "bc1174e3b783",
+      "judul": null,
+      "tema": "Kitab Adabul Mufrad",
+      "kitab": "Umdatul Mar'ah",
+      "ustadz": [
+        "Ustadz Abu Muhammadain Mulyadi, Lc."
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": "》Waktu : 09.30 WIB – selesai (setiap selasa ke 3) (khusus akhwat)",
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al-Furqon",
+        "alamat": "Vila Nusa Indah 2 Blok Z",
+        "peta": "https://maps.app.goo.gl/V5Hqi7Kd4sbHYFfEA"
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17161",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T11:07:29+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-17T15:52:14+00:00",
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
     }
   ]
 }

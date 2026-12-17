@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-17T01:47:14+00:00",
+  "dibuat": "2026-12-17T15:52:14+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,8 +8,149 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 4,
   "kajian": [
+    {
+      "id": "ad82741c5591",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Muhammad Nur Yasin, Lc."
+      ],
+      "tanggal": "2026-12-17",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:45",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-17T08:45:00+07:00",
+      "tempat": {
+        "nama": "Masjid Darul Aisyah - GKB",
+        "alamat": "Youtube",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17274",
+          "diteruskan_dari": "Gresik Mengaji",
+          "diposting": "2026-12-17T02:13:16+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-17T15:52:14+00:00",
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
+    },
+    {
+      "id": "5963fd442bc8",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ichlasul Ayala"
+      ],
+      "tanggal": "2026-12-17",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Abdurrahman Jihad - Borneo",
+        "alamat": "Lokasi",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "ikhwan",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17311",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-17T10:32:12+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-17T15:52:14+00:00",
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
+    },
+    {
+      "id": "c9bd2e245d54",
+      "judul": "Majelis Ilmu",
+      "tema": "Kitab Fawaidul Fawaid",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Nizar Saad Jabal"
+      ],
+      "tanggal": "2026-12-17",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Sd Nabawi School",
+        "alamat": "Jl.Pegambiran No. 24 Rawamangun, JakartaTimur, , 021 4897112",
+        "peta": "https://goo.gl/maps/i8DmWYPVi482"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": "https://m.youtube.com/channel/UCaMqIbr6jKGsRqu8Qt7f-jA",
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17265",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-17T02:11:10+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-17T15:52:14+00:00",
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
+    },
     {
       "id": "4bb1993d9698",
       "judul": "Pengajian Kitab Rutin",

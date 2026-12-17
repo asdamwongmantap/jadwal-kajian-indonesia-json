@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-17T01:47:14+00:00",
+  "dibuat": "2026-12-17T15:52:14+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,8 +8,55 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 4,
   "kajian": [
+    {
+      "id": "ab6daf562937",
+      "judul": "Kajian Muslimah",
+      "tema": "TAFSIR TAUHID & SYAHADAT LAILAHA ILLALLAH (Syarah Kitab Tauhid #8)",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Luthfi Abdul Jabbar, Lc."
+      ],
+      "tanggal": "2026-12-17",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-17T09:30:00+07:00",
+      "tempat": {
+        "nama": "Rumah Kajian",
+        "alamat": "Jl. Kelapa Kopyor 7 B1 No.9 Duren Sawait Jakarta Timur",
+        "peta": "https://maps.app.goo.gl/7iBbTV62KHLTeFWh9"
+      },
+      "wilayah": {
+        "kode": "31.75",
+        "kabkota": "Kota Administrasi Jakarta Timur",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-timur",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17302",
+          "diteruskan_dari": "R",
+          "diposting": "2026-12-17T02:28:03+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-17T15:52:14+00:00",
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
+    },
     {
       "id": "54b520c058d4",
       "judul": "Info Kajian Rutin Masjid Soleh Hawa",
@@ -55,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-15T15:24:44+00:00",
-      "terakhir_dilihat": "2026-12-17T01:47:14+00:00"
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
     },
     {
       "id": "cde0f69f5577",
@@ -102,7 +149,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-14T01:04:18+00:00",
-      "terakhir_dilihat": "2026-12-17T01:47:14+00:00"
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
     },
     {
       "id": "bbb31634806b",
@@ -170,7 +217,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-12-17T01:47:14+00:00"
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
     }
   ]
 }

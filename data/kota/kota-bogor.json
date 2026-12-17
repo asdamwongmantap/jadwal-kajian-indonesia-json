@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-17T01:47:14+00:00",
+  "dibuat": "2026-12-17T15:52:14+00:00",
   "wilayah": {
     "kode": "32.71",
     "kabkota": "Kota Bogor",
@@ -8,7 +8,7 @@
     "slug": "kota-bogor",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
     {
       "id": "f6db6701bd71",
@@ -56,6 +56,53 @@
       ],
       "pertama_dilihat": "2026-12-06T17:58:13+00:00",
       "terakhir_dilihat": "2026-12-06T17:58:13+00:00"
+    },
+    {
+      "id": "d8662c510d11",
+      "judul": null,
+      "tema": "Kitab Amalan Sunnah Sehari- hari Rasulullāh Shalallāhu 'Alayhi wasallam (pertemuan ke 6)",
+      "kitab": "Qowaidul Arba",
+      "ustadz": [
+        "Ustadz Muhammad Askar, Lc."
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": "》Waktu : 09.00 WIB – selesai (setiap selasa ganjil)",
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Jami Alhikmah Cikaret",
+        "alamat": "Komplek BBIA – Perum Cikaret HijauCikaret, Bogor Selatan",
+        "peta": "https://maps.app.goo.gl/1iaKn3JPvYmPCcwaA"
+      },
+      "wilayah": {
+        "kode": "32.71",
+        "kabkota": "Kota Bogor",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bogor",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17162",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-15T11:07:29+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-17T15:52:14+00:00",
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
     },
     {
       "id": "75655705d6c5",

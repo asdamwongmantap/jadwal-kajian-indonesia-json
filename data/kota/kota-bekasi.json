@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-17T01:47:14+00:00",
+  "dibuat": "2026-12-17T15:52:14+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,8 +8,102 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 5,
   "kajian": [
+    {
+      "id": "df20334f25c2",
+      "judul": "Kajian Muslimah",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abu Haidar As-Sundawy"
+      ],
+      "tanggal": "2026-12-17",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": "11:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-17T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al-Aqsho",
+        "alamat": "Prima Lingkar Asri Jatibening",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17285",
+          "diteruskan_dari": "Radio Tarbiyah Sunnah 1476 AM",
+          "diposting": "2026-12-17T02:19:05+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-17T15:52:14+00:00",
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
+    },
+    {
+      "id": "d5346e939bf3",
+      "judul": "Kajian Rutin Ahad Pagi Pekan Ketiga, 20 Desember 2026 • 11 Rajab 1448 H",
+      "tema": null,
+      "kitab": "Ensiklopedi Shalat",
+      "ustadz": [
+        "Ustadz Varian Ghani, Lc."
+      ],
+      "tanggal": "2026-12-20",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid At-Taqwa Jatibening Satu",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/LUMHnw8ytctLRcHeA?g_st=ic"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "attaqwa-jatibening",
+          "nama": "Masjid At-Taqwa Jatibening Satu",
+          "url": "https://attaqwajatibening.com/berita/kajian-rutin-ahad-pagi-pekan-ketiga-20-desember-2026-11-rajab-1448-h",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-17T15:52:14.776427+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-17T15:52:14+00:00",
+      "terakhir_dilihat": "2026-12-17T15:52:14+00:00"
+    },
     {
       "id": "fb3a795e9f7b",
       "judul": null,
