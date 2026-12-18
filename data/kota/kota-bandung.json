@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T00:33:43+00:00",
+  "dibuat": "2026-12-18T15:49:58+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,8 +8,102 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "00a77807b361",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Hary Badar Bin Marwan"
+      ],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "11:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-18T11:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al-Aziz Bandung",
+        "alamat": "Jl. Soekarno Hatta No. 662, Bandung, Jawa Barat., Mari datang lebih awal, memperbanyak shalawat, serta menyimak khutbah dengan penuh perhatian., Semoga Allah menerima ibadah kita, mengampuni dosa-dosa kita, dan menjadikan hari Jumat ini penuh dengan…",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17330",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-18T02:07:09+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
+      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+    },
+    {
+      "id": "b89408ae0032",
+      "judul": "Kajian Islam Ilmiah | Masjid Al-Aziz Bandung",
+      "tema": "Tafsir Surah Al-Lail Ayat 16",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abu Ibrohim Muhammad Mundzir"
+      ],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "18:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-18T18:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al-Aziz Bandung",
+        "alamat": "Jl. Soekarno Hatta No. 662, Bandung, Jawa Barat., Live Streaming:, YouTube Masjid Al-Aziz Bandung",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17332",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-18T02:08:08+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
+      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+    },
     {
       "id": "2a1dc7c25614",
       "judul": null,

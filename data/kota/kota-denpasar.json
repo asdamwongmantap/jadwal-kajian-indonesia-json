@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-18T15:49:58+00:00",
+  "wilayah": {
+    "kode": "51.71",
+    "kabkota": "Kota Denpasar",
+    "provinsi": "Bali",
+    "slug": "kota-denpasar",
+    "zona_waktu": "WITA"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "e95a7ff2c4a8",
+      "judul": null,
+      "tema": "Tersesat Di Usia Senja",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Doni Arfansyah, BA"
+      ],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "16:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WITA",
+      "mulai_iso": "2026-12-18T16:00:00+08:00",
+      "tempat": {
+        "nama": "Musholla Noor Muhammad",
+        "alamat": "Jl. Teuku Umar Barat (Belakang Toko kain SAS / Omaila Cafe), Denpasar Bali",
+        "peta": "https://maps.app.goo.gl/Ke1xDrF9VdkNEqh87?g_st=ac"
+      },
+      "wilayah": {
+        "kode": "51.71",
+        "kabkota": "Kota Denpasar",
+        "provinsi": "Bali",
+        "slug": "kota-denpasar",
+        "zona_waktu": "WITA"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17393",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-18T03:20:53+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
+      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T00:33:43+00:00",
+  "dibuat": "2026-12-18T15:49:58+00:00",
   "wilayah": {
     "kode": "32.79",
     "kabkota": "Kota Banjar",
@@ -8,8 +8,56 @@
     "slug": "kota-banjar",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "9d988d618acd",
+      "judul": "Kajian Petang Nanti",
+      "tema": "Amal ke 3 & 4 : Orang Yang Menggali Sumur dan Menanam Pohon Kurma",
+      "kitab": "Asyrun yajri tsawaabuha ba'dal mamat (10 Amalan yang Pahalanya Terus Mengalir Setelah Meninggal)",
+      "ustadz": [
+        "Ustadz Fata Mujahid, Lc.",
+        "Alumni Universitas Islam Madinah"
+      ],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqomah (Sekolah Istiqomah Tarbiyah Sunnah)",
+        "alamat": "Desa Balokang, Kecamatan Banjar, Kota Banjar - Jawa Barat",
+        "peta": "https://maps.app.goo.gl/JZneCYvpvxKLvirc8"
+      },
+      "wilayah": {
+        "kode": "32.79",
+        "kabkota": "Kota Banjar",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-banjar",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17359",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-18T02:27:28+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
+      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+    },
     {
       "id": "ea9a101d49af",
       "judul": "Kajian Islam Ilmiah Petang Nanti",

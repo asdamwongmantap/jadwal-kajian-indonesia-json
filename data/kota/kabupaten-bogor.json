@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T00:33:43+00:00",
+  "dibuat": "2026-12-18T15:49:58+00:00",
   "wilayah": {
     "kode": "32.01",
     "kabkota": "Kabupaten Bogor",
@@ -8,8 +8,55 @@
     "slug": "kabupaten-bogor",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "ab7b4e77ea22",
+      "judul": null,
+      "tema": "Memahami Siklus Kehidupan Manusia: Ibrah dari Kisah Nabi Yusuf 'alaihissalam",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Baharuddin Yusuf,Lc."
+      ],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Asy Syarifah Cibinong",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/gvdKqovmowXf9bix8"
+      },
+      "wilayah": {
+        "kode": "32.01",
+        "kabkota": "Kabupaten Bogor",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bogor",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17417",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-18T04:27:27+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
+      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+    },
     {
       "id": "d8975b197eb0",
       "judul": null,

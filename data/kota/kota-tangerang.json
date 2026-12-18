@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T00:33:43+00:00",
+  "dibuat": "2026-12-18T15:49:58+00:00",
   "wilayah": {
     "kode": "36.71",
     "kabkota": "Kota Tangerang",
@@ -8,8 +8,100 @@
     "slug": "kota-tangerang",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 5,
   "kajian": [
+    {
+      "id": "1002e85449f2",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": true,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Izzul Alawi",
+        "alamat": "Jl. Raden Patah (Belakang Koramil Ciledug), Gg. H. Burhanuddin, Kel. Sudimara Selatan, Kec. Ciledug, Kota Tangerang",
+        "peta": "https://maps.app.goo.gl/H3WHarG5DAPGxctp7"
+      },
+      "wilayah": {
+        "kode": "36.71",
+        "kabkota": "Kota Tangerang",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17404",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-18T03:43:26+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
+      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+    },
+    {
+      "id": "fc8ccfd58c4c",
+      "judul": null,
+      "tema": "Kajian Kitab At-Tadzkirah: Perjalanan Setelah Kematian",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Jajang Ibnu Hajar"
+      ],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Raya Rahmatan Lil'alamin",
+        "alamat": "Jl. Taman Golf Raya, RT.001/RW.08, Modernland, Buaran Indah, Kec. Tangerang, Kota Tangerang",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.71",
+        "kabkota": "Kota Tangerang",
+        "provinsi": "Banten",
+        "slug": "kota-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17406",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-18T03:44:30+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
+      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+    },
     {
       "id": "5c76336f8fdd",
       "judul": null,

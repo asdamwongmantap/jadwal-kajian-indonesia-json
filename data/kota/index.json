@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T00:33:43+00:00",
+  "dibuat": "2026-12-18T15:49:58+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -19,11 +19,27 @@
       "file": "kota/kabupaten-banyumas.json"
     },
     {
+      "slug": "kabupaten-banyuwangi",
+      "kabkota": "Kabupaten Banyuwangi",
+      "provinsi": "Jawa Timur",
+      "kode": "35.10",
+      "jumlah": 1,
+      "file": "kota/kabupaten-banyuwangi.json"
+    },
+    {
+      "slug": "kabupaten-batang",
+      "kabkota": "Kabupaten Batang",
+      "provinsi": "Jawa Tengah",
+      "kode": "33.25",
+      "jumlah": 1,
+      "file": "kota/kabupaten-batang.json"
+    },
+    {
       "slug": "kabupaten-bekasi",
       "kabkota": "Kabupaten Bekasi",
       "provinsi": "Jawa Barat",
       "kode": "32.16",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kabupaten-bekasi.json"
     },
     {
@@ -31,7 +47,7 @@
       "kabkota": "Kabupaten Bogor",
       "provinsi": "Jawa Barat",
       "kode": "32.01",
-      "jumlah": 2,
+      "jumlah": 3,
       "file": "kota/kabupaten-bogor.json"
     },
     {
@@ -39,7 +55,7 @@
       "kabkota": "Kabupaten Boyolali",
       "provinsi": "Jawa Tengah",
       "kode": "33.09",
-      "jumlah": 1,
+      "jumlah": 3,
       "file": "kota/kabupaten-boyolali.json"
     },
     {
@@ -83,12 +99,36 @@
       "file": "kota/kabupaten-langkat.json"
     },
     {
+      "slug": "kabupaten-pelalawan",
+      "kabkota": "Kabupaten Pelalawan",
+      "provinsi": "Riau",
+      "kode": "14.05",
+      "jumlah": 1,
+      "file": "kota/kabupaten-pelalawan.json"
+    },
+    {
       "slug": "kabupaten-pidie",
       "kabkota": "Kabupaten Pidie",
       "provinsi": "Aceh",
       "kode": "11.07",
-      "jumlah": 3,
+      "jumlah": 5,
       "file": "kota/kabupaten-pidie.json"
+    },
+    {
+      "slug": "kabupaten-sleman",
+      "kabkota": "Kabupaten Sleman",
+      "provinsi": "Daerah Istimewa Yogyakarta",
+      "kode": "34.04",
+      "jumlah": 2,
+      "file": "kota/kabupaten-sleman.json"
+    },
+    {
+      "slug": "kabupaten-tangerang",
+      "kabkota": "Kabupaten Tangerang",
+      "provinsi": "Banten",
+      "kode": "36.03",
+      "jumlah": 1,
+      "file": "kota/kabupaten-tangerang.json"
     },
     {
       "slug": "kota-administrasi-jakarta-pusat",
@@ -103,7 +143,7 @@
       "kabkota": "Kota Administrasi Jakarta Timur",
       "provinsi": "Daerah Khusus Ibukota Jakarta",
       "kode": "31.75",
-      "jumlah": 2,
+      "jumlah": 4,
       "file": "kota/kota-administrasi-jakarta-timur.json"
     },
     {
@@ -119,7 +159,7 @@
       "kabkota": "Kota Bandar Lampung",
       "provinsi": "Lampung",
       "kode": "18.71",
-      "jumlah": 7,
+      "jumlah": 8,
       "file": "kota/kota-bandar-lampung.json"
     },
     {
@@ -127,7 +167,7 @@
       "kabkota": "Kota Bandung",
       "provinsi": "Jawa Barat",
       "kode": "32.73",
-      "jumlah": 1,
+      "jumlah": 3,
       "file": "kota/kota-bandung.json"
     },
     {
@@ -135,7 +175,7 @@
       "kabkota": "Kota Banjar",
       "provinsi": "Jawa Barat",
       "kode": "32.79",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kota-banjar.json"
     },
     {
@@ -143,7 +183,7 @@
       "kabkota": "Kota Bekasi",
       "provinsi": "Jawa Barat",
       "kode": "32.75",
-      "jumlah": 4,
+      "jumlah": 12,
       "file": "kota/kota-bekasi.json"
     },
     {
@@ -151,8 +191,24 @@
       "kabkota": "Kota Bogor",
       "provinsi": "Jawa Barat",
       "kode": "32.71",
-      "jumlah": 3,
+      "jumlah": 4,
       "file": "kota/kota-bogor.json"
+    },
+    {
+      "slug": "kota-denpasar",
+      "kabkota": "Kota Denpasar",
+      "provinsi": "Bali",
+      "kode": "51.71",
+      "jumlah": 1,
+      "file": "kota/kota-denpasar.json"
+    },
+    {
+      "slug": "kota-depok",
+      "kabkota": "Kota Depok",
+      "provinsi": "Jawa Barat",
+      "kode": "32.76",
+      "jumlah": 3,
+      "file": "kota/kota-depok.json"
     },
     {
       "slug": "kota-jambi",
@@ -171,6 +227,22 @@
       "file": "kota/kota-makassar.json"
     },
     {
+      "slug": "kota-medan",
+      "kabkota": "Kota Medan",
+      "provinsi": "Sumatera Utara",
+      "kode": "12.71",
+      "jumlah": 1,
+      "file": "kota/kota-medan.json"
+    },
+    {
+      "slug": "kota-padang",
+      "kabkota": "Kota Padang",
+      "provinsi": "Sumatera Barat",
+      "kode": "13.71",
+      "jumlah": 1,
+      "file": "kota/kota-padang.json"
+    },
+    {
       "slug": "kota-parepare",
       "kabkota": "Kota Parepare",
       "provinsi": "Sulawesi Selatan",
@@ -183,7 +255,7 @@
       "kabkota": "Kota Pekanbaru",
       "provinsi": "Riau",
       "kode": "14.71",
-      "jumlah": 10,
+      "jumlah": 12,
       "file": "kota/kota-pekanbaru.json"
     },
     {
@@ -199,7 +271,7 @@
       "kabkota": "Kota Tangerang",
       "provinsi": "Banten",
       "kode": "36.71",
-      "jumlah": 3,
+      "jumlah": 5,
       "file": "kota/kota-tangerang.json"
     },
     {
@@ -207,7 +279,7 @@
       "kabkota": "Kota Tangerang Selatan",
       "provinsi": "Banten",
       "kode": "36.74",
-      "jumlah": 2,
+      "jumlah": 4,
       "file": "kota/kota-tangerang-selatan.json"
     },
     {
@@ -215,7 +287,7 @@
       "kabkota": "Kota Tasikmalaya",
       "provinsi": "Jawa Barat",
       "kode": "32.78",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kota-tasikmalaya.json"
     },
     {
@@ -231,7 +303,7 @@
       "kabkota": null,
       "provinsi": null,
       "kode": null,
-      "jumlah": 1,
+      "jumlah": 4,
       "file": "kota/tanpa-wilayah.json"
     }
   ]

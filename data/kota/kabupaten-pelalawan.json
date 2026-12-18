@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-18T15:49:58+00:00",
+  "wilayah": {
+    "kode": "14.05",
+    "kabkota": "Kabupaten Pelalawan",
+    "provinsi": "Riau",
+    "slug": "kabupaten-pelalawan",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "4c0833567f34",
+      "judul": "Kajian Ilmiah Islam",
+      "tema": null,
+      "kitab": "Ahadits Al Akhlak",
+      "ustadz": [
+        "Ustadz Abdul Mughni Abu hatim, BA"
+      ],
+      "tanggal": "2026-12-18",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Musholla Umar bin Khattab",
+        "alamat": "Desa Ukui 2, Kec. Ukui, Kab. Pelalawan",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "14.05",
+        "kabkota": "Kabupaten Pelalawan",
+        "provinsi": "Riau",
+        "slug": "kabupaten-pelalawan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17370",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-18T02:34:46+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
+      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+    }
+  ]
+}
