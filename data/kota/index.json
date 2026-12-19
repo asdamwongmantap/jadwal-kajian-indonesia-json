@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-19T00:28:51+00:00",
+  "dibuat": "2026-12-19T15:02:36+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -47,7 +47,7 @@
       "kabkota": "Kabupaten Ciamis",
       "provinsi": "Jawa Barat",
       "kode": "32.07",
-      "jumlah": 4,
+      "jumlah": 5,
       "file": "kota/kabupaten-ciamis.json"
     },
     {
@@ -105,6 +105,14 @@
       "kode": "31.71",
       "jumlah": 5,
       "file": "kota/kota-administrasi-jakarta-pusat.json"
+    },
+    {
+      "slug": "kota-administrasi-jakarta-selatan",
+      "kabkota": "Kota Administrasi Jakarta Selatan",
+      "provinsi": "Daerah Khusus Ibukota Jakarta",
+      "kode": "31.74",
+      "jumlah": 1,
+      "file": "kota/kota-administrasi-jakarta-selatan.json"
     },
     {
       "slug": "kota-administrasi-jakarta-timur",
@@ -167,7 +175,7 @@
       "kabkota": "Kota Cilegon",
       "provinsi": "Banten",
       "kode": "36.72",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kota-cilegon.json"
     },
     {

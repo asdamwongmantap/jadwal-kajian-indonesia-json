@@ -1,7 +1,7 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-19T00:28:51+00:00",
-  "jumlah": 77,
+  "dibuat": "2026-12-19T15:02:36+00:00",
+  "jumlah": 80,
   "kajian": [
     {
       "id": "96d1cd4f5d95",
@@ -48,7 +48,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "bd36d51be742",
@@ -95,7 +95,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "aeae54f5e163",
@@ -142,7 +142,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "dfe9599265f1",
@@ -189,7 +189,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "93ab9d81379e",
@@ -236,7 +236,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "b14f900824e7",
@@ -283,7 +283,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "f1d44be2a93d",
@@ -330,7 +330,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "07b222e2c55c",
@@ -377,7 +377,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "0a9ada3a8a3a",
@@ -424,7 +424,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "5ee370bd3cc5",
@@ -471,7 +471,55 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
+    },
+    {
+      "id": "eb8ea75954f3",
+      "judul": "Kajian Rutin Sabtu Pekan Ganjil",
+      "tema": "Niat Dalam Shalat",
+      "kitab": "Sifat Shalat Nabi",
+      "ustadz": [
+        "Ustadz Budi Santoso Afrizal, Lc, M.H., C.AFM.",
+        "• Alumni LIPIA Jakarta"
+      ],
+      "tanggal": "2026-12-19",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid As-Salaam Setiabudi",
+        "alamat": "Jl. Ngesrep Barat 4 No 17",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.74",
+        "kabkota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17455",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-19T10:03:10+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-19T15:02:36+00:00",
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "1dcdcfe25393",
@@ -518,7 +566,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "be6f162d0b12",
@@ -565,7 +613,54 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
+    },
+    {
+      "id": "c42e64e6b865",
+      "judul": "Kajian Rutin Ba'da Maghrib",
+      "tema": "Mukhtashor Fiqih Islam",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Fathulloh Burhan"
+      ],
+      "tanggal": "2026-12-19",
+      "tanggal_perkiraan": true,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Imam An-Nawawi",
+        "alamat": "Komplek Yayasan Al-Hanif Al-Atsariyah, Perumnas Cibeber Blok F, Cibeber - Cilegon",
+        "peta": "https://s.id/PetaMIAN"
+      },
+      "wilayah": {
+        "kode": "36.72",
+        "kabkota": "Kota Cilegon",
+        "provinsi": "Banten",
+        "slug": "kota-cilegon",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17453",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-19T10:00:51+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-19T15:02:36+00:00",
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "c5eb729c67e4",
@@ -612,7 +707,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "d5346e939bf3",
@@ -659,7 +754,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-17T15:52:14+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "eefc3b175969",
@@ -704,7 +799,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T00:28:51+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "cde0f69f5577",
@@ -995,7 +1090,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-16T04:23:44+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "df2e2cfe44e2",
@@ -1756,7 +1851,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-18T15:49:58+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "599b848cefba",
@@ -1953,7 +2048,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-17T15:52:14+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "0587a16a5241",
@@ -2062,6 +2157,53 @@
       ],
       "pertama_dilihat": "2026-11-09T19:53:38+00:00",
       "terakhir_dilihat": "2026-11-11T17:14:53+00:00"
+    },
+    {
+      "id": "4d2efd9cb870",
+      "judul": "Kajian Islam Ilmiyyah",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Al-Ustadz Ayip Saepudin, Lc."
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": "Waktu : Setiap Malam Ahad",
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al-Barokah",
+        "alamat": "Bojonggaok - Ciamis",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.07",
+        "kabkota": "Kabupaten Ciamis",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-ciamis",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17450",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-19T09:56:48+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-19T15:02:36+00:00",
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "77ffadb06f77",
@@ -2896,7 +3038,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-16T04:23:44+00:00",
-      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+      "terakhir_dilihat": "2026-12-19T15:02:36+00:00"
     },
     {
       "id": "7553dca70680",
