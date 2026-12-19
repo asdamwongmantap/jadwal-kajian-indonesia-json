@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-19T15:02:36+00:00",
+  "dibuat": "2026-12-19T23:52:02+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -63,7 +63,7 @@
       "kabkota": "Kabupaten Gresik",
       "provinsi": "Jawa Timur",
       "kode": "35.25",
-      "jumlah": 2,
+      "jumlah": 1,
       "file": "kota/kabupaten-gresik.json"
     },
     {
@@ -79,7 +79,7 @@
       "kabkota": "Kabupaten Langkat",
       "provinsi": "Sumatera Utara",
       "kode": "12.05",
-      "jumlah": 3,
+      "jumlah": 1,
       "file": "kota/kabupaten-langkat.json"
     },
     {
@@ -91,28 +91,12 @@
       "file": "kota/kabupaten-pidie.json"
     },
     {
-      "slug": "kabupaten-sleman",
-      "kabkota": "Kabupaten Sleman",
-      "provinsi": "Daerah Istimewa Yogyakarta",
-      "kode": "34.04",
-      "jumlah": 1,
-      "file": "kota/kabupaten-sleman.json"
-    },
-    {
       "slug": "kota-administrasi-jakarta-pusat",
       "kabkota": "Kota Administrasi Jakarta Pusat",
       "provinsi": "Daerah Khusus Ibukota Jakarta",
       "kode": "31.71",
       "jumlah": 5,
       "file": "kota/kota-administrasi-jakarta-pusat.json"
-    },
-    {
-      "slug": "kota-administrasi-jakarta-selatan",
-      "kabkota": "Kota Administrasi Jakarta Selatan",
-      "provinsi": "Daerah Khusus Ibukota Jakarta",
-      "kode": "31.74",
-      "jumlah": 1,
-      "file": "kota/kota-administrasi-jakarta-selatan.json"
     },
     {
       "slug": "kota-administrasi-jakarta-timur",
@@ -143,7 +127,7 @@
       "kabkota": "Kota Bandung",
       "provinsi": "Jawa Barat",
       "kode": "32.73",
-      "jumlah": 4,
+      "jumlah": 1,
       "file": "kota/kota-bandung.json"
     },
     {
@@ -169,22 +153,6 @@
       "kode": "32.71",
       "jumlah": 3,
       "file": "kota/kota-bogor.json"
-    },
-    {
-      "slug": "kota-cilegon",
-      "kabkota": "Kota Cilegon",
-      "provinsi": "Banten",
-      "kode": "36.72",
-      "jumlah": 2,
-      "file": "kota/kota-cilegon.json"
-    },
-    {
-      "slug": "kota-depok",
-      "kabkota": "Kota Depok",
-      "provinsi": "Jawa Barat",
-      "kode": "32.76",
-      "jumlah": 1,
-      "file": "kota/kota-depok.json"
     },
     {
       "slug": "kota-jambi",
@@ -217,14 +185,6 @@
       "kode": "14.71",
       "jumlah": 10,
       "file": "kota/kota-pekanbaru.json"
-    },
-    {
-      "slug": "kota-surabaya",
-      "kabkota": "Kota Surabaya",
-      "provinsi": "Jawa Timur",
-      "kode": "35.78",
-      "jumlah": 1,
-      "file": "kota/kota-surabaya.json"
     },
     {
       "slug": "kota-surakarta",
