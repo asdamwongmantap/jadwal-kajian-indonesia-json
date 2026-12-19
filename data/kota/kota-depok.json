@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T15:49:58+00:00",
+  "dibuat": "2026-12-19T00:28:51+00:00",
   "wilayah": {
     "kode": "32.76",
     "kabkota": "Kota Depok",
@@ -8,125 +8,31 @@
     "slug": "kota-depok",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 1,
   "kajian": [
     {
-      "id": "4d2c0ddf9b19",
-      "judul": null,
+      "id": "96d1cd4f5d95",
+      "judul": "Info Kajian Kitab Rutin",
       "tema": null,
-      "kitab": null,
+      "kitab": "Riyadhush-Shalihin (Karya Al-Imam Abu Zakariyya Yahya binSyaraf An-Nawawi )",
       "ustadz": [
-        "Ustadz Abu Ihsan Al-Al-Atsary, M.a."
+        "Al Ustadz Abu Zayan Agung Budiardic"
       ],
-      "tanggal": "2026-12-18",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
+      "tanggal": "2026-12-19",
+      "tanggal_perkiraan": true,
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
-        "mulai": "11:49",
-        "selesai": null,
-        "acuan_shalat": null,
+        "mulai": "04:55",
+        "selesai": "06:30",
+        "acuan_shalat": "Subuh",
         "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-18T11:49:00+07:00",
-      "tempat": {
-        "nama": "Masjid Ar Riyadh Depok",
-        "alamat": "Jl. Kolintang 2, Mekarjaya, Sukmajaya, Depok 2 Tengah 16411",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.76",
-        "kabkota": "Kota Depok",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-depok",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17399",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-18T03:38:35+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
-      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
-    },
-    {
-      "id": "d3de50c9f4fb",
-      "judul": null,
-      "tema": "Tiga Pijakan Dalam Kehidupan",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Armin Akbar, Lc."
-      ],
-      "tanggal": "2026-12-18",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": "11:52",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-18T11:52:00+07:00",
-      "tempat": {
-        "nama": "Masjid Imam Asy Syafi'i (mias)",
-        "alamat": "Jl. Raden Saleh, Gg. Persahabatan No.69, Sukmajaya, Depok, GMaps : s.id/miasdepok",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.76",
-        "kabkota": "Kota Depok",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-depok",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17339",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-18T02:13:21+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
-      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
-    },
-    {
-      "id": "bea6aa2c4cfb",
-      "judul": "Kajian TAFSIR IBNU KATSIR Juz 28",
-      "tema": "Kajian TAFSIR IBNU KATSIR Juz 28",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Zulfi Askar, Lc."
-      ],
-      "tanggal": "2026-12-18",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Ar Riyadh Depok",
-        "alamat": "Jl. Kolintang 2, Mekarjaya, Sukmajaya, Depok 2 Tengah 16411",
+        "nama": "Masjid As-Sunnah Meruyung",
+        "alamat": "Depok, Jawa barat",
         "peta": null
       },
       "wilayah": {
@@ -136,20 +42,20 @@
         "slug": "kota-depok",
         "zona_waktu": "WIB"
       },
-      "mode": "hybrid",
-      "streaming": "https://youtube.com/@MasjidAr-RiyadhDepok",
-      "peserta": "umum",
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17398",
+          "url": "https://t.me/jadwalkajiansunnah/17423",
           "diteruskan_dari": null,
-          "diposting": "2026-12-18T03:37:18+00:00"
+          "diposting": "2026-12-18T21:15:22+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
-      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+      "pertama_dilihat": "2026-12-19T00:28:51+00:00",
+      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
     }
   ]
 }

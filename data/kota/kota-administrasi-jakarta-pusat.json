@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T15:49:58+00:00",
+  "dibuat": "2026-12-19T00:28:51+00:00",
   "wilayah": {
     "kode": "31.71",
     "kabkota": "Kota Administrasi Jakarta Pusat",
@@ -11,16 +11,16 @@
   "jumlah": 5,
   "kajian": [
     {
-      "id": "8530a6d58018",
+      "id": "07b222e2c55c",
       "judul": "Kajian Renungan Fajar",
-      "tema": "Menggapai Kebahagiaan Dunia Akhirat",
+      "tema": "Adab dan Akhlak Dalam Islam",
       "kitab": null,
       "ustadz": [
-        "Dr. KH. Bukhori Sail Attahiry, Lc, M.A."
+        "Prof. Dr. Faisal Hamdani, MA."
       ],
-      "tanggal": "2026-12-18",
+      "tanggal": "2026-12-19",
       "tanggal_perkiraan": false,
-      "hari": "Jumat",
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -51,21 +51,23 @@
           "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
           "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
           "diteruskan_dari": null,
-          "diposting": "2026-12-18T00:33:43.670879+00:00"
+          "diposting": "2026-12-19T00:28:51.577554+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-18T00:33:43+00:00",
-      "terakhir_dilihat": "2026-12-18T00:33:43+00:00"
+      "pertama_dilihat": "2026-12-19T00:28:51+00:00",
+      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
     },
     {
-      "id": "917c4cb85aa4",
+      "id": "0a9ada3a8a3a",
       "judul": "Kajian Dialog Zuhur",
-      "tema": null,
+      "tema": "Al Manhajus Sawi",
       "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-18",
+      "ustadz": [
+        "KH. Ahmad Mudzakir Abdurrahman, Lc, MA."
+      ],
+      "tanggal": "2026-12-19",
       "tanggal_perkiraan": false,
-      "hari": "Jumat",
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -96,19 +98,66 @@
           "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
           "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
           "diteruskan_dari": null,
-          "diposting": "2026-12-18T00:33:43.670879+00:00"
+          "diposting": "2026-12-19T00:28:51.577554+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-18T00:33:43+00:00",
-      "terakhir_dilihat": "2026-12-18T00:33:43+00:00"
+      "pertama_dilihat": "2026-12-19T00:28:51+00:00",
+      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
     },
     {
-      "id": "9aca16acafb9",
+      "id": "5ee370bd3cc5",
+      "judul": "Kajian Khawamisy",
+      "tema": "Khosoisul Ummah Al Muhammadiyah (SIRAH)",
+      "kitab": null,
+      "ustadz": [
+        "H. Ahmad Mulyadi SE.I."
+      ],
+      "tanggal": "2026-12-19",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Ashar",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-19T00:28:51.577554+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-19T00:28:51+00:00",
+      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+    },
+    {
+      "id": "eefc3b175969",
       "judul": "Kajian Qobla Jumat",
       "tema": null,
       "kitab": null,
       "ustadz": [],
-      "tanggal": "2026-12-18",
+      "tanggal": "2026-12-25",
       "tanggal_perkiraan": true,
       "hari": "Jumat",
       "rutin": null,
@@ -141,58 +190,11 @@
           "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
           "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
           "diteruskan_dari": null,
-          "diposting": "2026-12-12T02:34:18.677456+00:00"
+          "diposting": "2026-12-19T00:28:51.577554+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-12T02:34:18+00:00",
-      "terakhir_dilihat": "2026-12-18T00:33:43+00:00"
-    },
-    {
-      "id": "ca2b663fce6f",
-      "judul": "Kajian Khawamisy",
-      "tema": "Mauizhotul Mukminin (TASAWUF)",
-      "kitab": null,
-      "ustadz": [
-        "Dr. H. Ahmad Zubaidi, MA."
-      ],
-      "tanggal": "2026-12-18",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Ashar",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqlal",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.71",
-        "kabkota": "Kota Administrasi Jakarta Pusat",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-pusat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "istiqlal-rutin",
-          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
-          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-18T00:33:43.670879+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-18T00:33:43+00:00",
-      "terakhir_dilihat": "2026-12-18T00:33:43+00:00"
+      "pertama_dilihat": "2026-12-19T00:28:51+00:00",
+      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
     },
     {
       "id": "bc1174e3b783",

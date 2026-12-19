@@ -1,8 +1,8 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T15:49:58+00:00",
-  "jumlah_kajian": 110,
-  "jumlah_kota": 38,
+  "dibuat": "2026-12-19T00:28:51+00:00",
+  "jumlah_kajian": 77,
+  "jumlah_kota": 33,
   "sumber": [
     {
       "id": "jadwalkajiansunnah",
@@ -10,8 +10,8 @@
       "tipe": "telegram",
       "url": "https://t.me/s/jadwalkajiansunnah",
       "status": "ok",
-      "pengumuman": 167,
-      "jadwal": 90
+      "pengumuman": 156,
+      "jadwal": 94
     },
     {
       "id": "attaqwa-jatibening",
@@ -27,7 +27,7 @@
       "nama": "Masjid Darussalam Cibubur",
       "tipe": "website",
       "url": "https://darussalam.id/live/",
-      "status": "gagal: ConnectTimeout",
+      "status": "ok",
       "pengumuman": 0,
       "jadwal": 0
     },
@@ -37,8 +37,8 @@
       "tipe": "website",
       "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
       "status": "ok",
-      "pengumuman": 0,
-      "jadwal": 0
+      "pengumuman": 4,
+      "jadwal": 4
     }
   ],
   "catatan": "Data diambil otomatis dari pengumuman publik. Selalu cek sumber asli sebelum berangkat."

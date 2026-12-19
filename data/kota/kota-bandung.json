@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-18T15:49:58+00:00",
+  "dibuat": "2026-12-19T00:28:51+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,32 +8,32 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 4,
   "kajian": [
     {
-      "id": "00a77807b361",
-      "judul": null,
-      "tema": null,
+      "id": "dfe9599265f1",
+      "judul": "Kajian Sabtu Pekan Ini",
+      "tema": "Wasiat Untukmu Wahai Para Pemuda",
       "kitab": null,
       "ustadz": [
-        "Ustadz Hary Badar Bin Marwan"
+        "Ustadz Dadan Hidayatullah, M.Pd."
       ],
-      "tanggal": "2026-12-18",
+      "tanggal": "2026-12-19",
       "tanggal_perkiraan": false,
-      "hari": "Jumat",
+      "hari": "Sabtu",
       "rutin": null,
       "waktu": {
-        "mulai": "11:00",
+        "mulai": "10:00",
         "selesai": null,
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-18T11:00:00+07:00",
+      "mulai_iso": "2026-12-19T10:00:00+07:00",
       "tempat": {
-        "nama": "Masjid Al-Aziz Bandung",
-        "alamat": "Jl. Soekarno Hatta No. 662, Bandung, Jawa Barat., Mari datang lebih awal, memperbanyak shalawat, serta menyimak khutbah dengan penuh perhatian., Semoga Allah menerima ibadah kita, mengampuni dosa-dosa kita, dan menjadikan hari Jumat ini penuh dengan…",
-        "peta": null
+        "nama": "Masjid ashSHIDDIQ",
+        "alamat": "Jl. Kebon Gedang Gg. Hj. Siti Aisyah Rt 02 Rw 10 Maleer Bandung., (",
+        "peta": "https://goo.gl/maps/MSDmWa8ehqS2"
       },
       "wilayah": {
         "kode": "32.73",
@@ -44,43 +44,43 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": null,
+      "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17330",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-18T02:07:09+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17427",
+          "diteruskan_dari": "Imam Malik Bandung",
+          "diposting": "2026-12-18T21:19:26+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
-      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+      "pertama_dilihat": "2026-12-19T00:28:51+00:00",
+      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
     },
     {
-      "id": "b89408ae0032",
-      "judul": "Kajian Islam Ilmiah | Masjid Al-Aziz Bandung",
-      "tema": "Tafsir Surah Al-Lail Ayat 16",
+      "id": "1dcdcfe25393",
+      "judul": "Kajian Ba'da Shubuh",
+      "tema": "Bab Shalat Jum'at (part 3)",
       "kitab": null,
       "ustadz": [
-        "Ustadz Abu Ibrohim Muhammad Mundzir"
+        "Ustadz Hary Badar bin Marwan"
       ],
-      "tanggal": "2026-12-18",
+      "tanggal": "2026-12-19",
       "tanggal_perkiraan": false,
       "hari": "Jumat",
       "rutin": null,
       "waktu": {
-        "mulai": "18:00",
+        "mulai": null,
         "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-18T18:00:00+07:00",
+      "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Al-Aziz Bandung",
-        "alamat": "Jl. Soekarno Hatta No. 662, Bandung, Jawa Barat., Live Streaming:, YouTube Masjid Al-Aziz Bandung",
-        "peta": null
+        "nama": "Masjid Ash Shiddiq",
+        "alamat": "Jl. Kebon Gedang (Gg. Hj. Siti Aisyah) Rt.02 Rw.10 Maleer, Batununggal, Kota Bandung",
+        "peta": "https://goo.gl/maps/MSDmWa8ehqS2"
       },
       "wilayah": {
         "kode": "32.73",
@@ -89,20 +89,67 @@
         "slug": "kota-bandung",
         "zona_waktu": "WIB"
       },
-      "mode": "hybrid",
+      "mode": "offline",
       "streaming": null,
       "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17332",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-18T02:08:08+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17431",
+          "diteruskan_dari": "Imam Malik Bandung",
+          "diposting": "2026-12-18T21:19:26+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-18T15:49:58+00:00",
-      "terakhir_dilihat": "2026-12-18T15:49:58+00:00"
+      "pertama_dilihat": "2026-12-19T00:28:51+00:00",
+      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
+    },
+    {
+      "id": "be6f162d0b12",
+      "judul": "Kajian Sabtu Malam Pekan Ini",
+      "tema": "Bab Siwak dan Sunnah-Sunnah Dalam Wudhu",
+      "kitab": "Zadul Mustaqni",
+      "ustadz": [
+        "Ustadz Iskandar Dinata, Lc."
+      ],
+      "tanggal": "2026-12-19",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Ash Shiddiq",
+        "alamat": "Jl. Kebon Gedang (Gg. Hj. Siti Aisyah) Rt.02 Rw.10 Maleer, Batununggal, Kota Bandung",
+        "peta": "https://goo.gl/maps/MSDmWa8ehqS2"
+      },
+      "wilayah": {
+        "kode": "32.73",
+        "kabkota": "Kota Bandung",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bandung",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17429",
+          "diteruskan_dari": "Imam Malik Bandung",
+          "diposting": "2026-12-18T21:19:26+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-19T00:28:51+00:00",
+      "terakhir_dilihat": "2026-12-19T00:28:51+00:00"
     },
     {
       "id": "2a1dc7c25614",
