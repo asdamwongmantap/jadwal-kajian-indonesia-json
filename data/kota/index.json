@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-19T23:52:02+00:00",
+  "dibuat": "2026-12-20T15:17:56+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -97,6 +97,14 @@
       "kode": "31.71",
       "jumlah": 5,
       "file": "kota/kota-administrasi-jakarta-pusat.json"
+    },
+    {
+      "slug": "kota-administrasi-jakarta-selatan",
+      "kabkota": "Kota Administrasi Jakarta Selatan",
+      "provinsi": "Daerah Khusus Ibukota Jakarta",
+      "kode": "31.74",
+      "jumlah": 1,
+      "file": "kota/kota-administrasi-jakarta-selatan.json"
     },
     {
       "slug": "kota-administrasi-jakarta-timur",

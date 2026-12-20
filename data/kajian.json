@@ -1,7 +1,7 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-19T23:52:02+00:00",
-  "jumlah": 68,
+  "dibuat": "2026-12-20T15:17:56+00:00",
+  "jumlah": 69,
   "kajian": [
     {
       "id": "99417aab883a",
@@ -189,7 +189,54 @@
         }
       ],
       "pertama_dilihat": "2026-12-17T15:52:14+00:00",
-      "terakhir_dilihat": "2026-12-19T23:52:02+00:00"
+      "terakhir_dilihat": "2026-12-20T15:17:56+00:00"
+    },
+    {
+      "id": "f239345674f9",
+      "judul": "Majelis Ba'da Maghrib",
+      "tema": null,
+      "kitab": "Adabul Mufrad",
+      "ustadz": [
+        "Ustadz Rafael Afrianto, Lc."
+      ],
+      "tanggal": "2026-12-21",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Nurullah",
+        "alamat": "Apartemen Kalibata City, Basement Tower Cendana",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.74",
+        "kabkota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17457",
+          "diteruskan_dari": "Masjid Nurullah Kalibata City",
+          "diposting": "2026-12-20T11:47:13+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-20T15:17:56+00:00",
+      "terakhir_dilihat": "2026-12-20T15:17:56+00:00"
     },
     {
       "id": "eefc3b175969",
@@ -525,7 +572,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-16T04:23:44+00:00",
-      "terakhir_dilihat": "2026-12-19T23:52:02+00:00"
+      "terakhir_dilihat": "2026-12-20T15:17:56+00:00"
     },
     {
       "id": "df2e2cfe44e2",
@@ -1286,7 +1333,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-18T15:49:58+00:00",
-      "terakhir_dilihat": "2026-12-19T23:52:02+00:00"
+      "terakhir_dilihat": "2026-12-20T15:17:56+00:00"
     },
     {
       "id": "599b848cefba",
@@ -1483,7 +1530,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-17T15:52:14+00:00",
-      "terakhir_dilihat": "2026-12-19T23:52:02+00:00"
+      "terakhir_dilihat": "2026-12-20T15:17:56+00:00"
     },
     {
       "id": "0587a16a5241",
@@ -1638,7 +1685,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-19T15:02:36+00:00",
-      "terakhir_dilihat": "2026-12-19T23:52:02+00:00"
+      "terakhir_dilihat": "2026-12-20T15:17:56+00:00"
     },
     {
       "id": "77ffadb06f77",
@@ -2473,7 +2520,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-16T04:23:44+00:00",
-      "terakhir_dilihat": "2026-12-19T23:52:02+00:00"
+      "terakhir_dilihat": "2026-12-20T15:17:56+00:00"
     },
     {
       "id": "7553dca70680",
