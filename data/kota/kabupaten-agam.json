@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-21T00:23:28+00:00",
+  "wilayah": {
+    "kode": "13.06",
+    "kabkota": "Kabupaten Agam",
+    "provinsi": "Sumatera Barat",
+    "slug": "kabupaten-agam",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "c991e71cd9a9",
+      "judul": "Kajian Tematik",
+      "tema": "Pesan Dari Lembah Hunian",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abul Husain Husni Hafidzhahullah"
+      ],
+      "tanggal": "2026-12-21",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Imam Syafi'i",
+        "alamat": "Jorong Durian, Kamang Mudiak Kabupaten Agam",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "13.06",
+        "kabkota": "Kabupaten Agam",
+        "provinsi": "Sumatera Barat",
+        "slug": "kabupaten-agam",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17462",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-20T20:39:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-21T00:23:28+00:00",
+      "terakhir_dilihat": "2026-12-21T00:23:28+00:00"
+    }
+  ]
+}

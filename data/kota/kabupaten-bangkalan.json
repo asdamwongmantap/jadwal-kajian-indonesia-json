@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-21T00:23:28+00:00",
+  "wilayah": {
+    "kode": "35.26",
+    "kabkota": "Kabupaten Bangkalan",
+    "provinsi": "Jawa Timur",
+    "slug": "kabupaten-bangkalan",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "db6812aef584",
+      "judul": null,
+      "tema": "TENTANG SHOLAT YANG MEMILIKI SEBAB (Pertemuan ke-97)",
+      "kitab": "Shahih Fiqhus Sunnah",
+      "ustadz": [
+        "Ustadz Pamuji Hadi Waluyo, Lc."
+      ],
+      "tanggal": "2026-12-21",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Musholla Nurul Istiqomah",
+        "alamat": "Narahubung: 0813-1645-3253",
+        "peta": "https://goo.gl/maps/MrnZEUdQw3K2"
+      },
+      "wilayah": {
+        "kode": "35.26",
+        "kabkota": "Kabupaten Bangkalan",
+        "provinsi": "Jawa Timur",
+        "slug": "kabupaten-bangkalan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17508",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-20T22:38:46+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-21T00:23:28+00:00",
+      "terakhir_dilihat": "2026-12-21T00:23:28+00:00"
+    }
+  ]
+}

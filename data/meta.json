@@ -1,8 +1,8 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-20T15:17:56+00:00",
-  "jumlah_kajian": 69,
-  "jumlah_kota": 30,
+  "dibuat": "2026-12-21T00:23:28+00:00",
+  "jumlah_kajian": 83,
+  "jumlah_kota": 36,
   "sumber": [
     {
       "id": "jadwalkajiansunnah",
@@ -10,17 +10,17 @@
       "tipe": "telegram",
       "url": "https://t.me/s/jadwalkajiansunnah",
       "status": "ok",
-      "pengumuman": 156,
-      "jadwal": 91
+      "pengumuman": 163,
+      "jadwal": 96
     },
     {
       "id": "attaqwa-jatibening",
       "nama": "Masjid At-Taqwa Jatibening Satu",
       "tipe": "website",
       "url": "https://attaqwajatibening.com/berita",
-      "status": "ok",
-      "pengumuman": 9,
-      "jadwal": 9
+      "status": "gagal: HTTPError",
+      "pengumuman": 0,
+      "jadwal": 0
     },
     {
       "id": "darussalam-cibubur",

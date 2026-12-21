@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-20T15:17:56+00:00",
+  "dibuat": "2026-12-21T00:23:28+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,8 +8,102 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "72a535bd1854",
+      "judul": null,
+      "tema": "KEUTAMAAN BERUSAHA MENCARI RIZKI & ANJURAN KEPADANYA (Kitab Minhajul Qashidin)",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Luthfi Abdul Jabbar, Lc."
+      ],
+      "tanggal": "2026-12-21",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-21T09:30:00+07:00",
+      "tempat": {
+        "nama": "Rumah Kajian",
+        "alamat": "Jl. Wijaya XVI No. 9, Melawai, KBY Baru, Jakarta",
+        "peta": "https://maps.app.goo.gl/VTbVftVUZeMhuJ469"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17509",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-20T22:40:33+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-21T00:23:28+00:00",
+      "terakhir_dilihat": "2026-12-21T00:23:28+00:00"
+    },
+    {
+      "id": "3903bbd66c41",
+      "judul": null,
+      "tema": "Kitabul Jami' hadist#15 \"Adab Makan & Minum",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Abu Nafi' Sukadi"
+      ],
+      "tanggal": "2026-12-21",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "16:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-21T16:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Mujahiddin Nungso",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/tzK1MPFaUomWTH1h6"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17460",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-20T20:38:21+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-21T00:23:28+00:00",
+      "terakhir_dilihat": "2026-12-21T00:23:28+00:00"
+    },
     {
       "id": "4bb1993d9698",
       "judul": "Pengajian Kitab Rutin",
