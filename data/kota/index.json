@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-21T19:09:56+00:00",
+  "dibuat": "2026-12-22T02:40:15+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -167,8 +167,16 @@
       "kabkota": "Kota Makassar",
       "provinsi": "Sulawesi Selatan",
       "kode": "73.71",
-      "jumlah": 2,
+      "jumlah": 3,
       "file": "kota/kota-makassar.json"
+    },
+    {
+      "slug": "kota-medan",
+      "kabkota": "Kota Medan",
+      "provinsi": "Sumatera Utara",
+      "kode": "12.71",
+      "jumlah": 1,
+      "file": "kota/kota-medan.json"
     },
     {
       "slug": "kota-parepare",
