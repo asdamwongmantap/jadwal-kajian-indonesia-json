@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-22T16:56:02+00:00",
+  "wilayah": {
+    "kode": "64.02",
+    "kabkota": "Kabupaten Kutai Kartanegara",
+    "provinsi": "Kalimantan Timur",
+    "slug": "kabupaten-kutai-kartanegara",
+    "zona_waktu": "WITA"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "3c13abe93be5",
+      "judul": "Kajian Islam Tematik Tenggarong",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Muhammad Syafi'i Al-Kutawy"
+      ],
+      "tanggal": "2026-12-22",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WITA",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "MASJID Alfath Jl. Mangkuraja No. 6",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "64.02",
+        "kabkota": "Kabupaten Kutai Kartanegara",
+        "provinsi": "Kalimantan Timur",
+        "slug": "kabupaten-kutai-kartanegara",
+        "zona_waktu": "WITA"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17534",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-22T09:49:43+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-22T16:56:02+00:00",
+      "terakhir_dilihat": "2026-12-22T16:56:02+00:00"
+    }
+  ]
+}

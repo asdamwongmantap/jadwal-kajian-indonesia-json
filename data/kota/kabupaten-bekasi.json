@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-22T02:40:15+00:00",
+  "dibuat": "2026-12-22T16:56:02+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,8 +8,100 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "141b6566e7f8",
+      "judul": null,
+      "tema": "◼ HILYAH THALIBIL ILMI (karya Syaikh Bakr bin Abdullah Abu Zaid) Tema Pekan ini Berhias diri dengan Sikap Tawadhu dan Menjauhi sikap Angkuh",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Muhammad Sukriyadi, Lc."
+      ],
+      "tanggal": "2026-12-22",
+      "tanggal_perkiraan": false,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Jami At-Tadzkirah",
+        "alamat": "Sindang Asri,Sindang Mulya,Cibarusah, (Maps",
+        "peta": "https://goo.gl/maps/vZWSxq1JhXxCKiUF9"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17527",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-22T03:10:00+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-22T16:56:02+00:00",
+      "terakhir_dilihat": "2026-12-22T16:56:02+00:00"
+    },
+    {
+      "id": "b91d0fbdedec",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-22",
+      "tanggal_perkiraan": true,
+      "hari": "Selasa",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Fatimah (Fikrul Akbar Islamic School - FAIS)",
+        "alamat": "Kp. Pulo Asem, Babelan Kota, Kec. Babelan, Kab. Bekasi, Jawa Barat 17611",
+        "peta": "https://maps.app.goo.gl/vh5EA7eDFjjGwDzN9"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17566",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-22T10:40:43+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-22T16:56:02+00:00",
+      "terakhir_dilihat": "2026-12-22T16:56:02+00:00"
+    },
     {
       "id": "5fee26cfe3c2",
       "judul": null,
