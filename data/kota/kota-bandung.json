@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-22T16:56:02+00:00",
+  "dibuat": "2026-12-23T01:23:29+00:00",
   "wilayah": {
     "kode": "32.73",
     "kabkota": "Kota Bandung",
@@ -8,55 +8,8 @@
     "slug": "kota-bandung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "07b39d906e08",
-      "judul": "Kajian Sirah Nabawiyah",
-      "tema": "Kajian Sirah Nabawiyah",
-      "kitab": "Kitab Raudhatul Anwar Karya Syaikh Shafiyyurrahman al-Mubarakfuri - Silsilah Nasab Nabi Shallallahu Alaihi Wasallam",
-      "ustadz": [
-        "Ustadz Galih Suarsa, B.A."
-      ],
-      "tanggal": "2026-12-22",
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": "18:15",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-22T18:15:00+07:00",
-      "tempat": {
-        "nama": "Masjid At-Taubah",
-        "alamat": "Jl. Yuda Gg. Sumadinata No. 84/ 18c, Balonggede, Kec. Regol, Kota Bandung",
-        "peta": "https://maps.app.goo.gl/9JEaK9nvymKTTjY97"
-      },
-      "wilayah": {
-        "kode": "32.73",
-        "kabkota": "Kota Bandung",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bandung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17575",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-22T10:52:59+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-22T16:56:02+00:00",
-      "terakhir_dilihat": "2026-12-22T16:56:02+00:00"
-    },
     {
       "id": "2a1dc7c25614",
       "judul": null,

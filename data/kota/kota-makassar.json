@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-22T16:56:02+00:00",
+  "dibuat": "2026-12-23T01:23:29+00:00",
   "wilayah": {
     "kode": "73.71",
     "kabkota": "Kota Makassar",
@@ -8,55 +8,8 @@
     "slug": "kota-makassar",
     "zona_waktu": "WITA"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "cd37e8c64768",
-      "judul": "Kajian Selasa",
-      "tema": "Al-Adabul Mufrad (Karya Muhammad bin Ismail Al-Bukhariy rahimahullah)",
-      "kitab": null,
-      "ustadz": [
-        "Al-Ustadz Mustamin Musaruddin, Lc."
-      ],
-      "tanggal": "2026-12-22",
-      "tanggal_perkiraan": true,
-      "hari": "Selasa",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WITA",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid As-Sunnah",
-        "alamat": "Jl. Baji Rupa No.8 Makassar",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "73.71",
-        "kabkota": "Kota Makassar",
-        "provinsi": "Sulawesi Selatan",
-        "slug": "kota-makassar",
-        "zona_waktu": "WITA"
-      },
-      "mode": "hybrid",
-      "streaming": "https://youtube.com/passunnahmks",
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17522",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-22T02:39:31+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-22T02:40:15+00:00",
-      "terakhir_dilihat": "2026-12-22T16:56:02+00:00"
-    },
     {
       "id": "415e1c3393e5",
       "judul": "Pengajian Rutin",
@@ -149,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-21T00:23:28+00:00",
-      "terakhir_dilihat": "2026-12-22T16:56:02+00:00"
+      "terakhir_dilihat": "2026-12-23T01:23:29+00:00"
     }
   ]
 }
