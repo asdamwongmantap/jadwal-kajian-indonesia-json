@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-23T01:23:29+00:00",
+  "dibuat": "2026-12-23T16:42:49+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,8 +8,53 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "4f4a9b7e5b62",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-23",
+      "tanggal_perkiraan": true,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Barokah",
+        "alamat": "Kav. Barokah, Bahagia, Kec. Babelan, Kab. Bekasi, Jawa Barat 17121",
+        "peta": "https://maps.app.goo.gl/Z56rNq5JK4LZoyxV6"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17580",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-23T10:33:33+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-23T16:42:49+00:00",
+      "terakhir_dilihat": "2026-12-23T16:42:49+00:00"
+    },
     {
       "id": "5fee26cfe3c2",
       "judul": null,
