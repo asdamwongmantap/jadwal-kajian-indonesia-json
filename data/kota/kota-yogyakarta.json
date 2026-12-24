@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T01:27:44+00:00",
+  "dibuat": "2026-12-24T16:36:32+00:00",
   "wilayah": {
     "kode": "34.71",
     "kabkota": "Kota Yogyakarta",
@@ -8,8 +8,55 @@
     "slug": "kota-yogyakarta",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "d24a3e9f5d99",
+      "judul": null,
+      "tema": null,
+      "kitab": "Zakat",
+      "ustadz": [
+        "Ustadz Dr. Muhammad Abduh Tuasikal"
+      ],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "34.71",
+        "kabkota": "Kota Yogyakarta",
+        "provinsi": "Daerah Istimewa Yogyakarta",
+        "slug": "kota-yogyakarta",
+        "zona_waktu": "WIB"
+      },
+      "mode": "online",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17673",
+          "diteruskan_dari": "Info Kajian UMAT (Ustadz Muhammad Abduh Tuasikal)",
+          "diposting": "2026-12-24T02:27:57+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
     {
       "id": "f2fc3c85a110",
       "judul": "Kajian Kitab Al-Kabair – Dosa Besar Ke-16",
@@ -83,7 +130,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-12-24T01:27:44+00:00"
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
     }
   ]
 }

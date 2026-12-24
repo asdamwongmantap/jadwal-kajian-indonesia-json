@@ -1,0 +1,108 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-24T16:36:32+00:00",
+  "wilayah": {
+    "kode": "32.76",
+    "kabkota": "Kota Depok",
+    "provinsi": "Jawa Barat",
+    "slug": "kota-depok",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 2,
+  "kajian": [
+    {
+      "id": "1f5241b83b4d",
+      "judul": null,
+      "tema": "Kesabaran Allah Ta'ala Terhadap Pendustaan Anak Adam",
+      "kitab": "Ushulul Iman",
+      "ustadz": [
+        "Ustadz Abu Faris Yudi Kurnia, Lc., M.pd."
+      ],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Imam Asy-Syafi'i (mias)",
+        "alamat": "Jl. Raden Saleh, Gg. Persahabatan No.69, Sukmajaya, Depok, GMaps: s.id/miasdepok",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.76",
+        "kabkota": "Kota Depok",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-depok",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17661",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T02:00:05+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
+    {
+      "id": "b76061805c5a",
+      "judul": "Kajian Spesial",
+      "tema": null,
+      "kitab": "Khulashah Ta'zhimil-'Ilmi",
+      "ustadz": [
+        "Ustadz Iswahyudin Al Bimawy, Lc."
+      ],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Ar Riyadh Depok",
+        "alamat": "Jl. Kolintang 2, Mekarjaya, Sukmajaya, Depok 2 Tengah 16411",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.76",
+        "kabkota": "Kota Depok",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-depok",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": "https://youtube.com/@MasjidAr-RiyadhDepok",
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17641",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:44:21+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    }
+  ]
+}

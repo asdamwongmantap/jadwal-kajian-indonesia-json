@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T01:27:44+00:00",
+  "dibuat": "2026-12-24T16:36:32+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,8 +8,55 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "5fe1152f5260",
+      "judul": null,
+      "tema": "Perjuangan Rasulullah Untuk Umatnya",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Chia Rangga Gunawan, BA"
+      ],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Jami' Al Mukhlishin",
+        "alamat": "Jl. Raya Tugu No.37, RT.2/RW.14, Tugu Utara, Kec. Koja, Kota Jkt Utara, Daerah Khusus Ibukota Jakarta 14260",
+        "peta": "https://maps.app.goo.gl/u2jKbhoEk8AAH2QF9"
+      },
+      "wilayah": {
+        "kode": "12.05",
+        "kabkota": "Kabupaten Langkat",
+        "provinsi": "Sumatera Utara",
+        "slug": "kabupaten-langkat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17624",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:28:06+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
     {
       "id": "4bb1993d9698",
       "judul": "Pengajian Kitab Rutin",

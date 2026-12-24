@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T01:27:44+00:00",
+  "dibuat": "2026-12-24T16:36:32+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,8 +8,341 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 10,
   "kajian": [
+    {
+      "id": "ef2d8c1855ca",
+      "judul": "Info Kajian Khusus Muslimah",
+      "tema": "Kitab Fiqih Muamalah BAB Fiqih Jastip",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Kautsar Eka Perkasa Lc."
+      ],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:30",
+        "selesai": "10:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-24T08:30:00+07:00",
+      "tempat": {
+        "nama": "Mesjid Al Mukmin Blok T Dukuh Zamrud-Bekasi",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17630",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:34:08+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
+    {
+      "id": "100ea0f59b72",
+      "judul": "Kajian Tematik Kamis Ke-4",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Sofyan Chalid Ruray Lc."
+      ],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:45",
+        "selesai": "11:15",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-24T09:45:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Muhajirin",
+        "alamat": "Vila Ubud, Purigading, Jatimelati, Bekasi",
+        "peta": "https://maps.app.goo.gl/qzbbpuKAR68KvT6EA?g_st=aw"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17635",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:35:32+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
+    {
+      "id": "1b8cc0bd5f6a",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": true,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Isya",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Jami' Al-Ikhwan",
+        "alamat": "Jl. Kabelmas Raya, RT. 010/030, Kaliabang Tengah, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat 17125",
+        "peta": "https://maps.app.goo.gl/uQZu5Y2D2jv1zdhZ7"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17638",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:36:36+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
+    {
+      "id": "6aae8168b0f2",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": true,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dhuha",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Furqan",
+        "alamat": "Jl. Pulosirih, Taman Galaxy, Pekayon Jaya, Kec. Bekasi Sel., Kota Bekasi, Jawa Barat 17148",
+        "peta": "https://maps.app.goo.gl/5H1jLWQnkuivroPr7"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17631",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:34:25+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
+    {
+      "id": "8d4e48bfe942",
+      "judul": "Kajian Muslimah",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": true,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dhuha",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Muhajirin",
+        "alamat": "Bumi Anggrek Blok MN, Karangsatria, Kec. Tambun Utara, Kota Bekasi, Jawa Barat 17510",
+        "peta": "https://maps.app.goo.gl/hjLDB7KykiLNkFtk6"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17632",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:34:40+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17633",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:34:55+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17634",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:35:11+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
+    {
+      "id": "c25ccf7ccbf0",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": true,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Assalam",
+        "alamat": "Jl. Jatiluhur Raya, Komplek Pengairan Kav. 19, Jakasampurna, Kec. Bekasi Barat, Kota Bekasi, Jawa Barat",
+        "peta": "https://maps.app.goo.gl/YfXhjKAk9F5Zx8gg7"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17636",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:36:05+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
+    {
+      "id": "fcbab15c7643",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": true,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Aminussalam",
+        "alamat": "Jl. Setia 2, Jatiwaringin, Kec. Pondokgede, Kota Bekasi, Jawa Barat 17411",
+        "peta": "https://maps.app.goo.gl/i6FbLU6nHY8KhE3d7"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17637",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:36:20+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
     {
       "id": "fb3a795e9f7b",
       "judul": null,

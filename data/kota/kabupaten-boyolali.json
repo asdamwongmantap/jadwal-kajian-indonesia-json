@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T01:27:44+00:00",
+  "dibuat": "2026-12-24T16:36:32+00:00",
   "wilayah": {
     "kode": "33.09",
     "kabkota": "Kabupaten Boyolali",
@@ -8,8 +8,55 @@
     "slug": "kabupaten-boyolali",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "010c3aeba53e",
+      "judul": "Kajian Rutin di Masjid Smpqt Al Huda",
+      "tema": null,
+      "kitab": "Arbain Nawawi",
+      "ustadz": [
+        "Ustadz Abdurrozaq"
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": "Setiap Hari Kamis",
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Kampus SMPTQ Al Huda",
+        "alamat": "Kismoyoso, Ngemplak, Boyolali",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "33.09",
+        "kabkota": "Kabupaten Boyolali",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-boyolali",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17651",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-24T01:50:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
+      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+    },
     {
       "id": "6219050a8d93",
       "judul": "Kajian Rutin di Masjid Smpqt Al Huda",
