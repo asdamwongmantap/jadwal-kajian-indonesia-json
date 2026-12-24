@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-24T01:27:44+00:00",
+  "wilayah": {
+    "kode": "35.15",
+    "kabkota": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "slug": "kabupaten-sidoarjo",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "f04e921eb7db",
+      "judul": null,
+      "tema": "Jangan Latah, Jaga Aqidah",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ammi Nur Baits, S.T., B.A."
+      ],
+      "tanggal": "2026-12-24",
+      "tanggal_perkiraan": false,
+      "hari": "Kamis",
+      "rutin": null,
+      "waktu": {
+        "mulai": "04:52",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-24T04:52:00+07:00",
+      "tempat": {
+        "nama": "Masjid Nurussunnah - Perum Bangah Jaya Indah Kav POLDA Sidoarjo",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/NtydYwNfpcUVFNC49"
+      },
+      "wilayah": {
+        "kode": "35.15",
+        "kabkota": "Kabupaten Sidoarjo",
+        "provinsi": "Jawa Timur",
+        "slug": "kabupaten-sidoarjo",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17617",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-23T22:06:22+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T01:27:44+00:00",
+      "terakhir_dilihat": "2026-12-24T01:27:44+00:00"
+    }
+  ]
+}

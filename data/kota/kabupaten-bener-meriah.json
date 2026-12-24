@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-24T01:27:44+00:00",
+  "wilayah": {
+    "kode": "11.17",
+    "kabkota": "Kabupaten Bener Meriah",
+    "provinsi": "Aceh",
+    "slug": "kabupaten-bener-meriah",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "3106e0c37244",
+      "judul": null,
+      "tema": "Kitabul Jami': Agama Adalah Nasihat (Bagian Ke-2)",
+      "kitab": "Umdatul Ahkam: Amalan-Amalan Haji pada 10 Dzulhijjah",
+      "ustadz": [
+        "Ustadz Abu Ilyas Supandi, C.CAL."
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": null,
+      "rutin": "Rutin Setiap Pekan",
+      "waktu": {
+        "mulai": "19:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Ar-Ridho Bukit Kencana Jaya",
+        "alamat": "Perumahan Bukit Kencana Jaya, Kelurahan Meteseh, Kecamatan Tembalang",
+        "peta": "https://maps.app.goo.gl/MtmS6WMjTZpai8fN9"
+      },
+      "wilayah": {
+        "kode": "11.17",
+        "kabkota": "Kabupaten Bener Meriah",
+        "provinsi": "Aceh",
+        "slug": "kabupaten-bener-meriah",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "ikhwan",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17616",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-23T22:06:22+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-24T01:27:44+00:00",
+      "terakhir_dilihat": "2026-12-24T01:27:44+00:00"
+    }
+  ]
+}

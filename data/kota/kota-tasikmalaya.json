@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-23T16:42:49+00:00",
+  "dibuat": "2026-12-24T01:27:44+00:00",
   "wilayah": {
     "kode": "32.78",
     "kabkota": "Kota Tasikmalaya",
@@ -8,55 +8,8 @@
     "slug": "kota-tasikmalaya",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "bfbbd8c6bf61",
-      "judul": "Kajian Islam Ilmiah Masjid Al Hambra",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ali Nurjani, Lc., M.Pd."
-      ],
-      "tanggal": "2026-12-23",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "18:30",
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-23T18:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Jami' Al Hambra",
-        "alamat": "Perumahan Andalusia Garden 2 & 3, Kec. Mangkubumi, Kota Tasikmalaya",
-        "peta": "https://maps.app.goo.gl/uovKaHSa5dPRpTP79"
-      },
-      "wilayah": {
-        "kode": "32.78",
-        "kabkota": "Kota Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17609",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-23T10:52:22+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-23T16:42:49+00:00",
-      "terakhir_dilihat": "2026-12-23T16:42:49+00:00"
-    },
     {
       "id": "8f6ab0f290b3",
       "judul": "Info Kajian Masjid Istiqomah 2 Smk Mjps Tasikmalaya",

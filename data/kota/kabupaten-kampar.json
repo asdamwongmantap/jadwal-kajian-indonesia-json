@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-23T16:42:49+00:00",
+  "dibuat": "2026-12-24T01:27:44+00:00",
   "wilayah": {
     "kode": "14.01",
     "kabkota": "Kabupaten Kampar",
@@ -8,19 +8,19 @@
     "slug": "kabupaten-kampar",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 3,
   "kajian": [
     {
-      "id": "8d253c0231c5",
-      "judul": "Kajian Rabu Malam",
-      "tema": "Tak Selamat Sendiri",
+      "id": "2d911c2b4038",
+      "judul": "Kajian Islam Kamis Malam Pekan 4",
+      "tema": "Fiqih Kontemporer",
       "kitab": null,
       "ustadz": [
-        "Dr. Dasman Yahya Ma'ali, Lc., MA."
+        "Ustadz Dr. Helmi Basri, Lc., MA."
       ],
-      "tanggal": "2026-12-23",
+      "tanggal": "2026-12-24",
       "tanggal_perkiraan": false,
-      "hari": "Rabu",
+      "hari": "Kamis",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -31,9 +31,9 @@
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Ukasyah bin Mikhsan",
-        "alamat": "Dusun IV Pinatan Desa Kampar - Kab. Kampar",
-        "peta": null
+        "nama": "Masjid Raya MUHAMMADIYAH",
+        "alamat": "Bangkinang - Kampar",
+        "peta": "https://g.co/kgs/oasfKp"
       },
       "wilayah": {
         "kode": "14.01",
@@ -43,66 +43,19 @@
         "zona_waktu": "WIB"
       },
       "mode": "hybrid",
-      "streaming": null,
+      "streaming": "https://c2.siar.us/public/robbani",
       "peserta": "umum",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17591",
+          "url": "https://t.me/jadwalkajiansunnah/17622",
           "diteruskan_dari": null,
-          "diposting": "2026-12-23T10:39:57+00:00"
+          "diposting": "2026-12-24T01:26:41+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-23T16:42:49+00:00",
-      "terakhir_dilihat": "2026-12-23T16:42:49+00:00"
-    },
-    {
-      "id": "d6ae348d0026",
-      "judul": "Kajian Ilmiah Islam",
-      "tema": "Fiqh Do'a dan Dzikir",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Zamzami Juned, Lc."
-      ],
-      "tanggal": "2026-12-23",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Syuhada' Air Tiris Kampar Riau",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "14.01",
-        "kabkota": "Kabupaten Kampar",
-        "provinsi": "Riau",
-        "slug": "kabupaten-kampar",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17589",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-23T10:39:17+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-23T16:42:49+00:00",
-      "terakhir_dilihat": "2026-12-23T16:42:49+00:00"
+      "pertama_dilihat": "2026-12-24T01:27:44+00:00",
+      "terakhir_dilihat": "2026-12-24T01:27:44+00:00"
     },
     {
       "id": "53bea50179eb",
@@ -196,7 +149,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-23T16:42:49+00:00",
-      "terakhir_dilihat": "2026-12-23T16:42:49+00:00"
+      "terakhir_dilihat": "2026-12-24T01:27:44+00:00"
     }
   ]
 }

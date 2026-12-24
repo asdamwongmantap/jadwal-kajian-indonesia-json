@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-23T16:42:49+00:00",
+  "dibuat": "2026-12-24T01:27:44+00:00",
   "wilayah": {
     "kode": "52.71",
     "kabkota": "Kota Mataram",
@@ -11,17 +11,17 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "b006e9f663e7",
+      "id": "2dc3064b3c45",
       "judul": "Kajian Kitab Rutin Pekanan",
-      "tema": "Kitab Tauhid",
+      "tema": "Sirah",
       "kitab": "Rutin Pekanan",
       "ustadz": [
-        "1 Ustadz Jamaluddin, Lc.",
-        "2 Ustadz Hakam Abdurrahman bin Hizam, Lc."
+        "1 Ustadz Hakam bin Abdurrahman bin Hizam, Lc. . LIBUR",
+        "2 Ustadz Mufy Hanif Thalib, Lc."
       ],
-      "tanggal": "2026-12-23",
+      "tanggal": "2026-12-24",
       "tanggal_perkiraan": false,
-      "hari": "Rabu",
+      "hari": "Kamis",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -32,8 +32,8 @@
       "zona_waktu": "WITA",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Islamic Center Masjid 'Aisyah",
-        "alamat": "Jln. Soromandi no.01 Lawata - Mataram - Lombok - NTB",
+        "nama": "Masjid Al-Hidayah Otak Desa Ampenan",
+        "alamat": null,
         "peta": null
       },
       "wilayah": {
@@ -50,13 +50,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17607",
+          "url": "https://t.me/jadwalkajiansunnah/17619",
           "diteruskan_dari": null,
-          "diposting": "2026-12-23T10:50:06+00:00"
+          "diposting": "2026-12-23T22:08:22+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-23T16:42:49+00:00",
-      "terakhir_dilihat": "2026-12-23T16:42:49+00:00"
+      "pertama_dilihat": "2026-12-24T01:27:44+00:00",
+      "terakhir_dilihat": "2026-12-24T01:27:44+00:00"
     }
   ]
 }

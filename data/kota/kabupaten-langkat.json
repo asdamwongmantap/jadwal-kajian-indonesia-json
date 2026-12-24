@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-23T16:42:49+00:00",
+  "dibuat": "2026-12-24T01:27:44+00:00",
   "wilayah": {
     "kode": "12.05",
     "kabkota": "Kabupaten Langkat",
@@ -8,103 +8,8 @@
     "slug": "kabupaten-langkat",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "69ca28b6bb76",
-      "judul": "Kajian Ilmiah Islamiah",
-      "tema": "Silsilah Arba'inaat, Hadits Ke 25 \"Adab Menuntut 'Ilmu",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ahmad Tonarih Al Atsary Hafidzohullah"
-      ],
-      "tanggal": "2026-12-23",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Izzuddin Al Qossam",
-        "alamat": "Markaz 1 Ma'had Minhajul Muslim",
-        "peta": "https://maps.app.goo.gl/wGnVmRddpMAhU4XA8*"
-      },
-      "wilayah": {
-        "kode": "12.05",
-        "kabkota": "Kabupaten Langkat",
-        "provinsi": "Sumatera Utara",
-        "slug": "kabupaten-langkat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17611",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-23T10:53:48+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-23T16:42:49+00:00",
-      "terakhir_dilihat": "2026-12-23T16:42:49+00:00"
-    },
-    {
-      "id": "8ddd58ee178c",
-      "judul": "Info Kajian Rutin Rabu Malam",
-      "tema": null,
-      "kitab": "Syarah Riyadhus Sholihin Karya Al Imam An-Nawawi Rahimahullah",
-      "ustadz": [
-        "Ustadz Ruslan Zuardi, Lc. MA.",
-        "Alumni Universitas Madinah, Mudir RJIC Pekanbaru & Pengisi Kajian Di Ashiil TV"
-      ],
-      "tanggal": "2026-12-23",
-      "tanggal_perkiraan": true,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Abu Bakar Ash-Shiddiq",
-        "alamat": "Jl. Soekarno-Hatta Gg. Pelita Labuhbaru Barat kec. Payung Sekaki",
-        "peta": "https://maps.app.goo.gl/x1bfxMq37zetS5UH9"
-      },
-      "wilayah": {
-        "kode": "12.05",
-        "kabkota": "Kabupaten Langkat",
-        "provinsi": "Sumatera Utara",
-        "slug": "kabupaten-langkat",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": null,
-      "peserta": "ikhwan",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17587",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-23T10:38:38+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-23T16:42:49+00:00",
-      "terakhir_dilihat": "2026-12-23T16:42:49+00:00"
-    },
     {
       "id": "4bb1993d9698",
       "judul": "Pengajian Kitab Rutin",
