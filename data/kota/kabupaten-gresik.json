@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T16:36:32+00:00",
+  "dibuat": "2026-12-25T01:19:32+00:00",
   "wilayah": {
     "kode": "35.25",
     "kabkota": "Kabupaten Gresik",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-gresik",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "1fe92ecd910e",
-      "judul": null,
-      "tema": "Bahjatun Nadzirin Syarah Riyadush Shalihin: Bab Al-Muraqabah",
-      "kitab": "Al Wajiz",
-      "ustadz": [
-        "Ustadz Ahmad Sabiq, Lc."
-      ],
-      "tanggal": "2026-12-24",
-      "tanggal_perkiraan": false,
-      "hari": "Kamis",
-      "rutin": null,
-      "waktu": {
-        "mulai": "04:52",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-24T04:52:00+07:00",
-      "tempat": {
-        "nama": "Musholla Sabilillah",
-        "alamat": "Sedagaran, Sidayu, Gresik",
-        "peta": "https://maps.app.goo.gl/RXg7su8zAzGKbk4T8"
-      },
-      "wilayah": {
-        "kode": "35.25",
-        "kabkota": "Kabupaten Gresik",
-        "provinsi": "Jawa Timur",
-        "slug": "kabupaten-gresik",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "ikhwan",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17615",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-23T22:06:21+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-24T01:27:44+00:00",
-      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
-    },
     {
       "id": "f8a62688c7fc",
       "judul": null,

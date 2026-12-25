@@ -1,57 +1,88 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T16:36:32+00:00",
+  "dibuat": "2026-12-25T01:19:32+00:00",
   "wilayah": null,
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
     {
-      "id": "78cc40adb078",
+      "id": "cee32c104e29",
       "judul": null,
-      "tema": "Kitab Tafsir Ibnu Katsir",
+      "tema": null,
       "kitab": null,
-      "ustadz": [
-        "Ustadz Ahmad Jamil",
-        "Kitab Tafsir Ibnu Katsir"
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Sabtu",
-      "rutin": "Setiap hari Sabtu",
+      "ustadz": [],
+      "tanggal": "2026-12-25",
+      "tanggal_perkiraan": true,
+      "hari": "Jumat",
+      "rutin": null,
       "waktu": {
-        "mulai": null,
+        "mulai": "11:52",
         "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
+        "acuan_shalat": null,
+        "relasi": null
       },
       "zona_waktu": "WIB",
       "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Al Hikmah",
-        "alamat": "Perum. BP Wetan, bit.ly/alhikmahgresik",
+        "nama": "Masjid Soleh Hawa",
+        "alamat": null,
         "peta": null
       },
       "wilayah": null,
       "mode": "offline",
       "streaming": null,
-      "peserta": "umum",
+      "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13633",
-          "diteruskan_dari": "Gresik Mengaji",
-          "diposting": "2026-10-31T04:01:06+00:00"
-        },
+          "url": "https://t.me/jadwalkajiansunnah/17728",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-25T01:06:30+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-25T01:19:32+00:00",
+      "terakhir_dilihat": "2026-12-25T01:19:32+00:00"
+    },
+    {
+      "id": "09a60d74db03",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Muhammad Saleh Balfas, B.A."
+      ],
+      "tanggal": "2026-12-25",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Jami Al-Mubarak",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": null,
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/14228",
-          "diteruskan_dari": "Gresik Mengaji",
-          "diposting": "2026-11-07T05:47:46+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17700",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-25T00:47:46+00:00"
         }
       ],
-      "pertama_dilihat": "2026-10-31T15:23:03+00:00",
-      "terakhir_dilihat": "2026-11-09T00:54:26+00:00"
+      "pertama_dilihat": "2026-12-25T01:19:32+00:00",
+      "terakhir_dilihat": "2026-12-25T01:19:32+00:00"
     }
   ]
 }

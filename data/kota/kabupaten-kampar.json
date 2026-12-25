@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T16:36:32+00:00",
+  "dibuat": "2026-12-25T01:19:32+00:00",
   "wilayah": {
     "kode": "14.01",
     "kabkota": "Kabupaten Kampar",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-kampar",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "2d911c2b4038",
-      "judul": "Kajian Islam Kamis Malam Pekan 4",
-      "tema": "Fiqih Kontemporer",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Dr. Helmi Basri, Lc., MA."
-      ],
-      "tanggal": "2026-12-24",
-      "tanggal_perkiraan": false,
-      "hari": "Kamis",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Raya MUHAMMADIYAH",
-        "alamat": "Bangkinang - Kampar",
-        "peta": "https://g.co/kgs/oasfKp"
-      },
-      "wilayah": {
-        "kode": "14.01",
-        "kabkota": "Kabupaten Kampar",
-        "provinsi": "Riau",
-        "slug": "kabupaten-kampar",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": "https://c2.siar.us/public/robbani",
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17622",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-24T01:26:41+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-24T01:27:44+00:00",
-      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
-    },
     {
       "id": "53bea50179eb",
       "judul": null,
@@ -149,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-23T16:42:49+00:00",
-      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+      "terakhir_dilihat": "2026-12-25T01:19:32+00:00"
     }
   ]
 }

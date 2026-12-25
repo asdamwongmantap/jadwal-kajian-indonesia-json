@@ -1,49 +1,90 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T16:36:32+00:00",
+  "dibuat": "2026-12-25T01:19:32+00:00",
   "wilayah": null,
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
     {
-      "id": "2824b6d2b61b",
-      "judul": null,
+      "id": "51380d393b5e",
+      "judul": "KAJIAN TEMATIK UNTUK UMUM In syaaAllah",
       "tema": null,
-      "kitab": "Menghidupkan Sunnah-Sunnah yang Terlupakan",
+      "kitab": null,
       "ustadz": [
-        "Ustadz Khalid Basalamah"
+        "Ustadz Abu Ibrahim Yami Cahyanto, Lc."
       ],
-      "tanggal": "2026-12-24",
+      "tanggal": "2026-12-25",
       "tanggal_perkiraan": false,
-      "hari": "Kamis",
+      "hari": "Jumat",
       "rutin": null,
       "waktu": {
-        "mulai": "12:30",
-        "selesai": "13:30",
-        "acuan_shalat": null,
-        "relasi": null
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-24T12:30:00+07:00",
+      "mulai_iso": null,
       "tempat": {
         "nama": null,
         "alamat": null,
-        "peta": null
+        "peta": "https://bit.ly/masjidashshaff-googlemaps"
       },
       "wilayah": null,
       "mode": "online",
-      "streaming": null,
+      "streaming": "https://youtube.com/masjidashshaff",
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17706",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-25T00:52:56+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-25T01:19:32+00:00",
+      "terakhir_dilihat": "2026-12-25T01:19:32+00:00"
+    },
+    {
+      "id": "d31e5ce98c31",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ahmad Rasyid Bazher"
+      ],
+      "tanggal": "2026-12-25",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": null,
+        "alamat": null,
+        "peta": "https://bit.ly/masjidashshaff-googlemaps"
+      },
+      "wilayah": null,
+      "mode": "online",
+      "streaming": "https://youtube.com/masjidashshaff",
       "peserta": null,
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17672",
-          "diteruskan_dari": "Khalid Basalamah Official",
-          "diposting": "2026-12-24T02:27:17+00:00"
+          "url": "https://t.me/jadwalkajiansunnah/17715",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-25T00:59:17+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
-      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+      "pertama_dilihat": "2026-12-25T01:19:32+00:00",
+      "terakhir_dilihat": "2026-12-25T01:19:32+00:00"
     }
   ]
 }

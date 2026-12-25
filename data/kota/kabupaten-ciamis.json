@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-24T16:36:32+00:00",
+  "dibuat": "2026-12-25T01:19:32+00:00",
   "wilayah": {
     "kode": "32.07",
     "kabkota": "Kabupaten Ciamis",
@@ -8,102 +8,8 @@
     "slug": "kabupaten-ciamis",
     "zona_waktu": "WIB"
   },
-  "jumlah": 7,
+  "jumlah": 5,
   "kajian": [
-    {
-      "id": "773f3575961c",
-      "judul": "Kajian Bersama Santri Rtq Mgi Kawali - Kajian Pekanan",
-      "tema": "Kajian Sirah Nabawiyah",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Rizal Arifin"
-      ],
-      "tanggal": "2026-12-24",
-      "tanggal_perkiraan": false,
-      "hari": "Kamis",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Gedung RTQ Kawali",
-        "alamat": "Dusun Kilayugung RT/RW 01/01 Desa Kawalimukti Kecamatan Kawali",
-        "peta": "https://maps.app.goo.gl/2eQJFAYogbF13rFG7"
-      },
-      "wilayah": {
-        "kode": "32.07",
-        "kabkota": "Kabupaten Ciamis",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-ciamis",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17659",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-24T01:59:32+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
-      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
-    },
-    {
-      "id": "f981a86e1387",
-      "judul": "Kajian Pekanan",
-      "tema": null,
-      "kitab": "Durusulughah Al Arobiyyah",
-      "ustadz": [
-        "Ustadz Asep Deni Lc, MPd"
-      ],
-      "tanggal": "2026-12-24",
-      "tanggal_perkiraan": false,
-      "hari": "Kamis",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Barokah × Forkalam Ciamis",
-        "alamat": "InsyaaAllah",
-        "peta": "https://maps.app.goo.gl/kZfTmPtSXD5snYpN8?g_st=aw"
-      },
-      "wilayah": {
-        "kode": "32.07",
-        "kabkota": "Kabupaten Ciamis",
-        "provinsi": "Jawa Barat",
-        "slug": "kabupaten-ciamis",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17687",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-24T03:06:42+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-24T16:36:32+00:00",
-      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
-    },
     {
       "id": "3e3b3af4536b",
       "judul": "Ta'lim Jum'at Pagi",
