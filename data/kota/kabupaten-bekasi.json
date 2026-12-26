@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-26T01:10:32+00:00",
+  "dibuat": "2026-12-26T15:44:49+00:00",
   "wilayah": {
     "kode": "32.16",
     "kabkota": "Kabupaten Bekasi",
@@ -8,8 +8,98 @@
     "slug": "kabupaten-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "5b35b74f4543",
+      "judul": "Kajian Islam Al Adab",
+      "tema": null,
+      "kitab": "Riyadush Shalihin",
+      "ustadz": [],
+      "tanggal": "2026-12-26",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "09:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-26T09:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid AL ADAB",
+        "alamat": "Lingkungan AL ADAB Islamic School, Kp. Kandang RT003/006, Desa Sukaraya, Kec Karang Bahagia, Bekasi",
+        "peta": "https://goo.gl/maps/RQNMZv7pYBRjTN4v6"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17764",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-26T02:03:00+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-26T15:44:49+00:00",
+      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+    },
+    {
+      "id": "5138b2755a33",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-26",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al-Jihad Cikarang Baru (MAJ)",
+        "alamat": "Jalan Beruang X Blok G, Jayamukti. Cikarang Pusat, Kab. Bekasi",
+        "peta": "https://maps.app.goo.gl/pi36r"
+      },
+      "wilayah": {
+        "kode": "32.16",
+        "kabkota": "Kabupaten Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17762",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-26T02:01:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-26T15:44:49+00:00",
+      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+    },
     {
       "id": "5fee26cfe3c2",
       "judul": null,

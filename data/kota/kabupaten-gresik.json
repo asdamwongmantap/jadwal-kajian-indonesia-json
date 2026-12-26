@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-26T01:10:32+00:00",
+  "dibuat": "2026-12-26T15:44:49+00:00",
   "wilayah": {
     "kode": "35.25",
     "kabkota": "Kabupaten Gresik",
@@ -8,8 +8,55 @@
     "slug": "kabupaten-gresik",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
+    {
+      "id": "7848095a8b58",
+      "judul": null,
+      "tema": "Tafsir Ibnu Katsir",
+      "kitab": "Durusul Lughah",
+      "ustadz": [
+        "Ustadz DR. Syafiq Riza Basalamah, MA."
+      ],
+      "tanggal": "2026-12-26",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "06:00",
+        "selesai": "07:30",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-26T06:00:00+07:00",
+      "tempat": {
+        "nama": "Musholla Al Burhan",
+        "alamat": "Poros Banjarsari Suci, Manyar, Gresik",
+        "peta": "https://maps.app.goo.gl/s4SagLSnYHfCW4Bj8"
+      },
+      "wilayah": {
+        "kode": "35.25",
+        "kabkota": "Kabupaten Gresik",
+        "provinsi": "Jawa Timur",
+        "slug": "kabupaten-gresik",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17742",
+          "diteruskan_dari": "Gresik Mengaji",
+          "diposting": "2026-12-26T01:41:41+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-26T15:44:49+00:00",
+      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+    },
     {
       "id": "f8a62688c7fc",
       "judul": null,

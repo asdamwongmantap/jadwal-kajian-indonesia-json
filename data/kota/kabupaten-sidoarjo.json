@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-26T15:44:49+00:00",
+  "wilayah": {
+    "kode": "35.15",
+    "kabkota": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "slug": "kabupaten-sidoarjo",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "4d8ed3360b70",
+      "judul": null,
+      "tema": "Tafsir as Sa'dy",
+      "kitab": "Tauhid",
+      "ustadz": [
+        "Ustadz Nafi' Abu Faruq"
+      ],
+      "tanggal": "2026-12-26",
+      "tanggal_perkiraan": false,
+      "hari": "Sabtu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-26T08:00:00+07:00",
+      "tempat": {
+        "nama": "Langgar Kidul al-Muhajirin - Taman Suko Asri 2 Blok I",
+        "alamat": "Dusun Legok, Suko, Sukodono, Sidoarjo",
+        "peta": "https://maps.app.goo.gl/ZSSP3eAPRBaEK3r58"
+      },
+      "wilayah": {
+        "kode": "35.15",
+        "kabkota": "Kabupaten Sidoarjo",
+        "provinsi": "Jawa Timur",
+        "slug": "kabupaten-sidoarjo",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17737",
+          "diteruskan_dari": "Surabaya Mengaji",
+          "diposting": "2026-12-26T01:37:10+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-26T15:44:49+00:00",
+      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+    }
+  ]
+}

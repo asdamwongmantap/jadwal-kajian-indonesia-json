@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-26T15:44:49+00:00",
+  "wilayah": {
+    "kode": "32.06",
+    "kabkota": "Kabupaten Tasikmalaya",
+    "provinsi": "Jawa Barat",
+    "slug": "kabupaten-tasikmalaya",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "2cb289195e80",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Muhammad Haziem.,S.Pd.I., [Pendidik Ma'had Ihya As Sunnah Kota Tasikmalaya & Pemateri Kajian Islam Ilmiah]"
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": "Setiap Malam Ahad",
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Mutaqin",
+        "alamat": "Jl Raya Timur Cikiray Singaparna Kab Tasikmalaya Belakang Rabani",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.06",
+        "kabkota": "Kabupaten Tasikmalaya",
+        "provinsi": "Jawa Barat",
+        "slug": "kabupaten-tasikmalaya",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "ikhwan",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17766",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-26T02:03:45+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-26T15:44:49+00:00",
+      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+    }
+  ]
+}
