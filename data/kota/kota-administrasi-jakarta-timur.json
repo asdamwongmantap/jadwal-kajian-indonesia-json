@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-25T16:40:09+00:00",
+  "dibuat": "2026-12-26T01:10:32+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,102 +8,8 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "ca9aee611bea",
-      "judul": null,
-      "tema": "Hadits Arbain, Hadits yang ke 33",
-      "kitab": null,
-      "ustadz": [
-        "Ustadzah Sumayya Baabduh, Lc., M.M."
-      ],
-      "tanggal": "2026-12-25",
-      "tanggal_perkiraan": true,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": "16:00",
-        "selesai": "17:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Istiqomah",
-        "alamat": "Jl. Dermaga Kav. Pengadilan Blok D No.26. Duren Sawit Jakarta Timur",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.75",
-        "kabkota": "Kota Administrasi Jakarta Timur",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-timur",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17693",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-25T00:44:07+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-25T01:19:32+00:00",
-      "terakhir_dilihat": "2026-12-25T16:40:09+00:00"
-    },
-    {
-      "id": "346bdecb57e7",
-      "judul": "Info Kajian Rutin Masjid Soleh Hawa",
-      "tema": "Sirah Nabawiyah",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Gigih Surya Nugraha, S.H."
-      ],
-      "tanggal": "2026-12-25",
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Soleh Hawa",
-        "alamat": "Jl. Raya Ceger No.3, RT.005/001 Ceger, Cipayung, Jakarta Timur",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "31.75",
-        "kabkota": "Kota Administrasi Jakarta Timur",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-timur",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17729",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-25T01:06:56+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-25T01:19:32+00:00",
-      "terakhir_dilihat": "2026-12-25T16:40:09+00:00"
-    },
     {
       "id": "cde0f69f5577",
       "judul": null,
