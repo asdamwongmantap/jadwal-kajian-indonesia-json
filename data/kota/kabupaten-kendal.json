@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-27T16:19:59+00:00",
+  "wilayah": {
+    "kode": "33.24",
+    "kabkota": "Kabupaten Kendal",
+    "provinsi": "Jawa Tengah",
+    "slug": "kabupaten-kendal",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "daef88520850",
+      "judul": null,
+      "tema": "Tafsir Ibnu Katsir",
+      "kitab": "Ighatsatul Lahfan fi Mashayidisy Syaithan",
+      "ustadz": [
+        "Ustadz Abu Yahya Rohmanto"
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": null,
+      "rutin": "Rutin Setiap Pekan Keempat",
+      "waktu": {
+        "mulai": "16:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Mu'adz bin Jabal",
+        "alamat": "Belakang RM Bebek Landung, Krajan Tengah, Meteseh, Kecamatan Boja, Kabupaten Kendal (Sebelah Pom Bensin Meteseh)",
+        "peta": "https://maps.app.goo.gl/Rm6yZWrWU3eS8SZy6"
+      },
+      "wilayah": {
+        "kode": "33.24",
+        "kabkota": "Kabupaten Kendal",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-kendal",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17807",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-27T00:47:25+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-27T16:19:59+00:00",
+      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
+    }
+  ]
+}

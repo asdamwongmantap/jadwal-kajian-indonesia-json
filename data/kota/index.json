@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T00:46:25+00:00",
+  "dibuat": "2026-12-27T16:19:59+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -31,7 +31,7 @@
       "kabkota": "Kabupaten Bener Meriah",
       "provinsi": "Aceh",
       "kode": "11.17",
-      "jumlah": 1,
+      "jumlah": 2,
       "file": "kota/kabupaten-bener-meriah.json"
     },
     {
@@ -67,12 +67,28 @@
       "file": "kota/kabupaten-gowa.json"
     },
     {
+      "slug": "kabupaten-gresik",
+      "kabkota": "Kabupaten Gresik",
+      "provinsi": "Jawa Timur",
+      "kode": "35.25",
+      "jumlah": 2,
+      "file": "kota/kabupaten-gresik.json"
+    },
+    {
       "slug": "kabupaten-kampar",
       "kabkota": "Kabupaten Kampar",
       "provinsi": "Riau",
       "kode": "14.01",
-      "jumlah": 2,
+      "jumlah": 3,
       "file": "kota/kabupaten-kampar.json"
+    },
+    {
+      "slug": "kabupaten-kendal",
+      "kabkota": "Kabupaten Kendal",
+      "provinsi": "Jawa Tengah",
+      "kode": "33.24",
+      "jumlah": 1,
+      "file": "kota/kabupaten-kendal.json"
     },
     {
       "slug": "kabupaten-langkat",
@@ -89,6 +105,30 @@
       "kode": "11.07",
       "jumlah": 3,
       "file": "kota/kabupaten-pidie.json"
+    },
+    {
+      "slug": "kabupaten-semarang",
+      "kabkota": "Kabupaten Semarang",
+      "provinsi": "Jawa Tengah",
+      "kode": "33.22",
+      "jumlah": 1,
+      "file": "kota/kabupaten-semarang.json"
+    },
+    {
+      "slug": "kabupaten-sidoarjo",
+      "kabkota": "Kabupaten Sidoarjo",
+      "provinsi": "Jawa Timur",
+      "kode": "35.15",
+      "jumlah": 1,
+      "file": "kota/kabupaten-sidoarjo.json"
+    },
+    {
+      "slug": "kabupaten-sleman",
+      "kabkota": "Kabupaten Sleman",
+      "provinsi": "Daerah Istimewa Yogyakarta",
+      "kode": "34.04",
+      "jumlah": 1,
+      "file": "kota/kabupaten-sleman.json"
     },
     {
       "slug": "kabupaten-tasikmalaya",
@@ -111,7 +151,7 @@
       "kabkota": "Kota Administrasi Jakarta Timur",
       "provinsi": "Daerah Khusus Ibukota Jakarta",
       "kode": "31.75",
-      "jumlah": 2,
+      "jumlah": 4,
       "file": "kota/kota-administrasi-jakarta-timur.json"
     },
     {
@@ -127,7 +167,7 @@
       "kabkota": "Kota Bandar Lampung",
       "provinsi": "Lampung",
       "kode": "18.71",
-      "jumlah": 5,
+      "jumlah": 6,
       "file": "kota/kota-bandar-lampung.json"
     },
     {
@@ -155,6 +195,14 @@
       "file": "kota/kota-bogor.json"
     },
     {
+      "slug": "kota-depok",
+      "kabkota": "Kota Depok",
+      "provinsi": "Jawa Barat",
+      "kode": "32.76",
+      "jumlah": 1,
+      "file": "kota/kota-depok.json"
+    },
+    {
       "slug": "kota-jambi",
       "kabkota": "Kota Jambi",
       "provinsi": "Jambi",
@@ -171,6 +219,14 @@
       "file": "kota/kota-makassar.json"
     },
     {
+      "slug": "kota-mataram",
+      "kabkota": "Kota Mataram",
+      "provinsi": "Nusa Tenggara Barat",
+      "kode": "52.71",
+      "jumlah": 1,
+      "file": "kota/kota-mataram.json"
+    },
+    {
       "slug": "kota-parepare",
       "kabkota": "Kota Parepare",
       "provinsi": "Sulawesi Selatan",
@@ -183,8 +239,16 @@
       "kabkota": "Kota Pekanbaru",
       "provinsi": "Riau",
       "kode": "14.71",
-      "jumlah": 9,
+      "jumlah": 10,
       "file": "kota/kota-pekanbaru.json"
+    },
+    {
+      "slug": "kota-semarang",
+      "kabkota": "Kota Semarang",
+      "provinsi": "Jawa Tengah",
+      "kode": "33.74",
+      "jumlah": 3,
+      "file": "kota/kota-semarang.json"
     },
     {
       "slug": "kota-surakarta",
