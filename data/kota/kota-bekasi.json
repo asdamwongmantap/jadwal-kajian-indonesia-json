@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-26T15:44:49+00:00",
+  "dibuat": "2026-12-27T00:46:25+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,7 +8,7 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 3,
   "kajian": [
     {
       "id": "cde043c85167",
@@ -55,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-25T16:40:09+00:00",
-      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+      "terakhir_dilihat": "2026-12-27T00:46:25+00:00"
     },
     {
       "id": "fb3a795e9f7b",
@@ -103,53 +103,6 @@
       ],
       "pertama_dilihat": "2026-11-27T19:03:05+00:00",
       "terakhir_dilihat": "2026-11-27T19:03:05+00:00"
-    },
-    {
-      "id": "df2e2cfe44e2",
-      "judul": null,
-      "tema": "Kitab 101 Permasalahan Wanita, Sudah bershalawat hari ini ?",
-      "kitab": "Mulia Dengan Manhaj Salaf",
-      "ustadz": [
-        "Ustadz Azhar Khalib Bin Seff, M.A."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": "》Waktu : 09.00 – Selesai (setiap Rabu ke 2) (khusus akhwat)",
-      "waktu": {
-        "mulai": "08:30",
-        "selesai": "10:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Baiturrahman (BAISR)",
-        "alamat": "(Perumahan Sakura Regency Bumi Asih Indah), Jl. Bunga Sakura Utama No.4, Jatirasa, Kec. Jatiasih, Kota Bekasi",
-        "peta": "https://maps.app.goo.gl/Tr87cJHRYv9PpxoC9"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/14587",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-10T21:19:44+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-11T01:14:09+00:00",
-      "terakhir_dilihat": "2026-11-11T01:14:09+00:00"
     },
     {
       "id": "e43148d193a3",

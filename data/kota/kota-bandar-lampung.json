@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-26T15:44:49+00:00",
+  "dibuat": "2026-12-27T00:46:25+00:00",
   "wilayah": {
     "kode": "18.71",
     "kabkota": "Kota Bandar Lampung",
@@ -8,7 +8,7 @@
     "slug": "kota-bandar-lampung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 6,
+  "jumlah": 5,
   "kajian": [
     {
       "id": "6d2042f40398",
@@ -212,7 +212,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-11T13:05:01+00:00",
-      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+      "terakhir_dilihat": "2026-12-27T00:46:25+00:00"
     },
     {
       "id": "1dc35fb031dc",
@@ -280,82 +280,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-14T14:33:27+00:00",
-      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
-    },
-    {
-      "id": "27fbd2d8d45f",
-      "judul": "Kajian Rutin Kitab Tafsir Al-Qur'an",
-      "tema": "Hadirilah Kajian Rutin Kitab Tafsir Al-Qur'an",
-      "kitab": "Tafsir Al Muyassar",
-      "ustadz": [
-        "Ustadz Abdullah Furqon"
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": "Setiap hari Senin, Bada Magrib",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Hayah",
-        "alamat": "Jl. Z.A Pagar Alam, Gedung Meneng - Bandar Lampung, (Masuk melalui pintu gerbang SMP Islam Mumtaz)",
-        "peta": "https://goo.gl/maps/TUp1W1Jw8by"
-      },
-      "wilayah": {
-        "kode": "18.71",
-        "kabkota": "Kota Bandar Lampung",
-        "provinsi": "Lampung",
-        "slug": "kota-bandar-lampung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/11702",
-          "diteruskan_dari": "Masjid Al-Hayah",
-          "diposting": "2026-10-12T04:40:27+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/12537",
-          "diteruskan_dari": null,
-          "diposting": "2026-10-19T08:37:27+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13123",
-          "diteruskan_dari": "",
-          "diposting": "2026-10-26T04:43:13+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/13883",
-          "diteruskan_dari": "Masjid Al-Hayah",
-          "diposting": "2026-11-02T08:45:49+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/14455",
-          "diteruskan_dari": "",
-          "diposting": "2026-11-09T07:41:55+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-11-11T17:14:53+00:00"
+      "terakhir_dilihat": "2026-12-27T00:46:25+00:00"
     },
     {
       "id": "9a591c5f2fb7",
@@ -416,7 +341,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-22T14:34:00+00:00",
-      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+      "terakhir_dilihat": "2026-12-27T00:46:25+00:00"
     }
   ]
 }

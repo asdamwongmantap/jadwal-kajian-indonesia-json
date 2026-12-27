@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-26T15:44:49+00:00",
+  "dibuat": "2026-12-27T00:46:25+00:00",
   "wilayah": {
     "kode": "32.78",
     "kabkota": "Kota Tasikmalaya",
@@ -10,6 +10,53 @@
   },
   "jumlah": 2,
   "kajian": [
+    {
+      "id": "740cae71327e",
+      "judul": "Info Kajian Al Hasan Hawu Nini Tasikmalaya",
+      "tema": "Inilah Istriku \"Menjadi Istri yang Dirindukan Surga",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ii Ali Nurjani, Lc., M.Pd."
+      ],
+      "tanggal": "2026-12-27",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": "10:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-27T10:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Hasan",
+        "alamat": "Jl. Raya Singaparna - Tasik,, Rumah Makan Hawu Nini / SPBU Cikunir Hilir,, Kec. Mangkubumi - Kota Tasikmalaya",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.78",
+        "kabkota": "Kota Tasikmalaya",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-tasikmalaya",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17797",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-27T00:41:58+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-27T00:46:25+00:00",
+      "terakhir_dilihat": "2026-12-27T00:46:25+00:00"
+    },
     {
       "id": "8f6ab0f290b3",
       "judul": "Info Kajian Masjid Istiqomah 2 Smk Mjps Tasikmalaya",
@@ -56,53 +103,6 @@
       ],
       "pertama_dilihat": "2026-12-18T15:49:58+00:00",
       "terakhir_dilihat": "2026-12-23T01:23:29+00:00"
-    },
-    {
-      "id": "0a63152ae5be",
-      "judul": "Kajian Tafsir Qur-An",
-      "tema": "Kajian Tafsir Qur-An",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Dedi Permadi, Lc."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": "Setiap Senin Malam",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Ahsanul Mahmuda",
-        "alamat": "SL Tobing - Sambongpari, Tasikmalaya",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.78",
-        "kabkota": "Kota Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/14468",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-09T08:04:48+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-09T19:53:38+00:00",
-      "terakhir_dilihat": "2026-11-11T17:14:53+00:00"
     }
   ]
 }

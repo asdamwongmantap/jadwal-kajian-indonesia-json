@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-26T15:44:49+00:00",
+  "dibuat": "2026-12-27T00:46:25+00:00",
   "wilayah": {
     "kode": "33.09",
     "kabkota": "Kabupaten Boyolali",
@@ -8,8 +8,53 @@
     "slug": "kabupaten-boyolali",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "f8c2f139c2da",
+      "judul": "Kajian Muslimah",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-27",
+      "tanggal_perkiraan": true,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": "13:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Kahfi Bakalan Tanduk Ampel",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/isPjSu7P7kv5g6Le9?g_st=ac"
+      },
+      "wilayah": {
+        "kode": "33.09",
+        "kabkota": "Kabupaten Boyolali",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-boyolali",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17792",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-27T00:37:21+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-27T00:46:25+00:00",
+      "terakhir_dilihat": "2026-12-27T00:46:25+00:00"
+    },
     {
       "id": "010c3aeba53e",
       "judul": "Kajian Rutin di Masjid Smpqt Al Huda",
@@ -55,7 +100,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-24T16:36:32+00:00",
-      "terakhir_dilihat": "2026-12-26T15:44:49+00:00"
+      "terakhir_dilihat": "2026-12-27T00:46:25+00:00"
     },
     {
       "id": "6219050a8d93",
