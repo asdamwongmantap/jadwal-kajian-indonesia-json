@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-28T01:04:27+00:00",
+  "wilayah": {
+    "kode": "36.03",
+    "kabkota": "Kabupaten Tangerang",
+    "provinsi": "Banten",
+    "slug": "kabupaten-tangerang",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "107c2e695aff",
+      "judul": null,
+      "tema": "Kitab Bulughul Maram",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz M. Ghazi Muwaffaq, S.Ag."
+      ],
+      "tanggal": "2026-12-28",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "16:00",
+        "selesai": "17:15",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-28T16:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Imam Asy-Syafi'i",
+        "alamat": "ALIA ISLAMIC SCHOOL, Perumahan Dasana Indah, Kelurahan Bojong Nangka, Kelapa Dua, Kab. Tangerang",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "36.03",
+        "kabkota": "Kabupaten Tangerang",
+        "provinsi": "Banten",
+        "slug": "kabupaten-tangerang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17897",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-28T00:22:45+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "34.71",
     "kabkota": "Kota Yogyakarta",
@@ -8,13 +8,61 @@
     "slug": "kota-yogyakarta",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 2,
   "kajian": [
     {
+      "id": "c2d22aafb9b4",
+      "judul": "Kajian | Senin Pagi",
+      "tema": "| Alumnus Daar El-Hadits Yaman",
+      "kitab": null,
+      "ustadz": [
+        "Ustadzah Imroatul Azizah",
+        "| Inspirator Muslimah"
+      ],
+      "tanggal": "2026-12-28",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-28T08:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Besar Mangkuyudan",
+        "alamat": "| JI. Mangkuyudan No 28, Mantrijeron, Kec. Mantrijeron Yogyakarta, | Maps",
+        "peta": "https://g.co/kgs/CLPNKH"
+      },
+      "wilayah": {
+        "kode": "34.71",
+        "kabkota": "Kota Yogyakarta",
+        "provinsi": "Daerah Istimewa Yogyakarta",
+        "slug": "kota-yogyakarta",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17866",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-27T23:59:26+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
+    },
+    {
       "id": "f2fc3c85a110",
-      "judul": "Kajian Kitab Al-Kabair – Dosa Besar Ke-16",
+      "judul": "Kajian Kitab Al-Kabair",
       "tema": "Kezaliman dan Kecurangan Pemimpin Kepada Rakyat",
-      "kitab": "Al-Kabair – Dosa Besar Ke-16",
+      "kitab": "Al-Kabair",
       "ustadz": [
         "Ustadz Zaid Susanto"
       ],
@@ -33,7 +81,7 @@
       "tempat": {
         "nama": "Masjid Al-Hasanah Terban",
         "alamat": "Yogyakarta",
-        "peta": "https://maps.app.goo.gl/Aqsrc5RUrPYxAmBQ6?g_st=ic"
+        "peta": "https://maps.app.goo.gl/tSxioVyTfJmjW5b47?g_st=ic"
       },
       "wilayah": {
         "kode": "34.71",
@@ -42,7 +90,7 @@
         "slug": "kota-yogyakarta",
         "zona_waktu": "WIB"
       },
-      "mode": "hybrid",
+      "mode": "offline",
       "streaming": null,
       "peserta": "umum",
       "sumber": [
@@ -80,10 +128,17 @@
           "url": "https://t.me/jadwalkajiansunnah/17476",
           "diteruskan_dari": null,
           "diposting": "2026-12-20T20:53:41+00:00"
+        },
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17895",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-28T00:21:34+00:00"
         }
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-12-24T16:36:32+00:00"
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
     }
   ]
 }

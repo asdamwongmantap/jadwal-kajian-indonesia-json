@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "33.72",
     "kabkota": "Kota Surakarta",
@@ -8,55 +8,8 @@
     "slug": "kota-surakarta",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 3,
   "kajian": [
-    {
-      "id": "a8564423301c",
-      "judul": null,
-      "tema": "Jangan Lelah Menjaga Hatimu",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ihsan Abu Hamam A.Md."
-      ],
-      "tanggal": "2026-12-27",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Baiturohim Bulakindah (Utara ATMI) Karangasem Laweyan Surakarta",
-        "alamat": "| Lokasi: | Kontak Person: Abu Afif - 081280256345",
-        "peta": "https://maps.app.goo.gl/bG9PStqzqMPaaT3p7"
-      },
-      "wilayah": {
-        "kode": "33.72",
-        "kabkota": "Kota Surakarta",
-        "provinsi": "Jawa Tengah",
-        "slug": "kota-surakarta",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17779",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-26T21:19:24+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-27T00:46:25+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
-    },
     {
       "id": "393f6b38a7ff",
       "judul": "Kajian Umum : \"TAJWID",

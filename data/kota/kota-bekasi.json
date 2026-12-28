@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,55 +8,8 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "cde043c85167",
-      "judul": "Kajian Rutin Ahad Pagi Pekan Keempat, 27 Desember 2026 • 18 Rajab 1448 H",
-      "tema": "Kitab Tauhid karya Syeikh Shalih Al-Fauzan Jilid 2, Bab 1, Pasal 7 Iman kepada yang Ghaib",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Zahir Al-Minangkabawi"
-      ],
-      "tanggal": "2026-12-27",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid At-Taqwa Jatibening Satu",
-        "alamat": null,
-        "peta": "https://maps.app.goo.gl/LUMHnw8ytctLRcHeA?g_st=ic"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "attaqwa-jatibening",
-          "nama": "Masjid At-Taqwa Jatibening Satu",
-          "url": "https://attaqwajatibening.com/berita/kajian-rutin-ahad-pagi-pekan-keempat-27-desember-2026-18-rajab-1448-h",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-25T16:40:09.307981+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-25T16:40:09+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
-    },
     {
       "id": "fb3a795e9f7b",
       "judul": null,
@@ -103,53 +56,6 @@
       ],
       "pertama_dilihat": "2026-11-27T19:03:05+00:00",
       "terakhir_dilihat": "2026-11-27T19:03:05+00:00"
-    },
-    {
-      "id": "e43148d193a3",
-      "judul": "Info Kajian & Belajar Bahasa Arab",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Imam Muslimin, Lc."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": "Setiap hari Selasa",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Isya",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Raya At-Taqwa Rawalumbu",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "ikhwan",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/14527",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-10T04:51:37+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-10T17:07:28+00:00",
-      "terakhir_dilihat": "2026-11-12T17:38:30+00:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "11.17",
     "kabkota": "Kabupaten Bener Meriah",
@@ -8,55 +8,8 @@
     "slug": "kabupaten-bener-meriah",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "07aaa5267250",
-      "judul": null,
-      "tema": "Tafsir Al-Qur'an: Tafsir Surat Al-Muthaffifin",
-      "kitab": "Kaidah-Kaidah Fiqh: Berbuat Dosa Karena Keliru, Terpaksa, dan Lupa Itu Dimaafkan Allah Ta'ala",
-      "ustadz": [
-        "Ustadz Abu Utsman Arifin"
-      ],
-      "tanggal": "2026-12-27",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": "07:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-27T07:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al Mutashim Pondok Bukit Agung",
-        "alamat": "Pondok Bukit Agung No. C-21 Kelurahan Sumurboto, Kecamatan Banyumanik, bit.ly/almutashim, Untuk Umum Ikhwan dan Akhwat",
-        "peta": "https://goo.gl/maps/XV1PBgBs1M3in4786"
-      },
-      "wilayah": {
-        "kode": "11.17",
-        "kabkota": "Kabupaten Bener Meriah",
-        "provinsi": "Aceh",
-        "slug": "kabupaten-bener-meriah",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17805",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-27T00:47:25+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
-    },
     {
       "id": "3106e0c37244",
       "judul": null,

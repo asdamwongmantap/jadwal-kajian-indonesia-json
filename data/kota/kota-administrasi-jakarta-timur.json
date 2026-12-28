@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "31.75",
     "kabkota": "Kota Administrasi Jakarta Timur",
@@ -8,31 +8,31 @@
     "slug": "kota-administrasi-jakarta-timur",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 3,
   "kajian": [
     {
-      "id": "a2fcd8854ae6",
-      "judul": "Info Kajian Rutin Masjid Soleh Hawa",
+      "id": "a27da3b78512",
+      "judul": "Kajian Tematik Ilmiah",
       "tema": null,
       "kitab": null,
       "ustadz": [
-        "Ustadz Najmi Umar Bakkar"
+        "Ustadz Muammar Attamimi, Lc."
       ],
-      "tanggal": "2026-12-27",
+      "tanggal": "2026-12-28",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
-        "mulai": "09:30",
+        "mulai": "13:30",
         "selesai": null,
         "acuan_shalat": null,
         "relasi": null
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-27T09:30:00+07:00",
+      "mulai_iso": "2026-12-28T13:30:00+07:00",
       "tempat": {
-        "nama": "Masjid Soleh Hawa",
-        "alamat": "Jl. Raya Ceger No.3, RT.005/001 Ceger, Cipayung, Jakarta Timur, Subcribe & Follow:, IG: www.instagram.com/masjidsolehhawa.official",
+        "nama": "Masjid Imam Nawawi",
+        "alamat": null,
         "peta": null
       },
       "wilayah": {
@@ -44,65 +44,18 @@
       },
       "mode": "offline",
       "streaming": null,
-      "peserta": "umum",
+      "peserta": "akhwat",
       "sumber": [
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17823",
+          "url": "https://t.me/jadwalkajiansunnah/17904",
           "diteruskan_dari": null,
-          "diposting": "2026-12-27T01:14:54+00:00"
+          "diposting": "2026-12-28T00:27:28+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
-    },
-    {
-      "id": "dc670eca3986",
-      "judul": null,
-      "tema": "Serial kajian Kitabul Adab",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Zainudin Khuzairi"
-      ],
-      "tanggal": "2026-12-27",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid JGC",
-        "alamat": "Jakarta Garden City, Jln. Asoca No. 9, Cakung, Jakarta Timur",
-        "peta": "https://maps.app.goo.gl/pMoByAQmM4HjUeLD6"
-      },
-      "wilayah": {
-        "kode": "31.75",
-        "kabkota": "Kota Administrasi Jakarta Timur",
-        "provinsi": "Daerah Khusus Ibukota Jakarta",
-        "slug": "kota-administrasi-jakarta-timur",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17824",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-27T01:18:26+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
+      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
     },
     {
       "id": "cde0f69f5577",

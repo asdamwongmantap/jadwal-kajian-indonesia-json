@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -8,55 +8,8 @@
     "slug": "kota-pekanbaru",
     "zona_waktu": "WIB"
   },
-  "jumlah": 10,
+  "jumlah": 8,
   "kajian": [
-    {
-      "id": "c59cce61d937",
-      "judul": "Info Kajian Ahad Malam Pekan 2,4",
-      "tema": "Kisah Para Sahabat",
-      "kitab": null,
-      "ustadz": [
-        "Dr. Hidayatullah Ismail, Lc., MA."
-      ],
-      "tanggal": "2026-12-27",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Fattah",
-        "alamat": "Jl. Purwodadi Sidomulyo Barat Tuah Madani Pekanbaru",
-        "peta": "https://share.google/4klNH3ELd0o6IpxTc"
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "hybrid",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17815",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-27T01:02:29+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
-    },
     {
       "id": "410dfcca6fad",
       "judul": null,
@@ -312,53 +265,6 @@
       ],
       "pertama_dilihat": "2026-11-15T01:01:56+00:00",
       "terakhir_dilihat": "2026-11-17T18:38:44+00:00"
-    },
-    {
-      "id": "a62b6d5537bd",
-      "judul": "Kajian Kitab Rutin",
-      "tema": null,
-      "kitab": "Rutin",
-      "ustadz": [
-        "Ustadz Gilang Prasetyo"
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Selasa",
-      "rutin": "Setiap Selasa, Ba'da Maghrib - Selesai",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Furqon",
-        "alamat": "Jl. Taman Karya Perumahan Taman Mutiara I, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293, Map",
-        "peta": "https://maps.app.goo.gl/Wzkk1oQRuxBALGGJA"
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/14537",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-10T07:49:59+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-10T17:07:28+00:00",
-      "terakhir_dilihat": "2026-11-12T17:38:30+00:00"
     },
     {
       "id": "beab06772a41",

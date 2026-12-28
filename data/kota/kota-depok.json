@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "32.76",
     "kabkota": "Kota Depok",
@@ -11,16 +11,16 @@
   "jumlah": 1,
   "kajian": [
     {
-      "id": "3ffa69a7d77d",
-      "judul": "Kajian Spesial",
+      "id": "687f8513c244",
+      "judul": "Majelis Kajian Kitab",
       "tema": null,
-      "kitab": null,
+      "kitab": "at-Tajridush-Sharih",
       "ustadz": [
-        "Ustadz Abu Ihsan Al-Atsary, M.a."
+        "Ustadz Abu Fahd Ega Arya, Lc."
       ],
-      "tanggal": "2026-12-27",
+      "tanggal": "2026-12-28",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
         "mulai": null,
@@ -49,13 +49,13 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17811",
+          "url": "https://t.me/jadwalkajiansunnah/17869",
           "diteruskan_dari": null,
-          "diposting": "2026-12-27T00:50:03+00:00"
+          "diposting": "2026-12-28T00:01:22+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
+      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
     }
   ]
 }

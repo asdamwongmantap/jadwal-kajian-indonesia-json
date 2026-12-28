@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "32.78",
     "kabkota": "Kota Tasikmalaya",
@@ -8,55 +8,8 @@
     "slug": "kota-tasikmalaya",
     "zona_waktu": "WIB"
   },
-  "jumlah": 2,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "740cae71327e",
-      "judul": "Info Kajian Al Hasan Hawu Nini Tasikmalaya",
-      "tema": "Inilah Istriku \"Menjadi Istri yang Dirindukan Surga",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ii Ali Nurjani, Lc., M.Pd."
-      ],
-      "tanggal": "2026-12-27",
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": null,
-      "waktu": {
-        "mulai": "10:00",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-27T10:00:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al Hasan",
-        "alamat": "Jl. Raya Singaparna - Tasik,, Rumah Makan Hawu Nini / SPBU Cikunir Hilir,, Kec. Mangkubumi - Kota Tasikmalaya",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.78",
-        "kabkota": "Kota Tasikmalaya",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-tasikmalaya",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17797",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-27T00:41:58+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-27T00:46:25+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
-    },
     {
       "id": "8f6ab0f290b3",
       "judul": "Info Kajian Masjid Istiqomah 2 Smk Mjps Tasikmalaya",

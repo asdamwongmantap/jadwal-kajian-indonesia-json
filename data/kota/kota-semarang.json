@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-27T16:19:59+00:00",
+  "dibuat": "2026-12-28T01:04:27+00:00",
   "wilayah": {
     "kode": "33.74",
     "kabkota": "Kota Semarang",
@@ -8,31 +8,31 @@
     "slug": "kota-semarang",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 5,
   "kajian": [
     {
-      "id": "f721a524f566",
+      "id": "b5c93694cfc9",
       "judul": null,
-      "tema": "Bolehkah Membeli Barang dari Hasil Lelang?",
-      "kitab": null,
+      "tema": "Adab Dalam Berfatwa (bagian Ke-2)",
+      "kitab": "Ensiklopedi Adab Islam",
       "ustadz": [
-        "Ustadz Abu Umair Kuswoyo"
+        "Ustadz Faruq Suparwi S.Pd.I, M.Ag."
       ],
-      "tanggal": "2026-12-27",
+      "tanggal": "2026-12-28",
       "tanggal_perkiraan": false,
-      "hari": "Ahad",
+      "hari": "Senin",
       "rutin": null,
       "waktu": {
-        "mulai": "16:00",
+        "mulai": null,
         "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
       },
       "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-27T16:00:00+07:00",
+      "mulai_iso": null,
       "tempat": {
-        "nama": "Masjid Hotel Grasia",
-        "alamat": "Jl. Guntur, Kelurahan Gajahmungkur, Kecamatan Gajahmungkur",
+        "nama": "Masjid Nurus Sunnah",
+        "alamat": "Jl. Bulusan Utara Raya, Kelurahan Bulusan, Kecamatan Tembalang",
         "peta": null
       },
       "wilayah": {
@@ -49,13 +49,60 @@
         {
           "id": "jadwalkajiansunnah",
           "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17841",
+          "url": "https://t.me/jadwalkajiansunnah/17887",
           "diteruskan_dari": "",
-          "diposting": "2026-12-27T01:32:20+00:00"
+          "diposting": "2026-12-28T00:15:40+00:00"
         }
       ],
-      "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
+      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
+    },
+    {
+      "id": "f6d994cf0763",
+      "judul": null,
+      "tema": "Jual Beli Emas Digital",
+      "kitab": "Harta Haram Muamalat Kontemporer",
+      "ustadz": [
+        "Ustadz Abu Umair Kuswoyo, S.Ag., M.H."
+      ],
+      "tanggal": "2026-12-28",
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Mujahidin",
+        "alamat": "Kelurahan Sendangmulyo Kecamatan Tembalang",
+        "peta": "https://goo.gl/maps/XV1PBgBs1M3in4786"
+      },
+      "wilayah": {
+        "kode": "33.74",
+        "kabkota": "Kota Semarang",
+        "provinsi": "Jawa Tengah",
+        "slug": "kota-semarang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17883",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-28T00:14:59+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
     },
     {
       "id": "3aa581fe87cf",
@@ -102,7 +149,54 @@
         }
       ],
       "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
+    },
+    {
+      "id": "f5928f8be037",
+      "judul": null,
+      "tema": "Kitab Bahjatun Nadzirin Syarah Riyadush Shalihin",
+      "kitab": "Harta Haram Muamalat Kontemporer: Jual Beli Emas Digital",
+      "ustadz": [
+        "Ustadz Abu Umair Kuswoyo"
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": null,
+      "rutin": "Rutin Setiap Pekan",
+      "waktu": {
+        "mulai": "20:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Mujahidin Klipang",
+        "alamat": "Kelurahan Sendangmulyo Kecamatan Tembalang",
+        "peta": "https://goo.gl/maps/XV1PBgBs1M3in4786"
+      },
+      "wilayah": {
+        "kode": "33.74",
+        "kabkota": "Kota Semarang",
+        "provinsi": "Jawa Tengah",
+        "slug": "kota-semarang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "ikhwan",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17849",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-27T23:50:15+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
     },
     {
       "id": "4c749e57c192",
@@ -149,7 +243,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-27T16:19:59+00:00"
+      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
     }
   ]
 }
