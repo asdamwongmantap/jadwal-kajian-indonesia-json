@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-28T01:04:27+00:00",
+  "dibuat": "2026-12-28T20:08:21+00:00",
   "wilayah": {
     "kode": "33.09",
     "kabkota": "Kabupaten Boyolali",
@@ -8,102 +8,8 @@
     "slug": "kabupaten-boyolali",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 2,
   "kajian": [
-    {
-      "id": "7a8cf154d1c0",
-      "judul": "Kajian Rutin Hari Senin Ummahaat Masjid Al Madinah",
-      "tema": "Siroh Shahabiyah",
-      "kitab": null,
-      "ustadz": [
-        "Al Ustadzah Asiyah Ummu Hammad Hafidhohallahu"
-      ],
-      "tanggal": "2026-12-28",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": "08:30",
-        "selesai": "09:30",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-28T08:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Al Madinah Nogosari",
-        "alamat": "Boyolali",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "33.09",
-        "kabkota": "Kabupaten Boyolali",
-        "provinsi": "Jawa Tengah",
-        "slug": "kabupaten-boyolali",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17901",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-28T00:26:05+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
-      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
-    },
-    {
-      "id": "aa2a4b18b8c8",
-      "judul": null,
-      "tema": "••• ••• ••••• •••• ••••••",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Wahyudi, S.Pd."
-      ],
-      "tanggal": "2026-12-28",
-      "tanggal_perkiraan": false,
-      "hari": "Senin",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Abdurrahman Jihad",
-        "alamat": "Komplek Borneoflasher Indonesia, Penggung, Boyolali, Lokasi",
-        "peta": "https://maps.app.goo.gl/EKMoeb7Pz6mACvXbA"
-      },
-      "wilayah": {
-        "kode": "33.09",
-        "kabkota": "Kabupaten Boyolali",
-        "provinsi": "Jawa Tengah",
-        "slug": "kabupaten-boyolali",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17893",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-28T00:21:00+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-28T01:04:27+00:00",
-      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
-    },
     {
       "id": "010c3aeba53e",
       "judul": "Kajian Rutin di Masjid Smpqt Al Huda",

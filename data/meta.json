@@ -1,8 +1,8 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-28T01:04:27+00:00",
-  "jumlah_kajian": 86,
-  "jumlah_kota": 41,
+  "dibuat": "2026-12-28T20:08:21+00:00",
+  "jumlah_kajian": 63,
+  "jumlah_kota": 31,
   "sumber": [
     {
       "id": "jadwalkajiansunnah",
@@ -10,8 +10,8 @@
       "tipe": "telegram",
       "url": "https://t.me/s/jadwalkajiansunnah",
       "status": "ok",
-      "pengumuman": 146,
-      "jadwal": 92
+      "pengumuman": 148,
+      "jadwal": 94
     },
     {
       "id": "attaqwa-jatibening",
@@ -37,8 +37,8 @@
       "tipe": "website",
       "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
       "status": "ok",
-      "pengumuman": 4,
-      "jadwal": 4
+      "pengumuman": 0,
+      "jadwal": 0
     }
   ],
   "catatan": "Data diambil otomatis dari pengumuman publik. Selalu cek sumber asli sebelum berangkat."
