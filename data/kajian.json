@@ -1,8 +1,149 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-29T03:42:07+00:00",
-  "jumlah": 63,
+  "dibuat": "2026-12-29T17:22:44+00:00",
+  "jumlah": 65,
   "kajian": [
+    {
+      "id": "4f8fec120b13",
+      "judul": "Kajian Dialog Zuhur",
+      "tema": "Syarah Shahih Muslim",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Irfan Husaini, ME"
+      ],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-29T17:22:44.243128+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-29T17:22:44+00:00",
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
+    },
+    {
+      "id": "5366113cddd7",
+      "judul": "Kajian Khawamisy",
+      "tema": "Tafsir Al Razi (TAFSIR)",
+      "kitab": null,
+      "ustadz": [
+        "Prof. Dr. H. Hamka Hasan, Lc., MA."
+      ],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Ashar",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-29T17:22:44.243128+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-29T17:22:44+00:00",
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
+    },
+    {
+      "id": "86c9d8baa225",
+      "judul": "Kajian Renungan Fajar",
+      "tema": "Muhasabah di Akhir Tahun",
+      "kitab": null,
+      "ustadz": [
+        "Dr. H. Sholeh Asri, M.A."
+      ],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Istiqlal",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.71",
+        "kabkota": "Kota Administrasi Jakarta Pusat",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-pusat",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "istiqlal-rutin",
+          "nama": "Masjid Istiqlal - Jadwal Rutin Kajian Hari Ini",
+          "url": "https://www.istiqlal.or.id/artikel/kategori/keislaman",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-29T17:22:44.243128+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-29T17:22:44+00:00",
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
+    },
     {
       "id": "b23982f04674",
       "judul": "Kajian Qobla Jumat",
@@ -46,7 +187,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-26T15:44:49+00:00",
-      "terakhir_dilihat": "2026-12-28T01:04:27+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "cde0f69f5577",
@@ -241,7 +382,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "4bb1993d9698",
@@ -861,7 +1002,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "7e31ddb4d078",
@@ -1011,7 +1152,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-11T13:05:01+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "daef88520850",
@@ -1058,7 +1199,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "8f6ab0f290b3",
@@ -1199,7 +1340,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-28T01:04:27+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "f5928f8be037",
@@ -1246,7 +1387,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-28T01:04:27+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "599b848cefba",
@@ -1804,53 +1945,6 @@
       "terakhir_dilihat": "2026-11-20T17:52:41+00:00"
     },
     {
-      "id": "48a621c6307e",
-      "judul": null,
-      "tema": null,
-      "kitab": "Akhsharul Mukhtasharat",
-      "ustadz": [
-        "Ustadz Iqbal Astar, Lc."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": "Setiap hari Jumat",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Mutiara Sunnah",
-        "alamat": "Perum. D'Ahsana Kedanyang",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "11.07",
-        "kabkota": "Kabupaten Pidie",
-        "provinsi": "Aceh",
-        "slug": "kabupaten-pidie",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/14884",
-          "diteruskan_dari": "Gresik Mengaji",
-          "diposting": "2026-11-13T03:22:44+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-13T17:15:57+00:00",
-      "terakhir_dilihat": "2026-11-14T15:52:04+00:00"
-    },
-    {
       "id": "e00beaf11da7",
       "judul": null,
       "tema": null,
@@ -1957,7 +2051,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-26T15:44:49+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "bbb31634806b",
@@ -2140,7 +2234,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-28T01:04:27+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "9a591c5f2fb7",
@@ -2364,7 +2458,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-21T00:23:28+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "7553dca70680",
@@ -2993,7 +3087,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     },
     {
       "id": "b4607771827f",
@@ -3272,7 +3366,7 @@
         }
       ],
       "pertama_dilihat": "2026-10-12T19:07:25+00:00",
-      "terakhir_dilihat": "2026-12-29T03:42:07+00:00"
+      "terakhir_dilihat": "2026-12-29T17:22:44+00:00"
     }
   ]
 }

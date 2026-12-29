@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-29T03:42:07+00:00",
+  "dibuat": "2026-12-29T17:22:44+00:00",
   "wilayah": {
     "kode": "11.07",
     "kabkota": "Kabupaten Pidie",
@@ -8,7 +8,7 @@
     "slug": "kabupaten-pidie",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 2,
   "kajian": [
     {
       "id": "27aad621b567",
@@ -71,53 +71,6 @@
       ],
       "pertama_dilihat": "2026-10-21T14:32:10+00:00",
       "terakhir_dilihat": "2026-11-20T17:52:41+00:00"
-    },
-    {
-      "id": "48a621c6307e",
-      "judul": null,
-      "tema": null,
-      "kitab": "Akhsharul Mukhtasharat",
-      "ustadz": [
-        "Ustadz Iqbal Astar, Lc."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Jumat",
-      "rutin": "Setiap hari Jumat",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Maghrib",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Mutiara Sunnah",
-        "alamat": "Perum. D'Ahsana Kedanyang",
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "11.07",
-        "kabkota": "Kabupaten Pidie",
-        "provinsi": "Aceh",
-        "slug": "kabupaten-pidie",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/14884",
-          "diteruskan_dari": "Gresik Mengaji",
-          "diposting": "2026-11-13T03:22:44+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-13T17:15:57+00:00",
-      "terakhir_dilihat": "2026-11-14T15:52:04+00:00"
     },
     {
       "id": "e00beaf11da7",

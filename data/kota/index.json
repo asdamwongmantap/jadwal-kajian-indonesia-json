@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-29T03:42:07+00:00",
+  "dibuat": "2026-12-29T17:22:44+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -103,7 +103,7 @@
       "kabkota": "Kabupaten Pidie",
       "provinsi": "Aceh",
       "kode": "11.07",
-      "jumlah": 3,
+      "jumlah": 2,
       "file": "kota/kabupaten-pidie.json"
     },
     {
@@ -119,7 +119,7 @@
       "kabkota": "Kota Administrasi Jakarta Pusat",
       "provinsi": "Daerah Khusus Ibukota Jakarta",
       "kode": "31.71",
-      "jumlah": 2,
+      "jumlah": 5,
       "file": "kota/kota-administrasi-jakarta-pusat.json"
     },
     {
