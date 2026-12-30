@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-30T01:52:12+00:00",
+  "dibuat": "2026-12-30T19:39:51+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,147 +8,8 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 4,
+  "jumlah": 1,
   "kajian": [
-    {
-      "id": "259adc520098",
-      "judul": "Kajian Khusus Muslimah",
-      "tema": "Kitab Nawaqidul Islam (Pembatal-Pembatal Ke islaman )",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Jundi Rahman Islama, Lc."
-      ],
-      "tanggal": "2026-12-30",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:00",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-30T09:00:00+07:00",
-      "tempat": {
-        "nama": "Mesjid Al Ikhlas Blok U Dukuh Zamrud-Bekasi",
-        "alamat": null,
-        "peta": null
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17985",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-29T20:16:51+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
-      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
-    },
-    {
-      "id": "8eb564bdb6ae",
-      "judul": "Majelis Taklim Al-Kawthar Bekasi",
-      "tema": "Mewaspadai Kemungkaran & Musibah di Akhir Tahun",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Sofyan Chalid Ruray, Lc."
-      ],
-      "tanggal": "2026-12-30",
-      "tanggal_perkiraan": false,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": "09:30",
-        "selesai": "11:00",
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": "2026-12-30T09:30:00+07:00",
-      "tempat": {
-        "nama": "Masjid Raya Al-Azhar Summarecon Bekasi - Jl. Bulevar Utara Summarecon Bekasi",
-        "alamat": null,
-        "peta": "https://share.google/ZIOz4U1WhiIZkGiyW"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": null,
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17984",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-29T20:16:13+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
-      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
-    },
-    {
-      "id": "b168c3ffe529",
-      "judul": "Kajian Muslimah",
-      "tema": null,
-      "kitab": null,
-      "ustadz": [],
-      "tanggal": "2026-12-30",
-      "tanggal_perkiraan": true,
-      "hari": "Rabu",
-      "rutin": null,
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Dhuha",
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Muhajirin",
-        "alamat": "Bumi Anggrek Blok MN, Karangsatria, Kec. Tambun Utara, Kota Bekasi, Jawa Barat 17510",
-        "peta": "https://maps.app.goo.gl/hjLDB7KykiLNkFtk6"
-      },
-      "wilayah": {
-        "kode": "32.75",
-        "kabkota": "Kota Bekasi",
-        "provinsi": "Jawa Barat",
-        "slug": "kota-bekasi",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "akhwat",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/17983",
-          "diteruskan_dari": null,
-          "diposting": "2026-12-29T20:15:46+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
-      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
-    },
     {
       "id": "fb3a795e9f7b",
       "judul": null,
