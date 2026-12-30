@@ -1,0 +1,49 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-30T01:52:12+00:00",
+  "wilayah": null,
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "8e93232bdb17",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Farid Ramdhan, Lc."
+      ],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "16:45",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-30T16:45:00+07:00",
+      "tempat": {
+        "nama": "Masjid Raya Habiburrahman PTDI",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": null,
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17942",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-29T19:28:06+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
+      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
+    }
+  ]
+}

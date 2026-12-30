@@ -1,0 +1,155 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-30T01:52:12+00:00",
+  "wilayah": {
+    "kode": "31.74",
+    "kabkota": "Kota Administrasi Jakarta Selatan",
+    "provinsi": "Daerah Khusus Ibukota Jakarta",
+    "slug": "kota-administrasi-jakarta-selatan",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 3,
+  "kajian": [
+    {
+      "id": "0d857d330c03",
+      "judul": "Kajian Tawadhu",
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Rosyad Al-Haddad"
+      ],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "12:00",
+        "selesai": "13:00",
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-30T12:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Daarut Tauhiid Jakarta",
+        "alamat": "Jl. Cipaku I No. 43, Petogogan, Kec. Kebayoran Baru, Jakarta Selatan",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.74",
+        "kabkota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17940",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-29T19:25:17+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
+      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
+    },
+    {
+      "id": "d4d4bbbabeb4",
+      "judul": "Kajian Rutin Kitab Shahih Bukhari",
+      "tema": "Rasa Takut Terhadap Kemunafikan",
+      "kitab": "Shahih Bukhari",
+      "ustadz": [
+        "Ustadz Abu Ayyub Ramadhan, MA."
+      ],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "13:00",
+        "selesai": null,
+        "acuan_shalat": "Dzuhur",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-30T13:00:00+07:00",
+      "tempat": {
+        "nama": "Masjid Nur Salma",
+        "alamat": "Centennial Tower lantai 22, Jl. Gatot Subroto Kav 24-25 Jaksel",
+        "peta": "https://maps.app.goo.gl/VhN76MxGZjyRKowH6"
+      },
+      "wilayah": {
+        "kode": "31.74",
+        "kabkota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17976",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-29T20:05:18+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
+      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
+    },
+    {
+      "id": "9160810fc21d",
+      "judul": "Majelis Ba'da Maghrib",
+      "tema": null,
+      "kitab": "Ushulus Sunnah",
+      "ustadz": [
+        "Ustadz Dr. Ahmad Sujai"
+      ],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Nurullah",
+        "alamat": "Apartemen Kalibata City, Basement Tower Cendana",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.74",
+        "kabkota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "hybrid",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17961",
+          "diteruskan_dari": "Masjid Nurullah Kalibata City",
+          "diposting": "2026-12-29T19:51:14+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
+      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
+    }
+  ]
+}

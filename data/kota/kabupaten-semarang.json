@@ -1,0 +1,62 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-30T01:52:12+00:00",
+  "wilayah": {
+    "kode": "33.22",
+    "kabkota": "Kabupaten Semarang",
+    "provinsi": "Jawa Tengah",
+    "slug": "kabupaten-semarang",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "f32ba6885de5",
+      "judul": null,
+      "tema": null,
+      "kitab": "Amalan Sehari",
+      "ustadz": [
+        "Ustadz Nurul",
+        "Afandi Abu"
+      ],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "08:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-30T08:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Al Karim",
+        "alamat": "Pabelan, Sebelah Timur SMPN, 2 Kartasura",
+        "peta": "https://maps.app.goo.gl/d1pnwRYaF7vG2Yuu8"
+      },
+      "wilayah": {
+        "kode": "33.22",
+        "kabkota": "Kabupaten Semarang",
+        "provinsi": "Jawa Tengah",
+        "slug": "kabupaten-semarang",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17982",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-29T20:11:03+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
+      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
+    }
+  ]
+}

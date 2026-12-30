@@ -1,0 +1,59 @@
+{
+  "skema": "1.0",
+  "dibuat": "2026-12-30T01:52:12+00:00",
+  "wilayah": {
+    "kode": "32.72",
+    "kabkota": "Kota Sukabumi",
+    "provinsi": "Jawa Barat",
+    "slug": "kota-sukabumi",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "59c436f0d48c",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [],
+      "tanggal": "2026-12-30",
+      "tanggal_perkiraan": false,
+      "hari": "Rabu",
+      "rutin": null,
+      "waktu": {
+        "mulai": "16:30",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2026-12-30T16:30:00+07:00",
+      "tempat": {
+        "nama": "Masjid Birrul Walidain",
+        "alamat": "Jl. Ciaul Pasir Kota Sukabumi",
+        "peta": "https://maps.app.goo.gl/SDLDSZoTR5LU3jnj8?g_st=ac"
+      },
+      "wilayah": {
+        "kode": "32.72",
+        "kabkota": "Kota Sukabumi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-sukabumi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17972",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-29T20:02:13+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-30T01:52:12+00:00",
+      "terakhir_dilihat": "2026-12-30T01:52:12+00:00"
+    }
+  ]
+}
