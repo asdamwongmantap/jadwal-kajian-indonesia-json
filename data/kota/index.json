@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-31T01:42:42+00:00",
+  "dibuat": "2026-12-31T17:18:44+00:00",
   "kota": [
     {
       "slug": "kabupaten-aceh-besar",
@@ -159,7 +159,7 @@
       "kabkota": "Kota Bekasi",
       "provinsi": "Jawa Barat",
       "kode": "32.75",
-      "jumlah": 1,
+      "jumlah": 3,
       "file": "kota/kota-bekasi.json"
     },
     {
@@ -169,6 +169,14 @@
       "kode": "32.71",
       "jumlah": 2,
       "file": "kota/kota-bogor.json"
+    },
+    {
+      "slug": "kota-cilegon",
+      "kabkota": "Kota Cilegon",
+      "provinsi": "Banten",
+      "kode": "36.72",
+      "jumlah": 1,
+      "file": "kota/kota-cilegon.json"
     },
     {
       "slug": "kota-jambi",
@@ -209,14 +217,6 @@
       "kode": "33.74",
       "jumlah": 3,
       "file": "kota/kota-semarang.json"
-    },
-    {
-      "slug": "kota-surabaya",
-      "kabkota": "Kota Surabaya",
-      "provinsi": "Jawa Timur",
-      "kode": "35.78",
-      "jumlah": 1,
-      "file": "kota/kota-surabaya.json"
     },
     {
       "slug": "kota-surakarta",

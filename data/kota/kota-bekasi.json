@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-31T01:42:42+00:00",
+  "dibuat": "2026-12-31T17:18:44+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,8 +8,55 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 1,
+  "jumlah": 3,
   "kajian": [
+    {
+      "id": "33798e56753d",
+      "judul": "Kajian Rutin Ahad Pagi Pekan Pertama, 3 Januari 2027 • 26 Rajab 1448 H",
+      "tema": "Kitab Arbain An-Nawawi Hadits Kedua Belas Kitab Arbain an-Nawawi Hadis ke-13: Meninggalkan Hal-Hal yang Tidak Bermanfaat",
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Ibadurrohman Abdul Mughni"
+      ],
+      "tanggal": "2027-01-03",
+      "tanggal_perkiraan": false,
+      "hari": "Ahad",
+      "rutin": null,
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid At-Taqwa Jatibening Satu",
+        "alamat": null,
+        "peta": "https://maps.app.goo.gl/LUMHnw8ytctLRcHeA?g_st=ic"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "attaqwa-jatibening",
+          "nama": "Masjid At-Taqwa Jatibening Satu",
+          "url": "https://attaqwajatibening.com/berita/kajian-rutin-ahad-pagi-pekan-pertama-3-januari-2027-26-rajab-1448-h",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-31T17:18:44.949965+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-31T17:18:44+00:00",
+      "terakhir_dilihat": "2026-12-31T17:18:44+00:00"
+    },
     {
       "id": "fb3a795e9f7b",
       "judul": null,
@@ -56,6 +103,53 @@
       ],
       "pertama_dilihat": "2026-11-27T19:03:05+00:00",
       "terakhir_dilihat": "2026-11-27T19:03:05+00:00"
+    },
+    {
+      "id": "6734306f01ed",
+      "judul": null,
+      "tema": "Tahsin & Ringkasan Tafsir Al-Qur'an",
+      "kitab": "Umdatul Ahkam, Penjelasan Hadits-Hadits Hukum",
+      "ustadz": [
+        "Ustadz Abdurrahman Yahya"
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Senin",
+      "rutin": "》Waktu : 08.30 – 10.00 WIB (setiap senin) (khusus akhwat)",
+      "waktu": {
+        "mulai": "08:30",
+        "selesai": "10:00",
+        "acuan_shalat": "Subuh",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Nurul I'tishom",
+        "alamat": "Jl. Borobudur Raya Perumahan Duta Kranji, Bintara, Kec. Bekasi Barat",
+        "peta": "https://maps.app.goo.gl/i45zK2ts5xGHrK4u7"
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "akhwat",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/17929",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-28T03:05:04+00:00"
+        }
+      ],
+      "pertama_dilihat": "2026-12-31T17:18:44+00:00",
+      "terakhir_dilihat": "2026-12-31T17:18:44+00:00"
     }
   ]
 }
