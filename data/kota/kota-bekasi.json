@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2026-12-31T17:18:44+00:00",
+  "dibuat": "2027-01-01T01:54:34+00:00",
   "wilayah": {
     "kode": "32.75",
     "kabkota": "Kota Bekasi",
@@ -8,8 +8,55 @@
     "slug": "kota-bekasi",
     "zona_waktu": "WIB"
   },
-  "jumlah": 3,
+  "jumlah": 4,
   "kajian": [
+    {
+      "id": "110100458d94",
+      "judul": "Kajian Tematik Rsb",
+      "tema": "Tahapan Iblis Menyerang Pintu Hatimu",
+      "kitab": null,
+      "ustadz": [
+        "Abdurrahman Dani"
+      ],
+      "tanggal": "2027-01-01",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "18:00",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2027-01-01T18:00:00+07:00",
+      "tempat": {
+        "nama": "Rumah Al-Qur'an Rsb",
+        "alamat": "Riyadhus Sunnah Binalindung, Jl. Binayasa 2/11, RT.006/011, Jaticempaka, Pondokgede",
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "32.75",
+        "kabkota": "Kota Bekasi",
+        "provinsi": "Jawa Barat",
+        "slug": "kota-bekasi",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/18026",
+          "diteruskan_dari": null,
+          "diposting": "2026-12-31T22:34:21+00:00"
+        }
+      ],
+      "pertama_dilihat": "2027-01-01T01:54:34+00:00",
+      "terakhir_dilihat": "2027-01-01T01:54:34+00:00"
+    },
     {
       "id": "33798e56753d",
       "judul": "Kajian Rutin Ahad Pagi Pekan Pertama, 3 Januari 2027 • 26 Rajab 1448 H",
@@ -55,7 +102,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-31T17:18:44+00:00",
-      "terakhir_dilihat": "2026-12-31T17:18:44+00:00"
+      "terakhir_dilihat": "2027-01-01T01:54:34+00:00"
     },
     {
       "id": "fb3a795e9f7b",

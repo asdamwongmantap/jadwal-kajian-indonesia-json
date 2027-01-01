@@ -1,0 +1,61 @@
+{
+  "skema": "1.0",
+  "dibuat": "2027-01-01T01:54:34+00:00",
+  "wilayah": {
+    "kode": "31.74",
+    "kabkota": "Kota Administrasi Jakarta Selatan",
+    "provinsi": "Daerah Khusus Ibukota Jakarta",
+    "slug": "kota-administrasi-jakarta-selatan",
+    "zona_waktu": "WIB"
+  },
+  "jumlah": 1,
+  "kajian": [
+    {
+      "id": "13a47f06db6e",
+      "judul": null,
+      "tema": null,
+      "kitab": null,
+      "ustadz": [
+        "Ustadz Adam Mi'raz Muntaha, B.A."
+      ],
+      "tanggal": "2027-01-01",
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": null,
+      "waktu": {
+        "mulai": "11:59",
+        "selesai": null,
+        "acuan_shalat": null,
+        "relasi": null
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": "2027-01-01T11:59:00+07:00",
+      "tempat": {
+        "nama": "Masjid Nurullah Kalibata City Insya Allah menyelenggarakan ibadah Shalat Jum'at",
+        "alamat": null,
+        "peta": null
+      },
+      "wilayah": {
+        "kode": "31.74",
+        "kabkota": "Kota Administrasi Jakarta Selatan",
+        "provinsi": "Daerah Khusus Ibukota Jakarta",
+        "slug": "kota-administrasi-jakarta-selatan",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": null,
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/18012",
+          "diteruskan_dari": "",
+          "diposting": "2026-12-31T22:17:26+00:00"
+        }
+      ],
+      "pertama_dilihat": "2027-01-01T01:54:34+00:00",
+      "terakhir_dilihat": "2027-01-01T01:54:34+00:00"
+    }
+  ]
+}
