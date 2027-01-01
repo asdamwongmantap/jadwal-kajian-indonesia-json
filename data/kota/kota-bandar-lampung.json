@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2027-01-01T01:54:34+00:00",
+  "dibuat": "2027-01-01T17:34:09+00:00",
   "wilayah": {
     "kode": "18.71",
     "kabkota": "Kota Bandar Lampung",
@@ -8,62 +8,8 @@
     "slug": "kota-bandar-lampung",
     "zona_waktu": "WIB"
   },
-  "jumlah": 7,
+  "jumlah": 6,
   "kajian": [
-    {
-      "id": "6d2042f40398",
-      "judul": "Kajian Ahad Pagi",
-      "tema": "Indahnya Agamaku",
-      "kitab": null,
-      "ustadz": [
-        "Ustadz Ridwansyah, B.Sh."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": "Setiap Ahad, Pekan ke-3",
-      "waktu": {
-        "mulai": "10:20",
-        "selesai": null,
-        "acuan_shalat": null,
-        "relasi": null
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al-Hayah",
-        "alamat": "Jl. Z.A Pagar Alam, Gedung Meneng - Bandar Lampung, (Masuk melalui pintu gerbang SMP Islam Mumtaz), ( )",
-        "peta": "https://goo.gl/maps/TUp1W1Jw8by"
-      },
-      "wilayah": {
-        "kode": "18.71",
-        "kabkota": "Kota Bandar Lampung",
-        "provinsi": "Lampung",
-        "slug": "kota-bandar-lampung",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/15011",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-14T16:26:06+00:00"
-        },
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/15013",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-14T16:51:11+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-15T01:01:56+00:00",
-      "terakhir_dilihat": "2026-11-17T18:38:44+00:00"
-    },
     {
       "id": "79b49e7fde1d",
       "judul": "Kajian Bulanan",
@@ -109,7 +55,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-27T16:19:59+00:00",
-      "terakhir_dilihat": "2027-01-01T01:54:34+00:00"
+      "terakhir_dilihat": "2027-01-01T17:34:09+00:00"
     },
     {
       "id": "7e31ddb4d078",
@@ -374,7 +320,7 @@
         }
       ],
       "pertama_dilihat": "2026-12-28T01:04:27+00:00",
-      "terakhir_dilihat": "2027-01-01T01:54:34+00:00"
+      "terakhir_dilihat": "2027-01-01T17:34:09+00:00"
     },
     {
       "id": "9a591c5f2fb7",

@@ -1,8 +1,8 @@
 {
   "skema": "1.0",
-  "dibuat": "2027-01-01T01:54:34+00:00",
-  "jumlah_kajian": 82,
-  "jumlah_kota": 40,
+  "dibuat": "2027-01-01T17:34:09+00:00",
+  "jumlah_kajian": 67,
+  "jumlah_kota": 32,
   "sumber": [
     {
       "id": "jadwalkajiansunnah",
@@ -10,8 +10,8 @@
       "tipe": "telegram",
       "url": "https://t.me/s/jadwalkajiansunnah",
       "status": "ok",
-      "pengumuman": 150,
-      "jadwal": 96
+      "pengumuman": 158,
+      "jadwal": 105
     },
     {
       "id": "attaqwa-jatibening",

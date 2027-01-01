@@ -1,6 +1,6 @@
 {
   "skema": "1.0",
-  "dibuat": "2027-01-01T01:54:34+00:00",
+  "dibuat": "2027-01-01T17:34:09+00:00",
   "wilayah": {
     "kode": "14.71",
     "kabkota": "Kota Pekanbaru",
@@ -220,53 +220,6 @@
       "terakhir_dilihat": "2026-12-04T18:06:49+00:00"
     },
     {
-      "id": "a24c57e43327",
-      "judul": null,
-      "tema": "Siroh Sahabat",
-      "kitab": "Rutin",
-      "ustadz": [
-        "Ustadz Riko Novetrima,s.sos."
-      ],
-      "tanggal": null,
-      "tanggal_perkiraan": false,
-      "hari": "Ahad",
-      "rutin": "Setiap Ahad (Pekan ke-1 dan ke-2)",
-      "waktu": {
-        "mulai": null,
-        "selesai": null,
-        "acuan_shalat": "Subuh",
-        "relasi": "setelah"
-      },
-      "zona_waktu": "WIB",
-      "mulai_iso": null,
-      "tempat": {
-        "nama": "Masjid Al Furqon",
-        "alamat": "Jl. Taman Karya Perumahan Taman Mutiara I, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293, Map",
-        "peta": "https://maps.app.goo.gl/Wzkk1oQRuxBALGGJA"
-      },
-      "wilayah": {
-        "kode": "14.71",
-        "kabkota": "Kota Pekanbaru",
-        "provinsi": "Riau",
-        "slug": "kota-pekanbaru",
-        "zona_waktu": "WIB"
-      },
-      "mode": "offline",
-      "streaming": null,
-      "peserta": "umum",
-      "sumber": [
-        {
-          "id": "jadwalkajiansunnah",
-          "nama": "Telegram @jadwalkajiansunnah",
-          "url": "https://t.me/jadwalkajiansunnah/15033",
-          "diteruskan_dari": null,
-          "diposting": "2026-11-14T17:12:37+00:00"
-        }
-      ],
-      "pertama_dilihat": "2026-11-15T01:01:56+00:00",
-      "terakhir_dilihat": "2026-11-17T18:38:44+00:00"
-    },
-    {
       "id": "beab06772a41",
       "judul": "Info Kajian Rutin Rabu Malam",
       "tema": "Kitab Ad-Da'wa Ad-Dawa",
@@ -420,6 +373,53 @@
       ],
       "pertama_dilihat": "2026-12-23T16:42:49+00:00",
       "terakhir_dilihat": "2026-12-27T00:46:25+00:00"
+    },
+    {
+      "id": "e2fa35189cc4",
+      "judul": null,
+      "tema": null,
+      "kitab": "Rutin",
+      "ustadz": [
+        "Ustadz Irfan Thoyib, Lc."
+      ],
+      "tanggal": null,
+      "tanggal_perkiraan": false,
+      "hari": "Jumat",
+      "rutin": "Setiap Jum'at (Pekan ke-1 dan ke-3)",
+      "waktu": {
+        "mulai": null,
+        "selesai": null,
+        "acuan_shalat": "Maghrib",
+        "relasi": "setelah"
+      },
+      "zona_waktu": "WIB",
+      "mulai_iso": null,
+      "tempat": {
+        "nama": "Masjid Al Furqon",
+        "alamat": "Jl. Taman Karya Ujung, Perumahan Taman Mutiara I,, Tuah Karya, Kec. Tampan, Kota Pekanbaru, Riau 28293",
+        "peta": "https://maps.app.goo.gl/Wzkk1oQRuxBALGGJA"
+      },
+      "wilayah": {
+        "kode": "14.71",
+        "kabkota": "Kota Pekanbaru",
+        "provinsi": "Riau",
+        "slug": "kota-pekanbaru",
+        "zona_waktu": "WIB"
+      },
+      "mode": "offline",
+      "streaming": null,
+      "peserta": "umum",
+      "sumber": [
+        {
+          "id": "jadwalkajiansunnah",
+          "nama": "Telegram @jadwalkajiansunnah",
+          "url": "https://t.me/jadwalkajiansunnah/18038",
+          "diteruskan_dari": null,
+          "diposting": "2027-01-01T04:20:14+00:00"
+        }
+      ],
+      "pertama_dilihat": "2027-01-01T17:34:09+00:00",
+      "terakhir_dilihat": "2027-01-01T17:34:09+00:00"
     }
   ]
 }
